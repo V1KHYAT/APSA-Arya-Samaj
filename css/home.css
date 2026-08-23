@@ -333,6 +333,7 @@ footer {
   background-repeat: no-repeat;
   background-position: right -300px center;
   background-size: 1400px;
+  opacity: 0.12;
   z-index: 1;
   pointer-events: none;
 }
@@ -429,6 +430,26 @@ footer {
   border-radius: 4px;
   background: var(--cream);
   position: relative;
+  overflow: hidden;
+}
+.niyam-v-item::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 119px;
+  height: 110px;
+  background-image: url('../images/pattern_niyam.png');
+  background-size: contain;
+  background-position: bottom left;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.niyam-v-item.open::after {
+  opacity: 1;
 }
 .niyam-v-item__header {
   width: 100%;
@@ -443,6 +464,7 @@ footer {
   color: var(--blue);
   transition: color var(--transition);
   position: relative;
+  z-index: 1;
 }
 .niyam-progress-bar {
   position: absolute;
@@ -452,6 +474,7 @@ footer {
   background: var(--saffron);
   width: 0%;
   border-radius: 2px 2px 0 0;
+  z-index: 2;
 }
 .niyam-v-item__header:hover {
   color: var(--saffron);
@@ -824,8 +847,29 @@ footer {
 
 /* ── Full-Bleed Map Section ── */
 .samaj-map {
+  position: relative;
   padding: 6rem 0 0;
-  background: var(--white);
+  background: var(--cream);
+  overflow: hidden;
+}
+.samaj-map::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('../images/mandir_bg.png');
+  background-size: 100% auto;
+  background-position: center -100px;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 1;
+}
+.samaj-map .container,
+.samaj-map__visual,
+.samaj-map__cta {
+  position: relative;
+  z-index: 2;
 }
 .samaj-map__header {
   text-align: center;
@@ -921,6 +965,8 @@ footer {
 .donate-cta {
   position: relative;
   overflow: hidden;
+  background-color: var(--cream-dark);
+  padding: 5.5rem 0 4.5rem;
 }
 .donate-cta::before {
   content: '';
@@ -928,14 +974,24 @@ footer {
   inset: 0;
   background-image: url('../images/pattern.png');
   background-repeat: no-repeat;
-  background-position: center center;
-  background-size: 1600px;
-  filter: brightness(0); /* Turn light pixels into black so they show on beige */
-  opacity: 0.6; /* Boost opacity since the original image is very faint */
+  background-position: center 0;
+  background-size: 1500px auto;
+  opacity: 0.8;
   pointer-events: none;
   z-index: 0;
 }
 .donate-cta .container {
   position: relative;
   z-index: 2;
+}
+.donate-cta .footer-payments {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: var(--text-muted);
+  opacity: 0.75;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }

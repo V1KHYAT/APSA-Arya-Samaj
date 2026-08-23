@@ -421,10 +421,33 @@
   border: 1px solid rgba(0,0,0,0.05);
   box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02), 0 2px 4px -1px rgba(0,0,0,0.02);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.niyam-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 119px;
+  height: 110px;
+  background-image: url('../images/pattern_niyam.png');
+  background-size: contain;
+  background-position: bottom left;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 .niyam-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-lg);
+}
+.niyam-card:hover::after,
+.niyam-card.open::after,
+.niyam-card.active::after {
+  opacity: 1;
 }
 .niyam-card__left {
   display: flex;

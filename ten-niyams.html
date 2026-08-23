@@ -159,6 +159,27 @@
       gap: 2.5rem;
       align-items: start;
       transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .niyam-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 119px;
+      height: 110px;
+      background-image: url('images/pattern_niyam.png');
+      background-size: contain;
+      background-position: bottom left;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    .niyam-card.is-closed::after {
+      opacity: 0;
     }
     .niyam-card:hover {
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);

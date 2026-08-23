@@ -549,12 +549,31 @@ input, textarea, select {
   opacity: 0;
   transition: opacity var(--transition);
 }
+.niyam-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 90px;
+  height: 83px;
+  background-image: url('../images/pattern_niyam.png');
+  background-size: contain;
+  background-position: bottom left;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
 .niyam-card:hover {
   border-color: rgba(224,123,42,0.35);
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
 .niyam-card:hover::before { opacity: 1; }
+.niyam-card:hover::after,
+.niyam-card.open::after,
+.niyam-card.active::after { opacity: 1; }
 
 .niyam-card__num {
   font-family: var(--ff-heading);
