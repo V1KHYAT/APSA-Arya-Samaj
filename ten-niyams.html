@@ -3,302 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Ten Principles (Niyams) of Arya Samaj — APSA</title>
+  <title>The Ten Principles (Niyams) of Arya Samaj ΓÇö APSA</title>
   <meta name="description" content="Explore the Ten Principles (Niyams) of Arya Samaj established by Maharshi Dayanand Saraswati, complete with in-depth philosophical commentary and practical ethical guidelines." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-    <style>
-    /* == Ten Niyams Page == */
+  <style>
+    /* ΓöÇΓöÇ Ten Niyams Dedicated Page Custom Styling ΓöÇΓöÇ */
     :root {
       --niyam-bg: #f9f5ee;
+      --niyam-card-bg: #fdfbf7;
+      --niyam-border: #ebdcd0;
       --niyam-terracotta: #c45b28;
       --niyam-gold: #ba6d32;
       --niyam-navy: #14233c;
       --niyam-charcoal: #384252;
-      --book-cover: #8B5E3C;
-      --book-spine: #6B4226;
-      --book-page-left: #faf5ed;
-      --book-page-right: #fefcf8;
-    }
-    body { background-color: var(--niyam-bg); }
-
-    /* == Toolbar == */
-    .niyams-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 2rem;
-      padding-bottom: 0.85rem;
-      border-bottom: 1px solid rgba(235, 220, 208, 0.5);
-    }
-    .niyams-toolbar__count {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: #717d8e;
-      letter-spacing: 0.02em;
-    }
-    .niyams-toolbar__actions {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .niyams-toolbar__diamond {
-      color: var(--niyam-terracotta);
-      font-size: 0.85rem;
-      opacity: 0.6;
     }
 
-    /* == Book Container == */
-    .book-section {
-      padding: 0 0 5rem;
-      background: linear-gradient(180deg, var(--niyam-bg) 0%, #f4efe6 50%, var(--niyam-bg) 100%);
-    }
-    .book-container {
-      max-width: 1060px;
-      margin: 0 auto;
-    }
-    .book-outer {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 1rem;
+    body {
+      background-color: var(--niyam-bg);
     }
 
-    /* == The Book == */
-    .book {
-      width: 100%;
-      max-width: 960px;
-      background: var(--book-cover);
-      border-radius: 12px;
-      padding: 10px;
-      box-shadow: 0 12px 40px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.1);
-      position: relative;
-    }
-    .book__spread {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      min-height: 520px;
-      border-radius: 6px;
-      overflow: hidden;
-      position: relative;
-    }
-
-    /* == Spine == */
-    .book__spine {
-      position: absolute;
-      left: 50%;
-      top: 0;
-      bottom: 0;
-      width: 4px;
-      transform: translateX(-50%);
-      background: linear-gradient(180deg, rgba(107,66,38,0.4) 0%, rgba(107,66,38,0.15) 50%, rgba(107,66,38,0.4) 100%);
-      z-index: 10;
-      pointer-events: none;
-    }
-    .book__spine::before {
-      content: '';
-      position: absolute;
-      left: -4px;
-      right: -4px;
-      height: 100%;
-      top: 0;
-      background: linear-gradient(to right, transparent, rgba(0,0,0,0.06), transparent);
-    }
-
-    /* == Left Page == */
-    .book__page--left {
-      background: var(--book-page-left);
-      padding: 3rem 2.5rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .book__page--left::after {
-      content: '';
-      position: absolute;
-      right: 0; top: 0; bottom: 0;
-      width: 30px;
-      background: linear-gradient(to left, rgba(0,0,0,0.03), transparent);
-      pointer-events: none;
-    }
-    .page-left__icon {
-      width: 90px; height: 90px;
-      margin-bottom: 1.25rem;
-      color: var(--niyam-terracotta);
-      stroke: var(--niyam-terracotta);
-      fill: none;
-      transition: transform 0.3s ease;
-    }
-    .book:hover .page-left__icon { transform: scale(1.03); }
-    .page-left__ornament {
-      display: flex; align-items: center; gap: 0.5rem;
-      color: var(--niyam-terracotta);
-      font-size: 0.7rem; margin-bottom: 0.5rem; opacity: 0.6;
-    }
-    .page-left__ornament::before, .page-left__ornament::after {
-      content: ''; width: 30px; height: 1px;
-      background: var(--niyam-terracotta); opacity: 0.5;
-    }
-    .page-left__label {
-      font-size: 0.72rem; font-weight: 700;
-      letter-spacing: 0.18em; text-transform: uppercase;
-      color: var(--niyam-terracotta); margin-bottom: 0.25rem;
-    }
-    .page-left__number {
-      font-family: var(--ff-heading);
-      font-size: 4.5rem; font-weight: 400;
-      color: var(--niyam-terracotta);
-      line-height: 1; margin-bottom: 0.25rem; opacity: 0.85;
-    }
-    .page-left__keyword {
-      font-family: var(--ff-heading);
-      font-size: 1.75rem; font-weight: 400;
-      color: var(--niyam-terracotta); line-height: 1.2;
-    }
-
-    /* == Right Page == */
-    .book__page--right {
-      background: var(--book-page-right);
-      padding: 2.5rem 2.75rem 2.5rem 2.5rem;
-      display: flex; flex-direction: column; justify-content: center;
-      position: relative; overflow: hidden;
-    }
-    .book__page--right::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 0; bottom: 0;
-      width: 30px;
-      background: linear-gradient(to right, rgba(0,0,0,0.03), transparent);
-      pointer-events: none;
-    }
-    .page-right__watermark {
-      position: absolute; right: -40px; bottom: -40px;
-      width: 280px; height: 280px;
-      opacity: 0.04; pointer-events: none;
-    }
-    .page-right__ribbon {
-      position: absolute; top: -2px; right: 30px;
-      width: 28px; height: 45px;
-      background: var(--niyam-terracotta);
-      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
-      z-index: 5;
-    }
-    .page-right__label {
-      font-size: 0.72rem; font-weight: 700;
-      letter-spacing: 0.15em; text-transform: uppercase;
-      color: var(--niyam-terracotta); margin-bottom: 0.75rem;
-    }
-    .page-right__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.5rem, 2.5vw, 1.9rem);
-      font-weight: 400; font-style: italic;
-      color: var(--niyam-navy);
-      line-height: 1.25; margin-bottom: 1.5rem;
-    }
-    .page-right__quote {
-      background: linear-gradient(135deg, #faf4eb 0%, #fef9f2 100%);
-      border: 1px solid #ebdcd0;
-      border-left: 3.5px solid var(--niyam-terracotta);
-      border-radius: 0 10px 10px 0;
-      padding: 1rem 1.35rem; margin-bottom: 1.5rem;
-    }
-    .page-right__quote-label {
-      font-size: 0.72rem; font-weight: 700;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      color: var(--niyam-terracotta); margin-bottom: 0.35rem;
-    }
-    .page-right__quote-text {
-      font-family: var(--ff-heading);
-      font-size: 1.02rem; font-weight: 400;
-      color: #1e293b; line-height: 1.6; margin: 0;
-    }
-    .page-right__commentary-title {
-      font-family: var(--ff-heading);
-      font-size: 1.05rem; font-weight: 500;
-      color: var(--niyam-terracotta); margin-bottom: 0.45rem;
-    }
-    .page-right__commentary-text {
-      font-size: 0.95rem; line-height: 1.75;
-      color: var(--niyam-charcoal); margin: 0;
-    }
-
-    /* == Page transition == */
-    .book__page--left, .book__page--right { transition: opacity 0.3s ease; }
-    .book--flipping .book__page--left, .book--flipping .book__page--right { opacity: 0; }
-
-    /* == Navigation Arrows == */
-    .book-prev {
-      left: -22px;
-    }
-    .book-next {
-      right: -22px;
-    }
-
-    .book-nav-btn {
-      position: absolute; top: 50%; transform: translateY(-50%); z-index: 20;
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      border: 1.5px solid rgba(139, 94, 60, 0.3);
-      background: rgba(255,255,255,0.9);
-      color: var(--book-cover);
-      display: flex; align-items: center; justify-content: center;
-      cursor: pointer; transition: all 0.2s ease;
-      flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-    .book-nav-btn:hover {
-      background: var(--book-cover); color: #ffffff;
-      border-color: var(--book-cover); transform: scale(1.05);
-    }
-    .book-nav-btn:disabled { opacity: 0.3; cursor: not-allowed; transform: none; }
-    .book-nav-btn:disabled:hover {
-      background: rgba(255,255,255,0.9); color: var(--book-cover);
-      border-color: rgba(139, 94, 60, 0.3);
-    }
-    .book-nav-btn svg {
-      width: 18px; height: 18px;
-      stroke: currentColor; fill: none; stroke-width: 2;
-    }
-
-    /* == Dots == */
-    .book-dots {
-      display: flex; align-items: center; justify-content: center;
-      gap: 0.6rem; margin-top: 1.75rem;
-    }
-    .book-dot {
-      width: 10px; height: 10px; border-radius: 50%;
-      background: #d4c8b8; border: none;
-      cursor: pointer; transition: all 0.25s ease; padding: 0;
-    }
-    .book-dot:hover { background: var(--niyam-gold); transform: scale(1.2); }
-    .book-dot.active { background: var(--niyam-terracotta); transform: scale(1.15); }
-
-    /* == Responsive == */
-    @media (max-width: 820px) {
-      .book__spread { grid-template-columns: 1fr; min-height: auto; }
-      .book__spine { left: 0; right: 0; top: auto; width: 100%; height: 3px; transform: none; position: relative; }
-      .book__page--left { padding: 2rem 1.5rem; }
-      .book__page--left::after { display: none; }
-      .book__page--right { padding: 2rem 1.5rem; }
-      .book__page--right::before { display: none; }
-      .page-left__number { font-size: 3rem; }
-      .page-left__keyword { font-size: 1.35rem; }
-      .page-left__icon { width: 70px; height: 70px; }
-      .book-nav-btn { width: 36px; height: 36px; }
-      .book-nav-btn svg { width: 14px; height: 14px; }
-      .page-right__ribbon { display: none; }
-    }
-    @media (max-width: 640px) {
-      .book-outer { flex-direction: column; gap: 0; }
-      .book .book-nav-btn { display: none; }
-      .book-mobile-nav { display: flex !important; justify-content: center; gap: 1rem; margin-top: 1rem; }
-    }
-    .book-mobile-nav { display: none; }
-  
-/* ΓöÇΓöÇ Hero Section (Matching Mockup 1) ΓöÇΓöÇ */
+    /* ΓöÇΓöÇ Hero Section (Matching Mockup 1) ΓöÇΓöÇ */
     .niyams-hero-section {
       background: #faf6f0;
       padding: 3.5rem 0 3.5rem;
@@ -408,67 +132,519 @@
       margin: 0;
     }
 
-    
+    /* ΓöÇΓöÇ Main Principles Container ΓöÇΓöÇ */
+    .niyams-body-section {
+      padding: 4.5rem 0 6rem;
+      background: var(--niyam-bg);
+    }
+    .niyams-container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .niyams-cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+    }
 
-    /* == StPageFlip Custom Pages == */
-    .my-page {
-        background-color: var(--book-page-right);
+    /* ΓöÇΓöÇ Individual Principle Card (Matching Mockup 2) ΓöÇΓöÇ */
+    .niyam-card {
+      background: var(--niyam-card-bg);
+      border: 1px solid var(--niyam-border);
+      border-radius: 20px;
+      padding: 2.25rem 2.25rem 2.25rem 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      display: grid;
+      grid-template-columns: 148px 1fr;
+      gap: 2.5rem;
+      align-items: start;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .niyam-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 119px;
+      height: 110px;
+      background-image: url('images/pattern_niyam.png');
+      background-size: contain;
+      background-position: bottom left;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    .niyam-card.is-closed::after {
+      opacity: 0;
+    }
+    .niyam-card:hover {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      border-color: rgba(196, 91, 40, 0.35);
+    }
+
+    /* Left Arched Pill Badge with Detailed Vedic Line Art */
+    .niyam-card__arch {
+      border: 1px solid rgba(210, 165, 125, 0.55);
+      border-radius: 48px;
+      background: linear-gradient(180deg, #fbf7ef 0%, #fefcf9 100%);
+      padding: 1.85rem 0.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: inset 0 0 0 4px #ffffff, 0 2px 8px rgba(0, 0, 0, 0.02);
+      position: relative;
+    }
+    .niyam-arch__icon-wrap {
+      width: 58px;
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.35rem;
+    }
+    .niyam-arch__icon-wrap svg {
+      width: 50px;
+      height: 50px;
+      stroke: var(--niyam-terracotta);
+      color: var(--niyam-terracotta);
+      fill: none;
+      transition: transform 0.3s ease;
+    }
+    .niyam-card:hover .niyam-arch__icon-wrap svg {
+      transform: scale(1.05);
+    }
+    .niyam-arch__divider {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--niyam-terracotta);
+      font-size: 0.7rem;
+      margin: 0.6rem 0;
+      opacity: 0.75;
+    }
+    .niyam-arch__divider::before,
+    .niyam-arch__divider::after {
+      content: '';
+      width: 14px;
+      height: 1px;
+      background: var(--niyam-terracotta);
+      opacity: 0.5;
+    }
+    .niyam-arch__num {
+      font-family: var(--ff-heading);
+      font-size: 1.85rem;
+      font-weight: 500;
+      color: var(--niyam-terracotta);
+      line-height: 1;
+      margin-bottom: 0.3rem;
+    }
+    .niyam-arch__keyword {
+      font-family: var(--ff-heading);
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--niyam-terracotta);
+      line-height: 1.2;
+    }
+    .niyam-arch__ornament {
+      color: var(--niyam-terracotta);
+      font-size: 0.75rem;
+      margin-top: 0.75rem;
+      opacity: 0.65;
+    }
+
+    /* Right Content Area */
+    .niyam-card__content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    /* Header Row (Title & Toggle Button) */
+    .niyam-card__header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      cursor: pointer;
+      user-select: none;
+      border-radius: 8px;
+      padding: 0.25rem 0.5rem;
+      margin: -0.25rem -0.5rem;
+      transition: background 0.2s ease;
+    }
+    .niyam-card__header-row:focus-visible {
+      outline: 2px solid var(--niyam-terracotta);
+      outline-offset: 2px;
+    }
+    .niyam-card__heading {
+      font-family: var(--ff-heading);
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--niyam-navy);
+      line-height: 1.3;
+      margin: 0;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+    .niyam-toggle-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--niyam-terracotta);
+      color: #ffffff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 2px 6px rgba(196, 91, 40, 0.3);
+    }
+    .niyam-toggle-btn:hover {
+      background: #ad4c1e;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(196, 91, 40, 0.4);
+    }
+    .niyam-toggle-btn:active {
+      transform: scale(0.96);
+    }
+    .niyam-toggle-btn:focus-visible {
+      outline: 2px solid var(--niyam-navy);
+      outline-offset: 2px;
+    }
+    .niyam-toggle-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      stroke-width: 2.4;
+      fill: none;
+      transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .niyam-card.is-closed .niyam-toggle-btn svg {
+      transform: rotate(180deg);
+    }
+
+    /* Collapsible Body with Smooth Transition */
+    .niyam-card__body {
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+      overflow: hidden;
+      max-height: 1200px;
+      opacity: 1;
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, margin 0.3s ease;
+    }
+    .niyam-card.is-closed .niyam-card__body {
+      max-height: 0;
+      opacity: 0;
+      margin-top: -0.5rem;
+      pointer-events: none;
+    }
+
+    /* Quote Box for The Sacred Principle */
+    .niyam-quote-box {
+      background: #faf4eb;
+      border: 1px solid var(--niyam-border);
+      border-left: 3.5px solid var(--niyam-terracotta);
+      border-radius: 0 12px 12px 0;
+      padding: 1.25rem 1.6rem;
+    }
+    .niyam-quote-box__label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--niyam-terracotta);
+      margin-bottom: 0.45rem;
+    }
+    .niyam-quote-box__text {
+      font-family: var(--ff-heading);
+      font-size: 1.12rem;
+      font-weight: 500;
+      color: #1e293b;
+      line-height: 1.6;
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    /* Commentary Block */
+    .niyam-commentary-block {
+      padding-top: 0.25rem;
+    }
+    .niyam-commentary-block__title {
+      font-family: var(--ff-heading);
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--niyam-terracotta);
+      margin: 0 0 0.55rem;
+      letter-spacing: -0.01em;
+    }
+    .niyam-commentary-block__text {
+      font-size: 1.02rem;
+      line-height: 1.78;
+      color: var(--niyam-charcoal);
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    /* Expand / Collapse All Bar */
+    .niyams-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(235, 220, 208, 0.6);
+    }
+    .niyams-toolbar__count {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #717d8e;
+    }
+    .niyams-toolbar__btn {
+      background: transparent;
+      border: 1px solid var(--niyam-border);
+      color: var(--niyam-terracotta);
+      font-family: var(--ff-heading);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 0.35rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .niyams-toolbar__btn:hover {
+      background: #faf4eb;
+      border-color: var(--niyam-terracotta);
+    }
+    .niyams-toolbar__btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 820px) {
+      .niyam-card {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.75rem 1.5rem;
+      }
+      .niyam-card__arch {
+        flex-direction: row;
+        border-radius: 20px;
+        padding: 1rem 1.5rem;
+        gap: 1.25rem;
+        justify-content: flex-start;
+      }
+      .niyam-arch__divider,
+      .niyam-arch__ornament {
+        display: none;
+      }
+      .niyam-arch__num {
+        font-size: 1.5rem;
+        margin: 0;
+      }
+      .niyam-arch__keyword {
+        font-size: 1.2rem;
+      }
+      .niyams-main-title {
+        font-size: 2.2rem;
+      }
+    }
+  
+
+    /* == turn.js Flipbook Custom Styling == */
+    .turn-wrapper-outer {
+        background-color: #fcfbf9;
+        padding: 4rem 0;
+        position: relative;
         overflow: hidden;
-        box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+    }
+    .turn-container-inner {
+        position: relative;
+        width: 1000px;
+        height: 600px;
+        margin: 0 auto;
+        perspective: 2000px;
+        z-index: 2;
+    }
+    #flipbook {
+        width: 1000px;
+        height: 600px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        background: #fff;
+    }
+    #flipbook .page {
+        background-color: #fff;
+        width: 500px;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    /* Left Page Styles */
+    .page-left-content {
+        padding: 4rem;
+        height: 100%;
         display: flex;
         flex-direction: column;
         justify-content: center;
-        padding: 2.5rem;
+        align-items: center;
+        border-right: 1px solid rgba(0,0,0,0.04);
+        background: linear-gradient(to right, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        position: relative;
     }
-    .my-page.--left {
-        background-color: var(--book-page-left);
-        border-right: 1px solid rgba(0,0,0,0.05);
+    .page-number-ornament {
+        width: 40px;
+        height: 2px;
+        background-color: var(--niyam-terracotta);
+        margin-bottom: 2rem;
+        position: relative;
     }
-    .my-page.--right {
-        background-color: var(--book-page-right);
-        border-left: 1px solid rgba(0,0,0,0.05);
+    .page-number-ornament::after {
+        content: "❖";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: var(--niyam-terracotta);
+        font-size: 10px;
+        background: #fff;
+        padding: 0 4px;
     }
-    .page-cover {
-        background-color: var(--book-cover);
-        color: #fff;
-        text-align: center;
-        border: 2px solid var(--book-spine);
+    .page-number-huge {
+        font-family: var(--ff-heading);
+        font-size: 6rem;
+        color: var(--niyam-terracotta);
+        line-height: 1;
+        margin-bottom: 1rem;
     }
-    .page-cover .page-right__title {
-        color: #fff;
-        margin-top: 50%;
-        transform: translateY(-50%);
-        font-size: 2.5rem;
+    .page-hindi-text {
+        font-size: 2rem;
+        color: var(--niyam-terracotta);
+        font-weight: bold;
     }
-    .stf__wrapper {
-        box-shadow: 0 12px 40px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.1);
-        border-radius: 4px;
+
+    /* Right Page Styles */
+    .page-right-content {
+        padding: 4rem;
+        height: 100%;
+        background: linear-gradient(to left, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
     }
-    .flip-nav-arrows {
+    .principle-subtitle {
+        color: var(--niyam-terracotta);
+        font-weight: bold;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-title {
+        color: var(--niyam-navy);
+        font-family: var(--ff-heading);
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+        line-height: 1.3;
+    }
+    .principle-box {
+        background-color: #fdf8f4;
+        border-left: 4px solid var(--niyam-terracotta);
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-radius: 0 8px 8px 0;
+    }
+    .principle-box-title {
+        color: var(--niyam-terracotta);
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-box-text {
+        color: var(--niyam-charcoal);
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    .commentary-title {
+        color: var(--niyam-terracotta);
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .commentary-text {
+        color: var(--niyam-charcoal);
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    /* Navigation Arrows */
+    .turn-nav-btn {
         position: absolute;
         top: 50%;
         transform: translateY(-50%);
-        z-index: 100;
-        width: 48px;
-        height: 48px;
+        width: 50px;
+        height: 50px;
         background: #fff;
         border-radius: 50%;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
         cursor: pointer;
-        border: none;
+        z-index: 10;
+        color: var(--niyam-terracotta);
+        transition: transform 0.2s;
     }
-    .flip-nav-arrows:hover {
+    .turn-nav-btn:hover {
+        transform: translateY(-50%) scale(1.05);
+    }
+    .turn-nav-prev { left: -80px; }
+    .turn-nav-next { right: -80px; }
+
+    /* Pagination Dots */
+    .turn-pagination {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 2rem;
+    }
+    .turn-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 1px solid #d3ccc3;
+        background: transparent;
+        cursor: pointer;
+    }
+    .turn-dot.active {
+        background: var(--niyam-terracotta);
+        border-color: var(--niyam-terracotta);
+    }
+    
+    /* Cover Pages */
+    .page-cover {
         background: #fdfaf6;
+        color: var(--niyam-navy);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
     }
-    #flip-prev { left: -24px; }
-    #flip-next { right: -24px; }
-    .book-outer {
-        position: relative;
-        max-width: 920px;
-        margin: 0 auto;
+    .page-cover h1 {
+        font-family: var(--ff-heading);
+        font-size: 3rem;
+        margin-bottom: 1rem;
     }
 
 </style>
@@ -568,7 +744,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -721,7 +897,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -820,7 +996,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -919,7 +1095,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1018,7 +1194,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1117,7 +1293,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1219,169 +1395,442 @@
   <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════
+  <div class="drawer-group">
+    <a href="programs.html" class="nav__link">Programs</a>
+    <div class="drawer-sub">
+      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
+      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
+      <a href="balwadi.html">Balwadi & Online Programs</a>
+      <a href="vayu.html">VAYU (Youth Umbrella)</a>
+      <a href="vedic-village.html">Vedic Village</a>
+      <a href="programs.html#aham">AHAM</a>
+      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
+      <a href="programs.html#paropkaar">Paropkaar Foundation</a>
+      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
+      <a href="programs.html#apn">Arya Professional Network</a>
+      <a href="programs.html#amf">Arya Matrimony Forum</a>
+      <a href="programs.html#vpt">Vedic Purohit Training</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="resources.html" class="nav__link">Vedic Resources</a>
+    <div class="drawer-sub">
+      <a href="resources.html#library">Digital Library</a>
+      <a href="resources.html#practices">Daily Practices</a>
+      <a href="resources.html#audio">Audio & Audio-Visual Guides</a>
+      <a href="resources.html#purohit">Purohit Services & Request Form</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="events.html" class="nav__link">Events</a>
+    <div class="drawer-sub">
+      <a href="events.html#calendar">Central Event Calendar</a>
+      <a href="events.html#mahasammelan">Annual Arya Mahasammelan</a>
+      <a href="events.html#webinars">Regional Webinars & Satsangs</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="news.html" class="nav__link">News & Publications</a>
+    <div class="drawer-sub">
+      <a href="news.html#navrang">Navrang Times Archive</a>
+      <a href="news.html#publications">APSA Publications</a>
+      <a href="news.html#press">Press Releases & Announcements</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="contact.html" class="nav__link">Contact Us</a>
+    <div class="drawer-sub">
+      <a href="contact.html#general">General Contact & Office Location</a>
+      <a href="contact.html#media">Media & Inquiries Form</a>
+    </div>
+  </div>
+
+  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+</div>
+
+<!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
      HERO SECTION (Matching Mockup 1)
-     ═══════════════════════════════════════════════════════════ -->
-<section class="niyams-hero-section">
+     ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
+
+<section class="about-hero-full about-hero-full--ten-niyams">
   <div class="container">
-    
-    <!-- Breadcrumb -->
-    <div class="niyams-breadcrumb">
-      <a href="index.html">Home</a>
-      <span class="sep">/</span>
-      <span class="active-hindi">हमारे सिद्धांत</span>
-      <span class="sep">/</span>
-      <span>Ethical Philosophy</span>
-    </div>
-
-    <!-- Tagline Badge -->
-    <div class="niyams-tagline">
-      <span class="tag-pipe">|</span>
-      <span class="tag-hindi">दस नियम</span>
-      <span class="tag-dot">•</span>
-      <span class="tag-sub">ETHICAL PHILOSOPHY</span>
-    </div>
-
-    <!-- Main Heading -->
-    <h1 class="niyams-main-title">The Ten Principles (Niyams)<br>of Arya Samaj</h1>
-    
-    <!-- Saffron Underline Accent -->
-    <div class="niyams-title-line"></div>
-
-    <!-- Subtitle -->
-    <div class="niyams-subtitle">The core guiding principles of the Arya Samaj.</div>
-
-    <!-- Introduction Card -->
-    <div class="niyams-intro-card">
-      <div class="niyams-intro-card__bar"></div>
-      <p class="niyams-intro-card__text">
-        The foundation of the Arya Samaj is built upon ten core principles (Niyams) established by Maharshi Dayanand Saraswati. These principles provide a practical, logical framework for seeking truth, living ethically, and fostering universal brotherhood. Below is each principle alongside its philosophical commentary.
+    <div class="about-hero-full__content">
+      <div class="about-tagline-orange">| दस नियम • ETHICAL PHILOSOPHY</div>
+      <h1 class="about-hero-full__title">The Ten Principles (Niyams) of Arya Samaj</h1>
+      <p class="about-hero-full__desc">
+        The core guiding principles of the Arya Samaj.
       </p>
     </div>
-
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
+
+<!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
      PRINCIPLES LIST (Matching Mockup 2 with Vedic Line Art Illustrations)
+     ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
+
+<!-- ═══════════════════════════════════════════════════════════
+     FLIPBOOK SECTION
      ═══════════════════════════════════════════════════════════ -->
-<main class="book-section">
-  <div class="container book-container">
-    <div class="niyams-toolbar">
-      <div class="niyams-toolbar__count">10 Core Ethical Principles</div>
-      <div class="niyams-toolbar__actions">
-        <span class="niyams-toolbar__diamond">&#10070;</span>
-      </div>
-    </div>
-    <div class="book-outer">
-      <button aria-label="Previous Page" class="flip-nav-arrows" id="flip-prev">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-      </button>
-
-      <div class="book" id="book">
-
-      <div class="my-page page-cover" data-density="hard">
-         <div class="page-right__title">The 10 Niyams</div>
-      </div>
-
-      <div class="my-page --left">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">01</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">God is the primary source of all true knowledge</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            God is the primary source of all true knowledge and of all that is known by its means. He is the efficient cause of the universe, all-knowing, eternal, and without form.
+<main class="flipbook-section">
+<div class="turn-wrapper-outer">
+    <div class="container" style="max-width: 1200px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; border-bottom: 1px solid #e5dfd5; padding-bottom: 1rem;">
+            <div style="color: var(--niyam-terracotta); font-weight: bold;">10 Core Ethical Principles</div>
+            <div style="color: #a49a8e; font-size: 0.9rem;">Expand All &nbsp;|&nbsp; Collapse All</div>
         </div>
-      </div>
-
-      <div class="my-page --right">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">02</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">God is existent, conscious and all-blissful</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            God is existent, conscious and all-blissful. He is formless, omnipotent, just, merciful, unborn, infinite, unchangeable, beginningless, incomparable, the support of all, the lord of all, all-pervading, omniscient, imperishable, immortal, exempt from fear, eternal, holy and the maker of the universe. To Him alone worship is due.
-        </div>
-      </div>
-
-      <div class="my-page --left">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">03</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">The Vedas are the books of true knowledge</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            The Vedas are the scriptures of true knowledge. It is the paramount duty of every Arya to read them, to teach them to others, to hear them, and to recite them to others.
-        </div>
-      </div>
-
-      <div class="my-page --right">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">04</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Always be ready to accept truth and renounce untruth</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            One should always be ready to accept truth and renounce untruth. All actions should be performed in conformity with Dharma, that is, after due reflection upon what is right and wrong.
-        </div>
-      </div>
-
-      <div class="my-page --left">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">05</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">All acts should conform to Dharma</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            All acts should be performed in accordance with Dharma, that is, after due consideration of truth and falsehood, right and wrong. Dharma is the path of righteousness that leads to spiritual progress.
-        </div>
-      </div>
-
-      <div class="my-page --right">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">06</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">The prime object is to do good to the world</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            The prime object of the Arya Samaj is to do good to the whole world, that is, to ameliorate the physical, spiritual, and social conditions of all humankind.
-        </div>
-      </div>
-
-      <div class="my-page --left">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">07</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Conduct guided by love and justice</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            Our conduct towards all should be guided by love, by righteousness, and by justice. We should treat others as we would want to be treated ourselves.
-        </div>
-      </div>
-
-      <div class="my-page --right">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">08</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Dispel ignorance, promote knowledge</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            We should dispel Avidya (ignorance) and promote Vidya (knowledge). It is the duty of every individual to seek and share true knowledge for the advancement of humanity.
-        </div>
-      </div>
-
-      <div class="my-page --left">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">09</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Not content with one's own good alone</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            One should not be content with one's own good alone, but should consider the well-being of others as well. The elevation of all is what we should aim at, subordinating individual interest to the general good.
-        </div>
-      </div>
-
-      <div class="my-page --right">
-        <div class="page-left__label">Principle</div>
-        <div class="page-left__number">10</div>
-        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Individual freedom within social welfare</h3>
-        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
-            All persons should subordinate themselves to the laws of society calculated to promote the well-being of all. They should be free in regard to individualistic matters, such as personal worship and spiritual pursuits.
-        </div>
-      </div>
-
-      <div class="my-page page-cover" data-density="hard">
-         <div class="page-right__title" style="font-size: 1.5rem;">Arya Samaj</div>
-      </div>
-
-      </div>
-
-      <button aria-label="Next Page" class="flip-nav-arrows" id="flip-next">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
-      </button>
+        
+        <div class="turn-container-inner">
+            <button class="turn-nav-btn turn-nav-prev" id="turn-prev">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            
+            <div id="flipbook">
+                
+    <div class="page page-cover">
+        <h1>The 10 Niyams</h1>
+        <p>Arya Samaj</p>
     </div>
 
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">01</div>
+            <div class="page-hindi-text">ज्ञान</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">1. The Principle</div>
+            <h2 class="principle-title">God is the primary source of all true knowledge</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">God is the primary source of all true knowledge</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">God is the primary source of all true knowledge and of all that is known by its means. He is the efficient cause of the universe, all-knowing, eternal, and without form.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">02</div>
+            <div class="page-hindi-text">ईश्वर</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">2. The Principle</div>
+            <h2 class="principle-title">God is existent, conscious and all-blissful</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">God is existent, conscious and all-blissful</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">God is existent, conscious and all-blissful. He is formless, omnipotent, just, merciful, unborn, infinite, unchangeable, beginningless, incomparable, the support of all, the lord of all, all-pervading, omniscient, imperishable, immortal, exempt from fear, eternal, holy and the maker of the universe. To Him alone worship is due.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">03</div>
+            <div class="page-hindi-text">वेद</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">3. The Principle</div>
+            <h2 class="principle-title">The Vedas are the books of true knowledge</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">The Vedas are the books of true knowledge</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">The Vedas are the scriptures of true knowledge. It is the paramount duty of every Arya to read them, to teach them to others, to hear them, and to recite them to others.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">04</div>
+            <div class="page-hindi-text">सत्य</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">4. The Principle</div>
+            <h2 class="principle-title">Always be ready to accept truth and renounce untruth</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">Always be ready to accept truth and renounce untruth</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">One should always be ready to accept truth and renounce untruth. All actions should be performed in conformity with Dharma, that is, after due reflection upon what is right and wrong.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">05</div>
+            <div class="page-hindi-text">धर्म</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">5. The Principle</div>
+            <h2 class="principle-title">All acts should conform to Dharma</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">All acts should conform to Dharma</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">All acts should be performed in accordance with Dharma, that is, after due consideration of truth and falsehood, right and wrong. Dharma is the path of righteousness that leads to spiritual progress.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">06</div>
+            <div class="page-hindi-text">परोपकार</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">6. The Principle</div>
+            <h2 class="principle-title">The prime object is to do good to the world</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">The prime object is to do good to the world</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">The prime object of the Arya Samaj is to do good to the whole world, that is, to ameliorate the physical, spiritual, and social conditions of all humankind.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">07</div>
+            <div class="page-hindi-text">प्रीति</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">7. The Principle</div>
+            <h2 class="principle-title">Conduct guided by love and justice</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">Conduct guided by love and justice</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">Our conduct towards all should be guided by love, by righteousness, and by justice. We should treat others as we would want to be treated ourselves.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">08</div>
+            <div class="page-hindi-text">विद्या</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">8. The Principle</div>
+            <h2 class="principle-title">Dispel ignorance, promote knowledge</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">Dispel ignorance, promote knowledge</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">We should dispel Avidya (ignorance) and promote Vidya (knowledge). It is the duty of every individual to seek and share true knowledge for the advancement of humanity.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">09</div>
+            <div class="page-hindi-text">उन्नति</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">9. The Principle</div>
+            <h2 class="principle-title">Not content with one's own good alone</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">Not content with one's own good alone</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">One should not be content with one's own good alone, but should consider the well-being of others as well. The elevation of all is what we should aim at, subordinating individual interest to the general good.</div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="page-left-content">
+            <div class="page-number-ornament"></div>
+            <div class="page-number-huge">10</div>
+            <div class="page-hindi-text">नियम</div>
+            <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-right-content">
+            <div class="principle-subtitle">10. The Principle</div>
+            <h2 class="principle-title">Individual freedom within social welfare</h2>
+            <div class="principle-box">
+                <div class="principle-box-title">THE SACRED PRINCIPLE</div>
+                <div class="principle-box-text">Individual freedom within social welfare</div>
+            </div>
+            <h3 class="commentary-title">Philosophical Commentary</h3>
+            <div class="commentary-text">All persons should subordinate themselves to the laws of society calculated to promote the well-being of all. They should be free in regard to individualistic matters, such as personal worship and spiritual pursuits.</div>
+        </div>
+    </div>
+    
+    <div class="page page-cover">
+        <img src="images/logo.png" alt="APSA Logo" style="width: 150px; filter: brightness(0) invert(1);">
+    </div>
+
+            </div>
+            
+            <button class="turn-nav-btn turn-nav-next" id="turn-next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+        </div>
+        
+        <div class="turn-pagination" id="turn-pagination">
+            <!-- Dots will be added by JS -->
+        </div>
+    </div>
+</div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__top" style="grid-template-columns: 1fr 1fr; gap:4rem;">
+      <div>
+        <div class="footer__col-title">Subscribe for Updates</div>
+        <p class="footer__tagline" style="margin-bottom:1rem">
+          Get the latest event announcements, weekly Zoom links, and new issues of Navrang Times delivered to your inbox.
+        </p>
+        <div class="footer__newsletter">
+          <input type="email" placeholder="Enter your email address" aria-label="Subscribe to newsletter" />
+          <button type="button">Subscribe</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <ul class="footer__links">
+          <li><a href="about.html" class="footer__link">About APSA</a></li>
+          <li><a href="ten-niyams.html" class="footer__link">The 10 Principles</a></li>
+          <li><a href="leadership.html" class="footer__link">Leadership</a></li>
+          <li><a href="governance.html" class="footer__link">Constitution &amp; Governance</a></li>
+          <li><a href="directory.html" class="footer__link">Affiliated Directory</a></li>
+          <li><a href="get-involved.html" class="footer__link">Get Involved</a></li>
+          <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom" style="justify-content:center; padding: 2rem 0; flex-direction:column; align-items:center; gap:0.5rem;">
+      <span style="font-family:var(--ff-heading); color:var(--gold-light); font-size:0.85rem; letter-spacing:0.1em;">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì &nbsp;|&nbsp; Making the world noble through knowledge and deeds.</span>
+      <span>Copyright &copy; 2026 Arya Pratinidhi Sabha America (APSA). All Rights Reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=8"></script>
+<script>
+  // Accordion Expand/Collapse Behavior with Keyboard & Toolbar Controls
+  document.addEventListener('DOMContentLoaded', () => {
+    const cards = document.querySelectorAll('.niyam-card');
+    const expandAllBtn = document.getElementById('expand-all-btn');
+    const collapseAllBtn = document.getElementById('collapse-all-btn');
+    
+    cards.forEach((card, index) => {
+      const headerRow = card.querySelector('.niyam-card__header-row');
+      const toggleBtn = card.querySelector('.niyam-toggle-btn');
+      const cardBody = card.querySelector('.niyam-card__body');
+      
+      const bodyId = `niyam-body-${index + 1}`;
+      if (cardBody) cardBody.id = bodyId;
+
+      headerRow.setAttribute('tabindex', '0');
+      headerRow.setAttribute('role', 'button');
+      headerRow.setAttribute('aria-expanded', 'true');
+      headerRow.setAttribute('aria-controls', bodyId);
+      toggleBtn.setAttribute('aria-expanded', 'true');
+      toggleBtn.setAttribute('aria-controls', bodyId);
+
+      const toggleCard = () => {
+        const isClosed = card.classList.toggle('is-closed');
+        const isExpanded = !isClosed;
+        headerRow.setAttribute('aria-expanded', isExpanded.toString());
+        toggleBtn.setAttribute('aria-expanded', isExpanded.toString());
+      };
+
+      headerRow.addEventListener('click', toggleCard);
+      headerRow.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleCard();
+        }
+      });
+
+      toggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleCard();
+      });
+    });
+
+    if (expandAllBtn && collapseAllBtn) {
+      expandAllBtn.addEventListener('click', () => {
+        cards.forEach(card => {
+          card.classList.remove('is-closed');
+          const headerRow = card.querySelector('.niyam-card__header-row');
+          const toggleBtn = card.querySelector('.niyam-toggle-btn');
+          if (headerRow) headerRow.setAttribute('aria-expanded', 'true');
+          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+        });
+      });
+
+      collapseAllBtn.addEventListener('click', () => {
+        cards.forEach(card => {
+          card.classList.add('is-closed');
+          const headerRow = card.querySelector('.niyam-card__header-row');
+          const toggleBtn = card.querySelector('.niyam-toggle-btn');
+          if (headerRow) headerRow.setAttribute('aria-expanded', 'false');
+          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  });
+</script>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
+<script src="js/turn-init.js"></script>
+
+</body>
+</html>
