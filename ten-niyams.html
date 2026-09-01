@@ -788,9 +788,25 @@
             
             <div id="flipbook">
                 
-    <div class="page page-cover">
-        <h1>The 10 Niyams</h1>
-        <p>Arya Samaj</p>
+    <!-- Blank Front Cover -->
+    <div class="page" style="background: transparent;"></div>
+
+    <!-- Inside Front Cover (Left Page) -->
+    <div class="page page-cover-left">
+        <div class="mandala-tl"></div>
+        <div class="mandala-bl"></div>
+        
+        <div class="page-number-ornament" style="margin-bottom: 2rem;"></div>
+        <h1 class="cover-title">The 10 Niyams</h1>
+        <p class="cover-subtitle">Arya Samaj</p>
+        <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
+    </div>
+
+    <!-- Title Page (Right Page) -->
+    <div class="page page-cover-right">
+        <div class="huge-quote">“</div>
+        <p class="quote-text">These principles guide our thoughts,<br>shape our actions, and inspire us to<br>lead a life of truth, righteousness,<br>and service.</p>
+        <div class="page-number-ornament" style="margin-top: 2rem; margin-bottom: 0;"></div>
     </div>
 
     <div class="page">
@@ -1210,6 +1226,75 @@
         font-size: 3rem;
         margin-bottom: 1rem;
     }
+
+    /* New Cover Styles */
+    .page-cover-left {
+        background: #fdfaf6;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        border-right: 1px solid rgba(0,0,0,0.05);
+    }
+    .page-cover-right {
+        background: #fdfaf6;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 4rem;
+    }
+    .mandala-tl {
+        position: absolute;
+        top: -100px;
+        left: -100px;
+        width: 300px;
+        height: 300px;
+        background: url('images/pattern_niyam.png');
+        background-size: cover;
+        opacity: 0.15;
+        border-radius: 50%;
+    }
+    .mandala-bl {
+        position: absolute;
+        bottom: -100px;
+        left: -100px;
+        width: 300px;
+        height: 300px;
+        background: url('images/pattern_niyam.png');
+        background-size: cover;
+        opacity: 0.15;
+        border-radius: 50%;
+    }
+    .cover-title {
+        font-family: var(--ff-heading);
+        font-size: 3.5rem;
+        color: #14233c;
+        margin: 1rem 0;
+    }
+    .cover-subtitle {
+        font-size: 0.9rem;
+        color: #555;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    .huge-quote {
+        font-family: Georgia, serif;
+        font-size: 8rem;
+        color: #c45b28;
+        line-height: 0.5;
+        margin-bottom: 1rem;
+    }
+    .quote-text {
+        font-size: 1.2rem;
+        color: #384252;
+        line-height: 2;
+        margin-bottom: 2rem;
+    }
+
 </style>
 
 <footer class="footer" role="contentinfo">

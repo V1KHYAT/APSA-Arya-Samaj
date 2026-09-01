@@ -10,6 +10,7 @@ $(document).ready(function() {
         flipbook.turn({
             width: 1000,
             height: 600,
+            page: 2,
             autoCenter: true,
             gradients: true,
             elevation: 50,
