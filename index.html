@@ -7,6 +7,8 @@
   <meta name="description" content="Arya Pratinidhi Sabha of America — Rooted in the eternal wisdom of the Vedas, we bridge authentic spiritual heritage with modern North American life." />
   <link rel="stylesheet" href="css/style.css?v=8" />
   <link rel="stylesheet" href="css/home.css?v=14" />
+  <!-- Leaflet CSS for interactive map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 </head>
 <body>
 
@@ -754,64 +756,6 @@
   <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
 </div>
 
-  <div class="drawer-group">
-    <a href="programs.html" class="nav__link">Programs</a>
-    <div class="drawer-sub">
-      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
-      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
-      <a href="balwadi.html">Balwadi & Online Programs</a>
-      <a href="vayu.html">VAYU (Youth Umbrella)</a>
-      <a href="vedic-village.html">Vedic Village</a>
-      <a href="programs.html#aham">AHAM</a>
-      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
-      <a href="programs.html#paropkaar">Paropkaar Foundation</a>
-      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
-      <a href="programs.html#apn">Arya Professional Network</a>
-      <a href="programs.html#amf">Arya Matrimony Forum</a>
-      <a href="programs.html#vpt">Vedic Purohit Training</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="resources.html" class="nav__link">Vedic Resources</a>
-    <div class="drawer-sub">
-      <a href="resources.html#library">Digital Library</a>
-      <a href="resources.html#practices">Daily Practices</a>
-      <a href="resources.html#audio">Audio & Audio-Visual Guides</a>
-      <a href="resources.html#purohit">Purohit Services & Request Form</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="events.html" class="nav__link">Events</a>
-    <div class="drawer-sub">
-      <a href="events.html#calendar">Central Event Calendar</a>
-      <a href="events.html#mahasammelan">Annual Arya Mahasammelan</a>
-      <a href="events.html#webinars">Regional Webinars & Satsangs</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="news.html" class="nav__link">News & Publications</a>
-    <div class="drawer-sub">
-      <a href="news.html#navrang">Navrang Times Archive</a>
-      <a href="news.html#publications">APSA Publications</a>
-      <a href="news.html#press">Press Releases & Announcements</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="contact.html" class="nav__link">Contact Us</a>
-    <div class="drawer-sub">
-      <a href="contact.html#general">General Contact & Office Location</a>
-      <a href="contact.html#media">Media & Inquiries Form</a>
-    </div>
-  </div>
-
-  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
-  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
-</div>
-
 
 
 
@@ -822,7 +766,7 @@
   <div class="hero__slides">
 
     <!-- Slide 1: The Core Philosophy -->
-    <div class="hero__slide hero__slide--1 active" style="background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.5)), url('images/hero1.png') center/cover;">
+    <div class="hero__slide hero__slide--1 active" style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)), url('images/image 16.png') center/cover;">
       <div class="container hero__content">
         <div class="hero__eyebrow">कृण्वन्तो विश्वमार्यम् &nbsp;|&nbsp; Krinvanto Vishvam Aryam</div>
         <h1 class="hero__title">Make the Universe <span>Noble</span>.</h1>
@@ -836,7 +780,7 @@
     </div>
 
     <!-- Slide 2: Youth & Sanskar -->
-    <div class="hero__slide hero__slide--2" style="background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.5)), url('images/hero2.png') center/cover;">
+    <div class="hero__slide hero__slide--2" style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)), url('images/image 21.png') center/cover;">
       <div class="container hero__content">
         <div class="hero__eyebrow">Promoting Vidya, Dispelling Avidya</div>
         <h1 class="hero__title">Rooted in Truth. <span>Ready for the World</span>.</h1>
@@ -850,7 +794,7 @@
     </div>
 
     <!-- Slide 3: The APSA Footprint -->
-    <div class="hero__slide hero__slide--3" style="background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.5)), url('images/hero3.png') center/cover;">
+    <div class="hero__slide hero__slide--3" style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)), url('images/AryaMahaSammelan2026-671.jpg') center/cover;">
       <div class="container hero__content">
         <div class="hero__eyebrow">Uniting North America Since 1988</div>
         <h1 class="hero__title">A Continental <span>Family</span> of Action.</h1>
@@ -1224,8 +1168,8 @@
 <section class="mahasammelan-split">
   <div class="container">
     
-    <div class="ms-header reveal" style="text-align: center; margin-bottom: 3.5rem;">
-      <img src="images/lotus.png" alt="Lotus symbol" style="display: block; margin: 0 auto 1.5rem auto; height: 75px; width: auto; opacity: 0.85;" />
+    <div class="ms-header reveal" style="text-align: center; margin-bottom: 2.5rem;">
+      <img src="images/lotus.png" alt="Lotus symbol" style="display: block; margin: 0 auto 1rem auto; height: 68px; width: auto; opacity: 0.85;" />
       <h2 class="section-title">The Arya Mahasammelan</h2>
     </div>
 
@@ -1243,14 +1187,29 @@
 
       <div class="ms-card ms-card--saffron">
         <div class="ms-card__overlay">
-          <h3>Save the Date for 2027!</h3>
-          <p>Preparations are already underway for our 37th annual convention.</p>
-          <a href="https://ams.aryasamaj.com" target="_blank" class="btn btn-white">Get Early Updates</a>
+          <h3 class="ms-card__new-title">Save the Date<br>for 2027!</h3>
+          <div class="ms-card__title-line"></div>
+          
+          <p class="ms-card__new-text">Preparations are already underway for our 37th annual convention.</p>
+          
+          <div class="ms-card__divider">
+            <div class="ms-card__divider-dot"></div>
+          </div>
+          
+          <ul class="ms-card__info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              <span>37TH ANNUAL CONVENTION</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>2027 &nbsp;&bull;&nbsp; LOCATION TO BE ANNOUNCED</span>
+            </li>
+          </ul>
+
+          <a href="https://ams.aryasamaj.com" target="_blank" class="btn btn-white ms-card__new-btn">Get Early Updates &rarr;</a>
         </div>
-        <img src="images/mandir.png" alt="Arya Samaj Mandir" class="ms-card__mandir" />
       </div>
-      
-    </div>
   </div>
 </section>
 
@@ -1282,7 +1241,7 @@
     </div>
   </div>
   <div class="samaj-map__visual reveal">
-    <img src="images/map.png" alt="Map of affiliated Arya Samaj chapters across North America" />
+    <div id="interactive-samaj-map" style="width: 100%; height: 500px; z-index: 1;"></div>
   </div>
   <div class="samaj-map__cta">
     <p style="font-size:0.95rem; color:var(--text-muted);">
@@ -1452,6 +1411,102 @@
     // Start initial rotation
     startAutoRotate(0);
   })();
+</script>
+
+<!-- Leaflet JS for interactive map -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // 1. Initialize the map (disable scroll zoom to prevent scroll trapping)
+    var map = L.map('interactive-samaj-map', {
+      scrollWheelZoom: false
+    }).setView([39.8283, -98.5795], 4); // Center of US
+    
+    // 2. Add OpenStreetMap tiles (free, no API key needed)
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    // 3. Define dummy Arya Samaj locations by state
+    var samajLocations = {
+      'CA': [
+        { name: 'Arya Samaj of Southern California', lat: 34.0522, lng: -118.2437 },
+        { name: 'Arya Samaj of Bay Area', lat: 37.7749, lng: -122.4194 }
+      ],
+      'GA': [
+        { name: 'Arya Samaj of Greater Atlanta', lat: 33.7490, lng: -84.3880 }
+      ],
+      'IL': [
+        { name: 'Arya Samaj of Chicagoland', lat: 41.8781, lng: -87.6298 }
+      ],
+      'NJ': [
+        { name: 'Arya Samaj of New Jersey', lat: 40.0583, lng: -74.4057 }
+      ],
+      'NY': [
+        { name: 'Arya Samaj of New York', lat: 40.7128, lng: -74.0060 }
+      ],
+      'ON': [
+        { name: 'Arya Samaj Markham', lat: 43.8561, lng: -79.3370 },
+        { name: 'Toronto Arya Samaj', lat: 43.6510, lng: -79.3470 }
+      ],
+      'TX': [
+        { name: 'Arya Samaj of Greater Houston', lat: 29.7604, lng: -95.3698 },
+        { name: 'Arya Samaj of Dallas', lat: 32.7767, lng: -96.7970 }
+      ]
+    };
+
+    var currentMarkers = [];
+
+    // 4. Handle dropdown selection
+    var selectElement = document.querySelector('.samaj-map__select');
+    var searchButton = document.querySelector('.samaj-map__search .btn-primary');
+
+    function updateMap() {
+      var state = selectElement.value;
+      
+      // Clear existing markers
+      currentMarkers.forEach(function(marker) {
+        map.removeLayer(marker);
+      });
+      currentMarkers = [];
+
+      if (state && samajLocations[state]) {
+        var bounds = L.latLngBounds();
+        var locations = samajLocations[state];
+
+        locations.forEach(function(loc) {
+          var marker = L.marker([loc.lat, loc.lng]).addTo(map);
+          marker.bindPopup('<b>' + loc.name + '</b><br>Join us for weekly satsang.');
+          currentMarkers.push(marker);
+          bounds.extend([loc.lat, loc.lng]);
+        });
+
+        // Fit map to show all markers for the selected state
+        map.flyToBounds(bounds, { padding: [50, 50], maxZoom: 10, duration: 1.5 });
+      } else {
+        // Reset to default view if no state is selected
+        map.flyTo([39.8283, -98.5795], 4, { duration: 1.5 });
+      }
+    }
+
+    // You can bind it to the select change directly, or the search button
+    selectElement.addEventListener('change', updateMap);
+    searchButton.addEventListener('click', updateMap);
+    
+    // Initial render
+    // Show all states initially or just wait? Let's show all initially.
+    var allBounds = L.latLngBounds();
+    Object.keys(samajLocations).forEach(function(st) {
+      samajLocations[st].forEach(function(loc) {
+        var marker = L.marker([loc.lat, loc.lng]).addTo(map);
+        marker.bindPopup('<b>' + loc.name + '</b><br>Join us for weekly satsang.');
+        currentMarkers.push(marker);
+        allBounds.extend([loc.lat, loc.lng]);
+      });
+    });
+    map.fitBounds(allBounds, { padding: [20, 20] });
+  });
 </script>
 </body>
 </html>

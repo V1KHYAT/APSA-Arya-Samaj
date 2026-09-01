@@ -6,23 +6,299 @@
   <title>The Ten Principles (Niyams) of Arya Samaj — APSA</title>
   <meta name="description" content="Explore the Ten Principles (Niyams) of Arya Samaj established by Maharshi Dayanand Saraswati, complete with in-depth philosophical commentary and practical ethical guidelines." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Ten Niyams Dedicated Page Custom Styling ── */
+    <style>
+    /* == Ten Niyams Page == */
     :root {
       --niyam-bg: #f9f5ee;
-      --niyam-card-bg: #fdfbf7;
-      --niyam-border: #ebdcd0;
       --niyam-terracotta: #c45b28;
       --niyam-gold: #ba6d32;
       --niyam-navy: #14233c;
       --niyam-charcoal: #384252;
+      --book-cover: #8B5E3C;
+      --book-spine: #6B4226;
+      --book-page-left: #faf5ed;
+      --book-page-right: #fefcf8;
+    }
+    body { background-color: var(--niyam-bg); }
+
+    /* == Toolbar == */
+    .niyams-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(235, 220, 208, 0.5);
+    }
+    .niyams-toolbar__count {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #717d8e;
+      letter-spacing: 0.02em;
+    }
+    .niyams-toolbar__actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .niyams-toolbar__diamond {
+      color: var(--niyam-terracotta);
+      font-size: 0.85rem;
+      opacity: 0.6;
     }
 
-    body {
-      background-color: var(--niyam-bg);
+    /* == Book Container == */
+    .book-section {
+      padding: 0 0 5rem;
+      background: linear-gradient(180deg, var(--niyam-bg) 0%, #f4efe6 50%, var(--niyam-bg) 100%);
+    }
+    .book-container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .book-outer {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
     }
 
-    /* ── Hero Section (Matching Mockup 1) ── */
+    /* == The Book == */
+    .book {
+      width: 100%;
+      max-width: 960px;
+      background: var(--book-cover);
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.1);
+      position: relative;
+    }
+    .book__spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 520px;
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* == Spine == */
+    .book__spine {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      transform: translateX(-50%);
+      background: linear-gradient(180deg, rgba(107,66,38,0.4) 0%, rgba(107,66,38,0.15) 50%, rgba(107,66,38,0.4) 100%);
+      z-index: 10;
+      pointer-events: none;
+    }
+    .book__spine::before {
+      content: '';
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      height: 100%;
+      top: 0;
+      background: linear-gradient(to right, transparent, rgba(0,0,0,0.06), transparent);
+    }
+
+    /* == Left Page == */
+    .book__page--left {
+      background: var(--book-page-left);
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .book__page--left::after {
+      content: '';
+      position: absolute;
+      right: 0; top: 0; bottom: 0;
+      width: 30px;
+      background: linear-gradient(to left, rgba(0,0,0,0.03), transparent);
+      pointer-events: none;
+    }
+    .page-left__icon {
+      width: 90px; height: 90px;
+      margin-bottom: 1.25rem;
+      color: var(--niyam-terracotta);
+      stroke: var(--niyam-terracotta);
+      fill: none;
+      transition: transform 0.3s ease;
+    }
+    .book:hover .page-left__icon { transform: scale(1.03); }
+    .page-left__ornament {
+      display: flex; align-items: center; gap: 0.5rem;
+      color: var(--niyam-terracotta);
+      font-size: 0.7rem; margin-bottom: 0.5rem; opacity: 0.6;
+    }
+    .page-left__ornament::before, .page-left__ornament::after {
+      content: ''; width: 30px; height: 1px;
+      background: var(--niyam-terracotta); opacity: 0.5;
+    }
+    .page-left__label {
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--niyam-terracotta); margin-bottom: 0.25rem;
+    }
+    .page-left__number {
+      font-family: var(--ff-heading);
+      font-size: 4.5rem; font-weight: 400;
+      color: var(--niyam-terracotta);
+      line-height: 1; margin-bottom: 0.25rem; opacity: 0.85;
+    }
+    .page-left__keyword {
+      font-family: var(--ff-heading);
+      font-size: 1.75rem; font-weight: 400;
+      color: var(--niyam-terracotta); line-height: 1.2;
+    }
+
+    /* == Right Page == */
+    .book__page--right {
+      background: var(--book-page-right);
+      padding: 2.5rem 2.75rem 2.5rem 2.5rem;
+      display: flex; flex-direction: column; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .book__page--right::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 30px;
+      background: linear-gradient(to right, rgba(0,0,0,0.03), transparent);
+      pointer-events: none;
+    }
+    .page-right__watermark {
+      position: absolute; right: -40px; bottom: -40px;
+      width: 280px; height: 280px;
+      opacity: 0.04; pointer-events: none;
+    }
+    .page-right__ribbon {
+      position: absolute; top: -2px; right: 30px;
+      width: 28px; height: 45px;
+      background: var(--niyam-terracotta);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+      z-index: 5;
+    }
+    .page-right__label {
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--niyam-terracotta); margin-bottom: 0.75rem;
+    }
+    .page-right__title {
+      font-family: var(--ff-heading);
+      font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+      font-weight: 400; font-style: italic;
+      color: var(--niyam-navy);
+      line-height: 1.25; margin-bottom: 1.5rem;
+    }
+    .page-right__quote {
+      background: linear-gradient(135deg, #faf4eb 0%, #fef9f2 100%);
+      border: 1px solid #ebdcd0;
+      border-left: 3.5px solid var(--niyam-terracotta);
+      border-radius: 0 10px 10px 0;
+      padding: 1rem 1.35rem; margin-bottom: 1.5rem;
+    }
+    .page-right__quote-label {
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--niyam-terracotta); margin-bottom: 0.35rem;
+    }
+    .page-right__quote-text {
+      font-family: var(--ff-heading);
+      font-size: 1.02rem; font-weight: 400;
+      color: #1e293b; line-height: 1.6; margin: 0;
+    }
+    .page-right__commentary-title {
+      font-family: var(--ff-heading);
+      font-size: 1.05rem; font-weight: 500;
+      color: var(--niyam-terracotta); margin-bottom: 0.45rem;
+    }
+    .page-right__commentary-text {
+      font-size: 0.95rem; line-height: 1.75;
+      color: var(--niyam-charcoal); margin: 0;
+    }
+
+    /* == Page transition == */
+    .book__page--left, .book__page--right { transition: opacity 0.3s ease; }
+    .book--flipping .book__page--left, .book--flipping .book__page--right { opacity: 0; }
+
+    /* == Navigation Arrows == */
+    .book-prev {
+      left: -22px;
+    }
+    .book-next {
+      right: -22px;
+    }
+
+    .book-nav-btn {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 20;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(139, 94, 60, 0.3);
+      background: rgba(255,255,255,0.9);
+      color: var(--book-cover);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.2s ease;
+      flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .book-nav-btn:hover {
+      background: var(--book-cover); color: #ffffff;
+      border-color: var(--book-cover); transform: scale(1.05);
+    }
+    .book-nav-btn:disabled { opacity: 0.3; cursor: not-allowed; transform: none; }
+    .book-nav-btn:disabled:hover {
+      background: rgba(255,255,255,0.9); color: var(--book-cover);
+      border-color: rgba(139, 94, 60, 0.3);
+    }
+    .book-nav-btn svg {
+      width: 18px; height: 18px;
+      stroke: currentColor; fill: none; stroke-width: 2;
+    }
+
+    /* == Dots == */
+    .book-dots {
+      display: flex; align-items: center; justify-content: center;
+      gap: 0.6rem; margin-top: 1.75rem;
+    }
+    .book-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: #d4c8b8; border: none;
+      cursor: pointer; transition: all 0.25s ease; padding: 0;
+    }
+    .book-dot:hover { background: var(--niyam-gold); transform: scale(1.2); }
+    .book-dot.active { background: var(--niyam-terracotta); transform: scale(1.15); }
+
+    /* == Responsive == */
+    @media (max-width: 820px) {
+      .book__spread { grid-template-columns: 1fr; min-height: auto; }
+      .book__spine { left: 0; right: 0; top: auto; width: 100%; height: 3px; transform: none; position: relative; }
+      .book__page--left { padding: 2rem 1.5rem; }
+      .book__page--left::after { display: none; }
+      .book__page--right { padding: 2rem 1.5rem; }
+      .book__page--right::before { display: none; }
+      .page-left__number { font-size: 3rem; }
+      .page-left__keyword { font-size: 1.35rem; }
+      .page-left__icon { width: 70px; height: 70px; }
+      .book-nav-btn { width: 36px; height: 36px; }
+      .book-nav-btn svg { width: 14px; height: 14px; }
+      .page-right__ribbon { display: none; }
+    }
+    @media (max-width: 640px) {
+      .book-outer { flex-direction: column; gap: 0; }
+      .book .book-nav-btn { display: none; }
+      .book-mobile-nav { display: flex !important; justify-content: center; gap: 1rem; margin-top: 1rem; }
+    }
+    .book-mobile-nav { display: none; }
+  
+/* ΓöÇΓöÇ Hero Section (Matching Mockup 1) ΓöÇΓöÇ */
     .niyams-hero-section {
       background: #faf6f0;
       padding: 3.5rem 0 3.5rem;
@@ -132,332 +408,70 @@
       margin: 0;
     }
 
-    /* ── Main Principles Container ── */
-    .niyams-body-section {
-      padding: 4.5rem 0 6rem;
-      background: var(--niyam-bg);
+    
+
+    /* == StPageFlip Custom Pages == */
+    .my-page {
+        background-color: var(--book-page-right);
+        overflow: hidden;
+        box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2.5rem;
     }
-    .niyams-container {
-      max-width: 1060px;
-      margin: 0 auto;
+    .my-page.--left {
+        background-color: var(--book-page-left);
+        border-right: 1px solid rgba(0,0,0,0.05);
     }
-    .niyams-cards-list {
-      display: flex;
-      flex-direction: column;
-      gap: 2.25rem;
+    .my-page.--right {
+        background-color: var(--book-page-right);
+        border-left: 1px solid rgba(0,0,0,0.05);
+    }
+    .page-cover {
+        background-color: var(--book-cover);
+        color: #fff;
+        text-align: center;
+        border: 2px solid var(--book-spine);
+    }
+    .page-cover .page-right__title {
+        color: #fff;
+        margin-top: 50%;
+        transform: translateY(-50%);
+        font-size: 2.5rem;
+    }
+    .stf__wrapper {
+        box-shadow: 0 12px 40px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.1);
+        border-radius: 4px;
+    }
+    .flip-nav-arrows {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 100;
+        width: 48px;
+        height: 48px;
+        background: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        cursor: pointer;
+        border: none;
+    }
+    .flip-nav-arrows:hover {
+        background: #fdfaf6;
+    }
+    #flip-prev { left: -24px; }
+    #flip-next { right: -24px; }
+    .book-outer {
+        position: relative;
+        max-width: 920px;
+        margin: 0 auto;
     }
 
-    /* ── Individual Principle Card (Matching Mockup 2) ── */
-    .niyam-card {
-      background: var(--niyam-card-bg);
-      border: 1px solid var(--niyam-border);
-      border-radius: 20px;
-      padding: 2.25rem 2.25rem 2.25rem 2rem;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
-      display: grid;
-      grid-template-columns: 148px 1fr;
-      gap: 2.5rem;
-      align-items: start;
-      transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .niyam-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 119px;
-      height: 110px;
-      background-image: url('images/pattern_niyam.png');
-      background-size: contain;
-      background-position: bottom left;
-      background-repeat: no-repeat;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 1;
-      transition: opacity 0.3s ease;
-    }
-    .niyam-card.is-closed::after {
-      opacity: 0;
-    }
-    .niyam-card:hover {
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-      border-color: rgba(196, 91, 40, 0.35);
-    }
-
-    /* Left Arched Pill Badge with Detailed Vedic Line Art */
-    .niyam-card__arch {
-      border: 1px solid rgba(210, 165, 125, 0.55);
-      border-radius: 48px;
-      background: linear-gradient(180deg, #fbf7ef 0%, #fefcf9 100%);
-      padding: 1.85rem 0.75rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      box-shadow: inset 0 0 0 4px #ffffff, 0 2px 8px rgba(0, 0, 0, 0.02);
-      position: relative;
-    }
-    .niyam-arch__icon-wrap {
-      width: 58px;
-      height: 58px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 0.35rem;
-    }
-    .niyam-arch__icon-wrap svg {
-      width: 50px;
-      height: 50px;
-      stroke: var(--niyam-terracotta);
-      color: var(--niyam-terracotta);
-      fill: none;
-      transition: transform 0.3s ease;
-    }
-    .niyam-card:hover .niyam-arch__icon-wrap svg {
-      transform: scale(1.05);
-    }
-    .niyam-arch__divider {
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-      color: var(--niyam-terracotta);
-      font-size: 0.7rem;
-      margin: 0.6rem 0;
-      opacity: 0.75;
-    }
-    .niyam-arch__divider::before,
-    .niyam-arch__divider::after {
-      content: '';
-      width: 14px;
-      height: 1px;
-      background: var(--niyam-terracotta);
-      opacity: 0.5;
-    }
-    .niyam-arch__num {
-      font-family: var(--ff-heading);
-      font-size: 1.85rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      line-height: 1;
-      margin-bottom: 0.3rem;
-    }
-    .niyam-arch__keyword {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      line-height: 1.2;
-    }
-    .niyam-arch__ornament {
-      color: var(--niyam-terracotta);
-      font-size: 0.75rem;
-      margin-top: 0.75rem;
-      opacity: 0.65;
-    }
-
-    /* Right Content Area */
-    .niyam-card__content {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    /* Header Row (Title & Toggle Button) */
-    .niyam-card__header-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-      cursor: pointer;
-      user-select: none;
-      border-radius: 8px;
-      padding: 0.25rem 0.5rem;
-      margin: -0.25rem -0.5rem;
-      transition: background 0.2s ease;
-    }
-    .niyam-card__header-row:focus-visible {
-      outline: 2px solid var(--niyam-terracotta);
-      outline-offset: 2px;
-    }
-    .niyam-card__heading {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--niyam-navy);
-      line-height: 1.3;
-      margin: 0;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-    .niyam-toggle-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: var(--niyam-terracotta);
-      color: #ffffff;
-      border: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      flex-shrink: 0;
-      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 2px 6px rgba(196, 91, 40, 0.3);
-    }
-    .niyam-toggle-btn:hover {
-      background: #ad4c1e;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 10px rgba(196, 91, 40, 0.4);
-    }
-    .niyam-toggle-btn:active {
-      transform: scale(0.96);
-    }
-    .niyam-toggle-btn:focus-visible {
-      outline: 2px solid var(--niyam-navy);
-      outline-offset: 2px;
-    }
-    .niyam-toggle-btn svg {
-      width: 16px;
-      height: 16px;
-      stroke: currentColor;
-      stroke-width: 2.4;
-      fill: none;
-      transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
-    }
-    .niyam-card.is-closed .niyam-toggle-btn svg {
-      transform: rotate(180deg);
-    }
-
-    /* Collapsible Body with Smooth Transition */
-    .niyam-card__body {
-      display: flex;
-      flex-direction: column;
-      gap: 1.35rem;
-      overflow: hidden;
-      max-height: 1200px;
-      opacity: 1;
-      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, margin 0.3s ease;
-    }
-    .niyam-card.is-closed .niyam-card__body {
-      max-height: 0;
-      opacity: 0;
-      margin-top: -0.5rem;
-      pointer-events: none;
-    }
-
-    /* Quote Box for The Sacred Principle */
-    .niyam-quote-box {
-      background: #faf4eb;
-      border: 1px solid var(--niyam-border);
-      border-left: 3.5px solid var(--niyam-terracotta);
-      border-radius: 0 12px 12px 0;
-      padding: 1.25rem 1.6rem;
-    }
-    .niyam-quote-box__label {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--niyam-terracotta);
-      margin-bottom: 0.45rem;
-    }
-    .niyam-quote-box__text {
-      font-family: var(--ff-heading);
-      font-size: 1.12rem;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.6;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* Commentary Block */
-    .niyam-commentary-block {
-      padding-top: 0.25rem;
-    }
-    .niyam-commentary-block__title {
-      font-family: var(--ff-heading);
-      font-size: 1.15rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      margin: 0 0 0.55rem;
-      letter-spacing: -0.01em;
-    }
-    .niyam-commentary-block__text {
-      font-size: 1.02rem;
-      line-height: 1.78;
-      color: var(--niyam-charcoal);
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* Expand / Collapse All Bar */
-    .niyams-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1.75rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid rgba(235, 220, 208, 0.6);
-    }
-    .niyams-toolbar__count {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: #717d8e;
-    }
-    .niyams-toolbar__btn {
-      background: transparent;
-      border: 1px solid var(--niyam-border);
-      color: var(--niyam-terracotta);
-      font-family: var(--ff-heading);
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 0.35rem 0.85rem;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-    }
-    .niyams-toolbar__btn:hover {
-      background: #faf4eb;
-      border-color: var(--niyam-terracotta);
-    }
-    .niyams-toolbar__btn:active {
-      transform: scale(0.96);
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 820px) {
-      .niyam-card {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-        padding: 1.75rem 1.5rem;
-      }
-      .niyam-card__arch {
-        flex-direction: row;
-        border-radius: 20px;
-        padding: 1rem 1.5rem;
-        gap: 1.25rem;
-        justify-content: flex-start;
-      }
-      .niyam-arch__divider,
-      .niyam-arch__ornament {
-        display: none;
-      }
-      .niyam-arch__num {
-        font-size: 1.5rem;
-        margin: 0;
-      }
-      .niyam-arch__keyword {
-        font-size: 1.2rem;
-      }
-      .niyams-main-title {
-        font-size: 2.2rem;
-      }
-    }
-  </style>
+</style>
 </head>
 <body>
 
@@ -1205,64 +1219,6 @@
   <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
 </div>
 
-  <div class="drawer-group">
-    <a href="programs.html" class="nav__link">Programs</a>
-    <div class="drawer-sub">
-      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
-      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
-      <a href="balwadi.html">Balwadi & Online Programs</a>
-      <a href="vayu.html">VAYU (Youth Umbrella)</a>
-      <a href="vedic-village.html">Vedic Village</a>
-      <a href="programs.html#aham">AHAM</a>
-      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
-      <a href="programs.html#paropkaar">Paropkaar Foundation</a>
-      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
-      <a href="programs.html#apn">Arya Professional Network</a>
-      <a href="programs.html#amf">Arya Matrimony Forum</a>
-      <a href="programs.html#vpt">Vedic Purohit Training</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="resources.html" class="nav__link">Vedic Resources</a>
-    <div class="drawer-sub">
-      <a href="resources.html#library">Digital Library</a>
-      <a href="resources.html#practices">Daily Practices</a>
-      <a href="resources.html#audio">Audio & Audio-Visual Guides</a>
-      <a href="resources.html#purohit">Purohit Services & Request Form</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="events.html" class="nav__link">Events</a>
-    <div class="drawer-sub">
-      <a href="events.html#calendar">Central Event Calendar</a>
-      <a href="events.html#mahasammelan">Annual Arya Mahasammelan</a>
-      <a href="events.html#webinars">Regional Webinars & Satsangs</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="news.html" class="nav__link">News & Publications</a>
-    <div class="drawer-sub">
-      <a href="news.html#navrang">Navrang Times Archive</a>
-      <a href="news.html#publications">APSA Publications</a>
-      <a href="news.html#press">Press Releases & Announcements</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="contact.html" class="nav__link">Contact Us</a>
-    <div class="drawer-sub">
-      <a href="contact.html#general">General Contact & Office Location</a>
-      <a href="contact.html#media">Media & Inquiries Form</a>
-    </div>
-  </div>
-
-  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
-  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
-</div>
-
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION (Matching Mockup 1)
      ═══════════════════════════════════════════════════════════ -->
@@ -1309,629 +1265,123 @@
 <!-- ═══════════════════════════════════════════════════════════
      PRINCIPLES LIST (Matching Mockup 2 with Vedic Line Art Illustrations)
      ═══════════════════════════════════════════════════════════ -->
-<main class="niyams-body-section">
-  <div class="container niyams-container">
-    
-    <!-- Controls Toolbar -->
+<main class="book-section">
+  <div class="container book-container">
     <div class="niyams-toolbar">
       <div class="niyams-toolbar__count">10 Core Ethical Principles</div>
-      <div style="display:flex; gap:0.5rem;">
-        <button type="button" class="niyams-toolbar__btn" id="expand-all-btn">Expand All</button>
-        <button type="button" class="niyams-toolbar__btn" id="collapse-all-btn">Collapse All</button>
+      <div class="niyams-toolbar__actions">
+        <span class="niyams-toolbar__diamond">&#10070;</span>
       </div>
     </div>
+    <div class="book-outer">
+      <button aria-label="Previous Page" class="flip-nav-arrows" id="flip-prev">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
 
-    <div class="niyams-cards-list" role="list">
+      <div class="book" id="book">
 
-      <!-- 1. The First Principle -->
-      <article class="niyam-card" id="niyam-1" role="listitem">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="14" y1="52" x2="50" y2="52" />
-              <line x1="18" y1="48" x2="46" y2="48" />
-              <polygon points="20 48, 23 42, 41 42, 44 48" stroke-width="1.5" />
-              <line x1="22" y1="45" x2="42" y2="45" stroke-dasharray="1.5 2" />
-              <line x1="25" y1="42" x2="39" y2="42" stroke-width="2" />
-              <path d="M32 10 C34 16, 42 22, 42 30 C42 38, 36 41, 32 41 C28 41, 22 38, 22 30 C22 23, 29 18, 32 10 Z" />
-              <path d="M26 36 C24 30, 26 24, 30 20 C29 24, 31 27, 34 29" />
-              <path d="M38 35 C40 31, 39 25, 35 21 C36 24, 34 28, 32 30" />
-              <path d="M32 24 C34 28, 36 32, 34 37 C33 39, 31 39, 30 37 C28 33, 30 28, 32 24 Z" />
-              <circle cx="32" cy="6" r="1.2" fill="currentColor" />
-              <circle cx="42" cy="14" r="1" fill="currentColor" />
-              <circle cx="22" cy="16" r="1" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">01</div>
-          <div class="niyam-arch__keyword">ज्ञान</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
+      <div class="my-page page-cover" data-density="hard">
+         <div class="page-right__title">The 10 Niyams</div>
+      </div>
 
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">1. The First Principle: The Source of True Knowledge</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                The first (efficient) cause of all true knowledge and all that is known through knowledge is Eeshwar (the Supreme, i.e. GOD).
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                An efficient cause is the force that brings something into existence. Just as Eeshwar shapes timeless, formless Prakriti into the physical universe, He is the ultimate source of all reality. For the Arya Samaj, God is Truth, and true knowledge—whether realized through everyday awareness, deep yogic intuition, or the foundational insights of the ancient Rishis—stems directly from Him. Our faith, at its core, is a commitment to seeking and living by that Truth.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. The Second Principle -->
-      <article class="niyam-card" id="niyam-2">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="32" cy="32" r="7" stroke-width="1.6" />
-              <circle cx="32" cy="32" r="2.5" fill="currentColor" />
-              <path d="M32 20 C35 23, 35 27, 32 27 C29 27, 29 23, 32 20 Z" />
-              <path d="M32 44 C35 41, 35 37, 32 37 C29 37, 29 41, 32 44 Z" />
-              <path d="M20 32 C23 35, 27 35, 27 32 C27 29, 23 29, 20 32 Z" />
-              <path d="M44 32 C41 35, 37 35, 37 32 C37 29, 41 29, 44 32 Z" />
-              <circle cx="32" cy="32" r="14" stroke-dasharray="2 3" stroke-width="1.2" />
-              <circle cx="32" cy="32" r="20" stroke-width="1" opacity="0.6" />
-              <line x1="32" y1="6" x2="32" y2="12" stroke-width="1.8" />
-              <line x1="32" y1="52" x2="32" y2="58" stroke-width="1.8" />
-              <line x1="6" y1="32" x2="12" y2="32" stroke-width="1.8" />
-              <line x1="52" y1="32" x2="58" y2="32" stroke-width="1.8" />
-              <line x1="14" y1="14" x2="18" y2="18" stroke-width="1.4" />
-              <line x1="50" y1="14" x2="46" y2="18" stroke-width="1.4" />
-              <line x1="14" y1="50" x2="18" y2="46" stroke-width="1.4" />
-              <line x1="50" y1="50" x2="46" y2="46" stroke-width="1.4" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">02</div>
-          <div class="niyam-arch__keyword">ईश्वर</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">2. The Second Principle: The Nature of God</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                Eeshwar (GOD) is existent, intelligent, and blissful. He is formless, omniscient, just, merciful, unborn, endless, unchangeable, beginningless, unequalled, the support of all, the master of all, omnipresent, immanent, unaging, immortal, fearless, eternal, and holy, and the maker of all. He alone is to be worthy of worship.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                The Second Principle outlines the nature of Parameshvara (God) as Sat-Chit-Ananda—pure Existence, Consciousness, and Bliss. As a formless, infinite, and changeless Spirit, God is beyond birth, death, or physical limitation. Unbound by fear or hatred, He perfectly balances mercy and justice, providing everything souls need to live and reap the results of their actions. He is entirely self-sufficient, requiring no external help. Because God is formless (Nirakara) and purely equitable, Arya Samaj rejects flattery, idols, and the doctrine of divine incarnation—no human or creature can replace Him. Instead, true worship is reserved for God alone.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. The Third Principle -->
-      <article class="niyam-card" id="niyam-3">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 28 C20 25, 28 27, 32 30 C36 27, 44 25, 52 28 L52 44 C44 41, 36 43, 32 46 C28 43, 20 41, 12 44 Z" />
-              <line x1="32" y1="30" x2="32" y2="46" stroke-width="1.6" />
-              <line x1="17" y1="33" x2="27" y2="34" stroke-width="1.2" />
-              <line x1="17" y1="37" x2="27" y2="38" stroke-width="1.2" />
-              <line x1="37" y1="34" x2="47" y2="33" stroke-width="1.2" />
-              <line x1="37" y1="38" x2="47" y2="37" stroke-width="1.2" />
-              <path d="M16 46 L48 57" stroke-width="1.8" />
-              <path d="M48 46 L16 57" stroke-width="1.8" />
-              <line x1="22" y1="57" x2="42" y2="57" stroke-width="1.3" />
-              <path d="M32 14 L32 20" stroke-width="1.5" />
-              <path d="M24 16 L27 21" stroke-width="1.3" />
-              <path d="M40 16 L37 21" stroke-width="1.3" />
-              <circle cx="32" cy="10" r="1.2" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">03</div>
-          <div class="niyam-arch__keyword">वेद</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">3. The Third Principle: The Authority of the Vedas</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                The Vedas are the scriptures of all true knowledge. It is the paramount duty of Aryas to read them, teach them, recite them, and hear them being read.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                The Vedas are the primary source of all true knowledge. It is our duty as Aryas to study, teach, recite, and listen to these sacred scriptures, using them as our guide for spiritual growth.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 4. The Fourth Principle -->
-      <article class="niyam-card" id="niyam-4">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="32" y1="12" x2="32" y2="52" stroke-width="2" />
-              <circle cx="32" cy="11" r="2.5" />
-              <path d="M22 52 L42 52 M26 56 L38 56" stroke-width="1.8" />
-              <path d="M14 20 L32 17 L50 20" stroke-width="2" />
-              <line x1="14" y1="20" x2="8" y2="33" stroke-width="1.2" />
-              <line x1="14" y1="20" x2="20" y2="33" stroke-width="1.2" />
-              <path d="M7 33 Q14 38 21 33" stroke-width="1.6" />
-              <polygon points="14 25, 17 28, 14 31, 11 28" stroke-width="1.3" fill="currentColor" fill-opacity="0.18" />
-              <line x1="50" y1="20" x2="44" y2="37" stroke-width="1.2" />
-              <line x1="50" y1="20" x2="56" y2="37" stroke-width="1.2" />
-              <path d="M43 37 Q50 42 57 37" stroke-width="1.6" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">04</div>
-          <div class="niyam-arch__keyword">सत्य</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">4. The Fourth Principle: Truth over Untruth</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                One should always be ready to accept truth and renounce untruth.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                We are committed to seeking the truth above all else. We remain open to new understanding and are always ready to renounce any belief that is proven false.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 5. The Fifth Principle -->
-      <article class="niyam-card" id="niyam-5">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="32" cy="32" r="24" stroke-width="1.6" />
-              <circle cx="32" cy="32" r="20" stroke-width="1" stroke-dasharray="3 3" />
-              <circle cx="32" cy="32" r="6" stroke-width="1.6" />
-              <circle cx="32" cy="32" r="2" fill="currentColor" />
-              <line x1="32" y1="8" x2="32" y2="26" stroke-width="1.6" />
-              <line x1="32" y1="38" x2="32" y2="56" stroke-width="1.6" />
-              <line x1="8" y1="32" x2="26" y2="32" stroke-width="1.6" />
-              <line x1="38" y1="32" x2="56" y2="32" stroke-width="1.6" />
-              <line x1="15" y1="15" x2="28" y2="28" stroke-width="1.4" />
-              <line x1="49" y1="49" x2="36" y2="36" stroke-width="1.4" />
-              <line x1="49" y1="15" x2="36" y2="28" stroke-width="1.4" />
-              <line x1="15" y1="49" x2="28" y2="36" stroke-width="1.4" />
-              <circle cx="32" cy="8" r="1.5" fill="currentColor" />
-              <circle cx="32" cy="56" r="1.5" fill="currentColor" />
-              <circle cx="8" cy="32" r="1.5" fill="currentColor" />
-              <circle cx="56" cy="32" r="1.5" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">05</div>
-          <div class="niyam-arch__keyword">धर्म</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">5. The Fifth Principle: Action Guided by Dharma</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                All acts ought to be performed in conformity to Dharma i.e., after deliberating what is right and wrong.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                Our actions must align with Dharma. Before acting, we weigh right against wrong, ensuring our behavior is guided by moral principles rather than impulse.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 6. The Sixth Principle -->
-      <article class="niyam-card" id="niyam-6">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="32" cy="26" r="14" stroke-width="1.6" />
-              <path d="M22 20 C26 22, 28 27, 26 31 C24 35, 27 38, 30 39" stroke-width="1.2" />
-              <path d="M38 14 C36 17, 39 21, 43 23 C45 24, 46 27, 44 30" stroke-width="1.2" />
-              <line x1="18" y1="26" x2="46" y2="26" stroke-dasharray="2 2" stroke-width="1" />
-              <path d="M12 42 C16 48, 24 53, 32 54 C40 53, 48 48, 52 42" stroke-width="1.8" />
-              <path d="M12 42 C14 36, 20 38, 25 43" stroke-width="1.3" />
-              <path d="M52 42 C50 36, 44 38, 39 43" stroke-width="1.3" />
-              <path d="M32 10 C32 6, 36 4, 38 4 C38 8, 34 10, 32 10 Z" fill="currentColor" fill-opacity="0.2" />
-              <path d="M32 10 C32 6, 28 4, 26 4 C26 8, 30 10, 32 10 Z" fill="currentColor" fill-opacity="0.2" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">06</div>
-          <div class="niyam-arch__keyword">कल्याण</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">6. The Sixth Principle: Universal Welfare</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                The prime object of the Arya Samaj is to do good to the world, i.e., to ameliorate physical, spiritual and social welfare of all.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                The mission of the Arya Samaj is to uplift the world. We work to improve the physical, spiritual, and social well-being of all, actively engaging in service that creates a positive impact.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 7. The Seventh Principle -->
-      <article class="niyam-card" id="niyam-7">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M32 53 C18 43, 8 32, 8 20 C8 12, 14 6, 22 6 C27 6, 30 9, 32 12 C34 9, 37 6, 42 6 C50 6, 56 12, 56 20 C56 32, 46 43, 32 53 Z" stroke-width="1.6" />
-              <line x1="32" y1="18" x2="32" y2="40" stroke-width="1.6" />
-              <line x1="20" y1="24" x2="44" y2="24" stroke-width="1.6" />
-              <line x1="20" y1="24" x2="16" y2="32" stroke-width="1.2" />
-              <line x1="20" y1="24" x2="24" y2="32" stroke-width="1.2" />
-              <path d="M15 32 Q20 36 25 32" stroke-width="1.4" />
-              <line x1="44" y1="24" x2="40" y2="32" stroke-width="1.2" />
-              <line x1="44" y1="24" x2="48" y2="32" stroke-width="1.2" />
-              <path d="M39 32 Q44 36 49 32" stroke-width="1.4" />
-              <circle cx="32" cy="18" r="2" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">07</div>
-          <div class="niyam-arch__keyword">न्याय</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">7. The Seventh Principle: Love and Justice</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                All ought to be treated with affection, Justice, righteousness and due regard to their merits.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                We treat every individual with affection, justice, and respect. We recognize the inherent merit in others and act with compassion and fairness in all our dealings.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 8. The Eighth Principle -->
-      <article class="niyam-card" id="niyam-8">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 38 C14 47, 22 53, 32 53 C42 53, 50 47, 50 38 L54 36 C54 33, 50 33, 46 36 L18 36 C14 33, 10 33, 10 36 Z" stroke-width="1.6" />
-              <path d="M24 53 L22 58 L42 58 L40 53" stroke-width="1.4" />
-              <line x1="18" y1="58" x2="46" y2="58" stroke-width="1.8" />
-              <path d="M32 10 C34 16, 40 22, 40 28 C40 33, 36 36, 32 36 C28 36, 24 33, 24 28 C24 22, 30 16, 32 10 Z" stroke-width="1.6" />
-              <path d="M32 20 C34 24, 35 27, 34 30 C33 32, 31 32, 30 30 C29 27, 30 24, 32 20 Z" fill="currentColor" fill-opacity="0.2" />
-              <line x1="32" y1="5" x2="32" y2="2" stroke-width="1.6" />
-              <line x1="45" y1="12" x2="49" y2="9" stroke-width="1.4" />
-              <line x1="19" y1="12" x2="15" y2="9" stroke-width="1.4" />
-              <line x1="52" y1="23" x2="57" y2="22" stroke-width="1.4" />
-              <line x1="12" y1="23" x2="7" y2="22" stroke-width="1.4" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">08</div>
-          <div class="niyam-arch__keyword">विद्या</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">8. The Eighth Principle: Promoting Knowledge</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                One should promote Vidya (realization of true knowledge) and dispel Avidya (ignorance).
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                We actively promote Vidya (real knowledge) while working to dispel Avidya (ignorance). Our goal is to replace confusion with clarity, fostering an environment of learning and enlightenment.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 9. The Ninth Principle -->
-      <article class="niyam-card" id="niyam-9">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M32 16 C34 24, 38 30, 32 46 C26 30, 30 24, 32 16 Z" stroke-width="1.6" />
-              <path d="M32 30 C39 24, 48 27, 49 37 C46 44, 38 46, 32 46" stroke-width="1.4" />
-              <path d="M32 30 C25 24, 16 27, 15 37 C18 44, 26 46, 32 46" stroke-width="1.4" />
-              <path d="M32 36 C42 33, 53 38, 54 47 C48 51, 39 49, 32 46" stroke-width="1.3" />
-              <path d="M32 36 C22 33, 11 38, 10 47 C16 51, 25 49, 32 46" stroke-width="1.3" />
-              <path d="M12 55 C20 50, 26 53, 32 53 C38 53, 44 50, 52 55" stroke-width="1.8" />
-              <circle cx="32" cy="11" r="1.5" fill="currentColor" />
-              <circle cx="20" cy="18" r="1" fill="currentColor" />
-              <circle cx="44" cy="18" r="1" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">09</div>
-          <div class="niyam-arch__keyword">सहयोग</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">9. The Ninth Principle: Shared Success</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                One should not be content with one’s own welfare alone, but should strive for one’s own welfare in the welfare of all.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                We recognize that individual growth is inseparable from social progress. We strive for our own success by contributing to the welfare of others, understanding that our well-being is deeply connected to the community.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 10. The Tenth Principle -->
-      <article class="niyam-card" id="niyam-10">
-        <div class="niyam-card__arch">
-          <div class="niyam-arch__icon-wrap">
-            <svg viewBox="0 0 64 64" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M32 8 C46 8, 52 14, 52 28 C52 44, 38 54, 32 58 C26 54, 12 44, 12 28 C12 14, 18 8, 32 8 Z" stroke-width="1.7" />
-              <path d="M32 13 C43 13, 47 18, 47 29 C47 41, 36 49, 32 52 C28 49, 17 41, 17 29 C17 18, 21 13, 32 13 Z" stroke-width="1" stroke-dasharray="2.5 2" />
-              <line x1="32" y1="28" x2="32" y2="44" stroke-width="2" />
-              <path d="M28 28 L36 28 L34 32 L30 32 Z" stroke-width="1.4" />
-              <path d="M32 17 C34 21, 37 23, 35 27 C33 28, 31 28, 29 27 C27 23, 30 21, 32 17 Z" stroke-width="1.4" fill="currentColor" fill-opacity="0.2" />
-              <circle cx="24" cy="30" r="1.3" fill="currentColor" />
-              <circle cx="40" cy="30" r="1.3" fill="currentColor" />
-            </svg>
-          </div>
-          <div class="niyam-arch__divider">❖</div>
-          <div class="niyam-arch__num">10</div>
-          <div class="niyam-arch__keyword">कर्तव्य</div>
-          <div class="niyam-arch__ornament">❖</div>
-        </div>
-
-        <div class="niyam-card__content">
-          <div class="niyam-card__header-row">
-            <h2 class="niyam-card__heading">10. The Tenth Principle: Social Duty vs. Personal Liberty</h2>
-            <button class="niyam-toggle-btn" aria-label="Toggle principle details">
-              <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
-            </button>
-          </div>
-
-          <div class="niyam-card__body">
-            <div class="niyam-quote-box">
-              <div class="niyam-quote-box__label">The Sacred Principle</div>
-              <p class="niyam-quote-box__text">
-                In all matters affecting the well-being of the society the individual should subordinate his personal likings. In matters affecting him alone one should enjoy the freedom of action.
-              </p>
-            </div>
-
-            <div class="niyam-commentary-block">
-              <h4 class="niyam-commentary-block__title">Philosophical Commentary</h4>
-              <p class="niyam-commentary-block__text">
-                We balance personal freedom with social duty. While we enjoy individual liberty, we willingly prioritize the common good whenever the well-being of society depends on our commitment.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</main>
-
-<!-- FOOTER -->
-<footer class="footer" role="contentinfo">
-  <div class="container">
-    <div class="footer__top" style="grid-template-columns: 1fr 1fr; gap:4rem;">
-      <div>
-        <div class="footer__col-title">Subscribe for Updates</div>
-        <p class="footer__tagline" style="margin-bottom:1rem">
-          Get the latest event announcements, weekly Zoom links, and new issues of Navrang Times delivered to your inbox.
-        </p>
-        <div class="footer__newsletter">
-          <input type="email" placeholder="Enter your email address" aria-label="Subscribe to newsletter" />
-          <button type="button">Subscribe</button>
+      <div class="my-page --left">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">01</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">God is the primary source of all true knowledge</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            God is the primary source of all true knowledge and of all that is known by its means. He is the efficient cause of the universe, all-knowing, eternal, and without form.
         </div>
       </div>
 
-      <div>
-        <div class="footer__col-title">Quick Links</div>
-        <ul class="footer__links">
-          <li><a href="about.html" class="footer__link">About APSA</a></li>
-          <li><a href="ten-niyams.html" class="footer__link">The 10 Principles</a></li>
-          <li><a href="leadership.html" class="footer__link">Leadership</a></li>
-          <li><a href="governance.html" class="footer__link">Constitution &amp; Governance</a></li>
-          <li><a href="directory.html" class="footer__link">Affiliated Directory</a></li>
-          <li><a href="get-involved.html" class="footer__link">Get Involved</a></li>
-          <li><a href="contact.html" class="footer__link">Contact Us</a></li>
-        </ul>
+      <div class="my-page --right">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">02</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">God is existent, conscious and all-blissful</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            God is existent, conscious and all-blissful. He is formless, omnipotent, just, merciful, unborn, infinite, unchangeable, beginningless, incomparable, the support of all, the lord of all, all-pervading, omniscient, imperishable, immortal, exempt from fear, eternal, holy and the maker of the universe. To Him alone worship is due.
+        </div>
       </div>
+
+      <div class="my-page --left">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">03</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">The Vedas are the books of true knowledge</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            The Vedas are the scriptures of true knowledge. It is the paramount duty of every Arya to read them, to teach them to others, to hear them, and to recite them to others.
+        </div>
+      </div>
+
+      <div class="my-page --right">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">04</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Always be ready to accept truth and renounce untruth</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            One should always be ready to accept truth and renounce untruth. All actions should be performed in conformity with Dharma, that is, after due reflection upon what is right and wrong.
+        </div>
+      </div>
+
+      <div class="my-page --left">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">05</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">All acts should conform to Dharma</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            All acts should be performed in accordance with Dharma, that is, after due consideration of truth and falsehood, right and wrong. Dharma is the path of righteousness that leads to spiritual progress.
+        </div>
+      </div>
+
+      <div class="my-page --right">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">06</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">The prime object is to do good to the world</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            The prime object of the Arya Samaj is to do good to the whole world, that is, to ameliorate the physical, spiritual, and social conditions of all humankind.
+        </div>
+      </div>
+
+      <div class="my-page --left">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">07</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Conduct guided by love and justice</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            Our conduct towards all should be guided by love, by righteousness, and by justice. We should treat others as we would want to be treated ourselves.
+        </div>
+      </div>
+
+      <div class="my-page --right">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">08</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Dispel ignorance, promote knowledge</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            We should dispel Avidya (ignorance) and promote Vidya (knowledge). It is the duty of every individual to seek and share true knowledge for the advancement of humanity.
+        </div>
+      </div>
+
+      <div class="my-page --left">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">09</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Not content with one's own good alone</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            One should not be content with one's own good alone, but should consider the well-being of others as well. The elevation of all is what we should aim at, subordinating individual interest to the general good.
+        </div>
+      </div>
+
+      <div class="my-page --right">
+        <div class="page-left__label">Principle</div>
+        <div class="page-left__number">10</div>
+        <h3 class="page-left__keyword" style="font-size: 1.5rem; margin-bottom: 1rem;">Individual freedom within social welfare</h3>
+        <div class="niyam-text" style="font-size: 1rem; color: var(--niyam-charcoal); line-height: 1.6;">
+            All persons should subordinate themselves to the laws of society calculated to promote the well-being of all. They should be free in regard to individualistic matters, such as personal worship and spiritual pursuits.
+        </div>
+      </div>
+
+      <div class="my-page page-cover" data-density="hard">
+         <div class="page-right__title" style="font-size: 1.5rem;">Arya Samaj</div>
+      </div>
+
+      </div>
+
+      <button aria-label="Next Page" class="flip-nav-arrows" id="flip-next">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
     </div>
 
-    <div class="footer__bottom" style="justify-content:center; padding: 2rem 0; flex-direction:column; align-items:center; gap:0.5rem;">
-      <span style="font-family:var(--ff-heading); color:var(--gold-light); font-size:0.85rem; letter-spacing:0.1em;">कृण्वन्तो विश्वमार्यम् &nbsp;|&nbsp; Making the world noble through knowledge and deeds.</span>
-      <span>Copyright &copy; 2026 Arya Pratinidhi Sabha America (APSA). All Rights Reserved.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="js/main.js?v=8"></script>
-<script>
-  // Accordion Expand/Collapse Behavior with Keyboard & Toolbar Controls
-  document.addEventListener('DOMContentLoaded', () => {
-    const cards = document.querySelectorAll('.niyam-card');
-    const expandAllBtn = document.getElementById('expand-all-btn');
-    const collapseAllBtn = document.getElementById('collapse-all-btn');
-    
-    cards.forEach((card, index) => {
-      const headerRow = card.querySelector('.niyam-card__header-row');
-      const toggleBtn = card.querySelector('.niyam-toggle-btn');
-      const cardBody = card.querySelector('.niyam-card__body');
-      
-      const bodyId = `niyam-body-${index + 1}`;
-      if (cardBody) cardBody.id = bodyId;
-
-      headerRow.setAttribute('tabindex', '0');
-      headerRow.setAttribute('role', 'button');
-      headerRow.setAttribute('aria-expanded', 'true');
-      headerRow.setAttribute('aria-controls', bodyId);
-      toggleBtn.setAttribute('aria-expanded', 'true');
-      toggleBtn.setAttribute('aria-controls', bodyId);
-
-      const toggleCard = () => {
-        const isClosed = card.classList.toggle('is-closed');
-        const isExpanded = !isClosed;
-        headerRow.setAttribute('aria-expanded', isExpanded.toString());
-        toggleBtn.setAttribute('aria-expanded', isExpanded.toString());
-      };
-
-      headerRow.addEventListener('click', toggleCard);
-      headerRow.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          toggleCard();
-        }
-      });
-
-      toggleBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        toggleCard();
-      });
-    });
-
-    if (expandAllBtn && collapseAllBtn) {
-      expandAllBtn.addEventListener('click', () => {
-        cards.forEach(card => {
-          card.classList.remove('is-closed');
-          const headerRow = card.querySelector('.niyam-card__header-row');
-          const toggleBtn = card.querySelector('.niyam-toggle-btn');
-          if (headerRow) headerRow.setAttribute('aria-expanded', 'true');
-          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
-        });
-      });
-
-      collapseAllBtn.addEventListener('click', () => {
-        cards.forEach(card => {
-          card.classList.add('is-closed');
-          const headerRow = card.querySelector('.niyam-card__header-row');
-          const toggleBtn = card.querySelector('.niyam-toggle-btn');
-          if (headerRow) headerRow.setAttribute('aria-expanded', 'false');
-          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-  });
-</script>
-</body>
-</html>

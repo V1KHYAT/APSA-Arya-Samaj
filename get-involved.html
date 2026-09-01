@@ -6,6 +6,7 @@
   <title>Get Involved — Volunteer & Seva Initiatives — APSA</title>
   <meta name="description" content="Connect with national volunteer committees, disaster relief seva initiatives, youth mentorship programs, and register to volunteer with APSA." />
   <link rel="stylesheet" href="css/style.css?v=8" />
+  <link rel="stylesheet" href="css/about.css?v=14" />
   <style>
     /* ── Get Involved Custom Styling ── */
     :root {
@@ -23,136 +24,7 @@
       background-color: var(--inv-bg);
     }
 
-    /* ── Hero Header ── */
-    .inv-hero-section {
-      background: #faf6f0;
-      padding: 3.5rem 0 3.5rem;
-      border-bottom: 1px solid var(--inv-border);
-      position: relative;
-    }
 
-    .inv-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .inv-breadcrumb a {
-      color: var(--inv-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .inv-breadcrumb a:hover {
-      color: var(--inv-terracotta);
-    }
-    .inv-breadcrumb .active-hindi {
-      color: var(--inv-terracotta);
-      font-weight: 600;
-    }
-    .inv-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .inv-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--inv-terracotta);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .inv-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .inv-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .inv-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .inv-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5.5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--inv-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-
-    .inv-title-line {
-      width: 54px;
-      height: 2px;
-      background: var(--inv-terracotta);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .inv-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 400;
-      color: var(--inv-gold);
-      margin-bottom: 2rem;
-      line-height: 1.4;
-      text-wrap: balance;
-    }
-
-    .inv-intro-card {
-      background: #fdfaf6;
-      border: 1px solid var(--inv-border);
-      border-radius: 16px;
-      padding: 1.85rem 2rem;
-      max-width: 780px;
-      box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.02);
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-      position: relative;
-    }
-    .inv-quote-strip {
-      background: #faf3e8;
-      border-left: 3.5px solid var(--inv-terracotta);
-      border-radius: 0 8px 8px 0;
-      padding: 1rem 1.25rem;
-    }
-    .inv-quote-strip__label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--inv-terracotta);
-      margin-bottom: 0.35rem;
-    }
-    .inv-quote-strip__text {
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.55;
-      margin: 0;
-      text-wrap: pretty;
-    }
-    .inv-intro-card__text {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
 
     /* ── Content Sections Layout ── */
     .inv-body-section {
@@ -1323,48 +1195,21 @@
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION
      ═══════════════════════════════════════════════════════════ -->
-<section class="inv-hero-section">
+<section class="about-hero-full about-hero-full--get-involved">
   <div class="container">
-    
-    <!-- Breadcrumb -->
-    <nav class="inv-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a>
-      <span class="sep">/</span>
-      <a href="about.html">About Us</a>
-      <span class="sep">/</span>
-      <span class="active-hindi">सेवा एवं सहभागिता</span>
-    </nav>
-
-    <!-- Tagline Badge -->
-    <div class="inv-tagline">
-      <span class="tag-pipe">|</span>
-      <span class="tag-hindi">सहभागिता</span>
-      <span class="tag-dot">•</span>
-      <span>VOLUNTEER & SEVA</span>
-    </div>
-
-    <!-- Main Heading -->
-    <h1 class="inv-main-title">Get Involved</h1>
-    
-    <!-- Saffron Underline Accent -->
-    <div class="inv-title-line"></div>
-
-    <!-- Subtitle -->
-    <div class="inv-subtitle">Connect with national committees and seva initiatives.</div>
-
-    <!-- Introduction Card with 6th Niyam Quote -->
-    <div class="inv-intro-card">
-      <div class="inv-quote-strip">
-        <div class="inv-quote-strip__label">The 6th Principle of Arya Samaj</div>
-        <blockquote class="inv-quote-strip__text">
+    <div class="about-hero-full__content">
+      <div class="about-tagline-orange">| सहभागिता • VOLUNTEER & SEVA</div>
+      <h1 class="about-hero-full__title">Get Involved</h1>
+      <div style="background: rgba(255, 255, 255, 0.7); border-left: 3.5px solid var(--saffron); padding: 1rem; margin-bottom: 1.5rem; max-width: 500px;">
+        <div style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--saffron); margin-bottom: 0.5rem;">The 6th Principle of Arya Samaj</div>
+        <blockquote style="font-family: var(--ff-heading); font-size: 1.1rem; font-weight: 500; color: var(--navy); line-height: 1.5; margin: 0;">
           “The prime object of the Arya Samaj is to do good to the world, i.e., to ameliorate physical, spiritual and social welfare of all.”
         </blockquote>
       </div>
-      <p class="inv-intro-card__text">
-        The Arya Pratinidhi Sabha America (APSA) is driven by the passion, intellect, and selfless service (Seva) of our community members. From organizing the annual Mahasammelan to leading disaster relief efforts, our work is only possible when we come together. Whether you can offer your professional skills, your time, or your financial support, there is a place for you to make a meaningful impact.
+      <p class="about-hero-full__desc">
+        From organizing the annual Mahasammelan to leading disaster relief efforts, our work is only possible when we come together. Offer your professional skills, your time, or your financial support.
       </p>
     </div>
-
   </div>
 </section>
 
