@@ -3,655 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Ten Principles (Niyams) of Arya Samaj ΓÇö APSA</title>
-  <meta name="description" content="Explore the Ten Principles (Niyams) of Arya Samaj established by Maharshi Dayanand Saraswati, complete with in-depth philosophical commentary and practical ethical guidelines." />
+  <title>The Ten Principles (Niyams) of Arya Samaj — APSA</title>
+  <meta name="description" content="Arya Pratinidhi Sabha of America — Rooted in the eternal wisdom of the Vedas, we bridge authentic spiritual heritage with modern North American life." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ΓöÇΓöÇ Ten Niyams Dedicated Page Custom Styling ΓöÇΓöÇ */
-    :root {
-      --niyam-bg: #f9f5ee;
-      --niyam-card-bg: #fdfbf7;
-      --niyam-border: #ebdcd0;
-      --niyam-terracotta: #c45b28;
-      --niyam-gold: #ba6d32;
-      --niyam-navy: #14233c;
-      --niyam-charcoal: #384252;
-    }
-
-    body {
-      background-color: var(--niyam-bg);
-    }
-
-    /* ΓöÇΓöÇ Hero Section (Matching Mockup 1) ΓöÇΓöÇ */
-    .niyams-hero-section {
-      background: #faf6f0;
-      padding: 3.5rem 0 3.5rem;
-      border-bottom: 1px solid var(--niyam-border);
-      position: relative;
-    }
-
-    .niyams-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .niyams-breadcrumb a {
-      color: var(--niyam-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .niyams-breadcrumb a:hover {
-      color: var(--niyam-terracotta);
-    }
-    .niyams-breadcrumb .active-hindi {
-      color: var(--niyam-terracotta);
-      font-weight: 600;
-    }
-    .niyams-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .niyams-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--niyam-terracotta);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .niyams-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .niyams-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .niyams-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .niyams-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5.5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--niyam-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-    }
-
-    .niyams-title-line {
-      width: 54px;
-      height: 2px;
-      background: var(--niyam-terracotta);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .niyams-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 400;
-      color: var(--niyam-gold);
-      margin-bottom: 2rem;
-      line-height: 1.4;
-    }
-
-    .niyams-intro-card {
-      background: #fdfaf6;
-      border: 1px solid var(--niyam-border);
-      border-radius: 14px;
-      padding: 1.5rem 1.85rem;
-      max-width: 680px;
-      box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.02);
-      display: flex;
-      gap: 1.25rem;
-      align-items: stretch;
-    }
-    .niyams-intro-card__bar {
-      width: 3.5px;
-      background: var(--niyam-terracotta);
-      border-radius: 4px;
-      flex-shrink: 0;
-    }
-    .niyams-intro-card__text {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: #4a5568;
-      margin: 0;
-    }
-
-    /* ΓöÇΓöÇ Main Principles Container ΓöÇΓöÇ */
-    .niyams-body-section {
-      padding: 4.5rem 0 6rem;
-      background: var(--niyam-bg);
-    }
-    .niyams-container {
-      max-width: 1060px;
-      margin: 0 auto;
-    }
-    .niyams-cards-list {
-      display: flex;
-      flex-direction: column;
-      gap: 2.25rem;
-    }
-
-    /* ΓöÇΓöÇ Individual Principle Card (Matching Mockup 2) ΓöÇΓöÇ */
-    .niyam-card {
-      background: var(--niyam-card-bg);
-      border: 1px solid var(--niyam-border);
-      border-radius: 20px;
-      padding: 2.25rem 2.25rem 2.25rem 2rem;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
-      display: grid;
-      grid-template-columns: 148px 1fr;
-      gap: 2.5rem;
-      align-items: start;
-      transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .niyam-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 119px;
-      height: 110px;
-      background-image: url('images/pattern_niyam.png');
-      background-size: contain;
-      background-position: bottom left;
-      background-repeat: no-repeat;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 1;
-      transition: opacity 0.3s ease;
-    }
-    .niyam-card.is-closed::after {
-      opacity: 0;
-    }
-    .niyam-card:hover {
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-      border-color: rgba(196, 91, 40, 0.35);
-    }
-
-    /* Left Arched Pill Badge with Detailed Vedic Line Art */
-    .niyam-card__arch {
-      border: 1px solid rgba(210, 165, 125, 0.55);
-      border-radius: 48px;
-      background: linear-gradient(180deg, #fbf7ef 0%, #fefcf9 100%);
-      padding: 1.85rem 0.75rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      box-shadow: inset 0 0 0 4px #ffffff, 0 2px 8px rgba(0, 0, 0, 0.02);
-      position: relative;
-    }
-    .niyam-arch__icon-wrap {
-      width: 58px;
-      height: 58px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 0.35rem;
-    }
-    .niyam-arch__icon-wrap svg {
-      width: 50px;
-      height: 50px;
-      stroke: var(--niyam-terracotta);
-      color: var(--niyam-terracotta);
-      fill: none;
-      transition: transform 0.3s ease;
-    }
-    .niyam-card:hover .niyam-arch__icon-wrap svg {
-      transform: scale(1.05);
-    }
-    .niyam-arch__divider {
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-      color: var(--niyam-terracotta);
-      font-size: 0.7rem;
-      margin: 0.6rem 0;
-      opacity: 0.75;
-    }
-    .niyam-arch__divider::before,
-    .niyam-arch__divider::after {
-      content: '';
-      width: 14px;
-      height: 1px;
-      background: var(--niyam-terracotta);
-      opacity: 0.5;
-    }
-    .niyam-arch__num {
-      font-family: var(--ff-heading);
-      font-size: 1.85rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      line-height: 1;
-      margin-bottom: 0.3rem;
-    }
-    .niyam-arch__keyword {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      line-height: 1.2;
-    }
-    .niyam-arch__ornament {
-      color: var(--niyam-terracotta);
-      font-size: 0.75rem;
-      margin-top: 0.75rem;
-      opacity: 0.65;
-    }
-
-    /* Right Content Area */
-    .niyam-card__content {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    /* Header Row (Title & Toggle Button) */
-    .niyam-card__header-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-      cursor: pointer;
-      user-select: none;
-      border-radius: 8px;
-      padding: 0.25rem 0.5rem;
-      margin: -0.25rem -0.5rem;
-      transition: background 0.2s ease;
-    }
-    .niyam-card__header-row:focus-visible {
-      outline: 2px solid var(--niyam-terracotta);
-      outline-offset: 2px;
-    }
-    .niyam-card__heading {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--niyam-navy);
-      line-height: 1.3;
-      margin: 0;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-    .niyam-toggle-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: var(--niyam-terracotta);
-      color: #ffffff;
-      border: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      flex-shrink: 0;
-      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 2px 6px rgba(196, 91, 40, 0.3);
-    }
-    .niyam-toggle-btn:hover {
-      background: #ad4c1e;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 10px rgba(196, 91, 40, 0.4);
-    }
-    .niyam-toggle-btn:active {
-      transform: scale(0.96);
-    }
-    .niyam-toggle-btn:focus-visible {
-      outline: 2px solid var(--niyam-navy);
-      outline-offset: 2px;
-    }
-    .niyam-toggle-btn svg {
-      width: 16px;
-      height: 16px;
-      stroke: currentColor;
-      stroke-width: 2.4;
-      fill: none;
-      transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
-    }
-    .niyam-card.is-closed .niyam-toggle-btn svg {
-      transform: rotate(180deg);
-    }
-
-    /* Collapsible Body with Smooth Transition */
-    .niyam-card__body {
-      display: flex;
-      flex-direction: column;
-      gap: 1.35rem;
-      overflow: hidden;
-      max-height: 1200px;
-      opacity: 1;
-      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, margin 0.3s ease;
-    }
-    .niyam-card.is-closed .niyam-card__body {
-      max-height: 0;
-      opacity: 0;
-      margin-top: -0.5rem;
-      pointer-events: none;
-    }
-
-    /* Quote Box for The Sacred Principle */
-    .niyam-quote-box {
-      background: #faf4eb;
-      border: 1px solid var(--niyam-border);
-      border-left: 3.5px solid var(--niyam-terracotta);
-      border-radius: 0 12px 12px 0;
-      padding: 1.25rem 1.6rem;
-    }
-    .niyam-quote-box__label {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--niyam-terracotta);
-      margin-bottom: 0.45rem;
-    }
-    .niyam-quote-box__text {
-      font-family: var(--ff-heading);
-      font-size: 1.12rem;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.6;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* Commentary Block */
-    .niyam-commentary-block {
-      padding-top: 0.25rem;
-    }
-    .niyam-commentary-block__title {
-      font-family: var(--ff-heading);
-      font-size: 1.15rem;
-      font-weight: 500;
-      color: var(--niyam-terracotta);
-      margin: 0 0 0.55rem;
-      letter-spacing: -0.01em;
-    }
-    .niyam-commentary-block__text {
-      font-size: 1.02rem;
-      line-height: 1.78;
-      color: var(--niyam-charcoal);
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* Expand / Collapse All Bar */
-    .niyams-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1.75rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid rgba(235, 220, 208, 0.6);
-    }
-    .niyams-toolbar__count {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: #717d8e;
-    }
-    .niyams-toolbar__btn {
-      background: transparent;
-      border: 1px solid var(--niyam-border);
-      color: var(--niyam-terracotta);
-      font-family: var(--ff-heading);
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 0.35rem 0.85rem;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-    }
-    .niyams-toolbar__btn:hover {
-      background: #faf4eb;
-      border-color: var(--niyam-terracotta);
-    }
-    .niyams-toolbar__btn:active {
-      transform: scale(0.96);
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 820px) {
-      .niyam-card {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-        padding: 1.75rem 1.5rem;
-      }
-      .niyam-card__arch {
-        flex-direction: row;
-        border-radius: 20px;
-        padding: 1rem 1.5rem;
-        gap: 1.25rem;
-        justify-content: flex-start;
-      }
-      .niyam-arch__divider,
-      .niyam-arch__ornament {
-        display: none;
-      }
-      .niyam-arch__num {
-        font-size: 1.5rem;
-        margin: 0;
-      }
-      .niyam-arch__keyword {
-        font-size: 1.2rem;
-      }
-      .niyams-main-title {
-        font-size: 2.2rem;
-      }
-    }
-  
-
-    /* == turn.js Flipbook Custom Styling == */
-    .turn-wrapper-outer {
-        background-color: #fcfbf9;
-        padding: 4rem 0;
-        position: relative;
-        overflow: hidden;
-    }
-    .turn-container-inner {
-        position: relative;
-        width: 1000px;
-        height: 600px;
-        margin: 0 auto;
-        perspective: 2000px;
-        z-index: 2;
-    }
-    #flipbook {
-        width: 1000px;
-        height: 600px;
-        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
-        background: #fff;
-    }
-    #flipbook .page {
-        background-color: #fff;
-        width: 500px;
-        height: 600px;
-        overflow: hidden;
-    }
-    
-    /* Left Page Styles */
-    .page-left-content {
-        padding: 4rem;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        border-right: 1px solid rgba(0,0,0,0.04);
-        background: linear-gradient(to right, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
-        position: relative;
-    }
-    .page-number-ornament {
-        width: 40px;
-        height: 2px;
-        background-color: var(--niyam-terracotta);
-        margin-bottom: 2rem;
-        position: relative;
-    }
-    .page-number-ornament::after {
-        content: "❖";
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        color: var(--niyam-terracotta);
-        font-size: 10px;
-        background: #fff;
-        padding: 0 4px;
-    }
-    .page-number-huge {
-        font-family: var(--ff-heading);
-        font-size: 6rem;
-        color: var(--niyam-terracotta);
-        line-height: 1;
-        margin-bottom: 1rem;
-    }
-    .page-hindi-text {
-        font-size: 2rem;
-        color: var(--niyam-terracotta);
-        font-weight: bold;
-    }
-
-    /* Right Page Styles */
-    .page-right-content {
-        padding: 4rem;
-        height: 100%;
-        background: linear-gradient(to left, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-    }
-    .principle-subtitle {
-        color: var(--niyam-terracotta);
-        font-weight: bold;
-        font-size: 0.9rem;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        margin-bottom: 0.5rem;
-    }
-    .principle-title {
-        color: var(--niyam-navy);
-        font-family: var(--ff-heading);
-        font-size: 1.8rem;
-        margin-bottom: 2rem;
-        line-height: 1.3;
-    }
-    .principle-box {
-        background-color: #fdf8f4;
-        border-left: 4px solid var(--niyam-terracotta);
-        padding: 1.5rem;
-        margin-bottom: 2rem;
-        border-radius: 0 8px 8px 0;
-    }
-    .principle-box-title {
-        color: var(--niyam-terracotta);
-        font-weight: bold;
-        font-size: 0.8rem;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        margin-bottom: 0.5rem;
-    }
-    .principle-box-text {
-        color: var(--niyam-charcoal);
-        font-size: 0.95rem;
-        line-height: 1.6;
-    }
-    .commentary-title {
-        color: var(--niyam-terracotta);
-        font-weight: bold;
-        font-size: 1rem;
-        margin-bottom: 1rem;
-    }
-    .commentary-text {
-        color: var(--niyam-charcoal);
-        font-size: 0.9rem;
-        line-height: 1.8;
-    }
-
-    /* Navigation Arrows */
-    .turn-nav-btn {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 50px;
-        height: 50px;
-        background: #fff;
-        border-radius: 50%;
-        border: 1px solid #eee;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        z-index: 10;
-        color: var(--niyam-terracotta);
-        transition: transform 0.2s;
-    }
-    .turn-nav-btn:hover {
-        transform: translateY(-50%) scale(1.05);
-    }
-    .turn-nav-prev { left: -80px; }
-    .turn-nav-next { right: -80px; }
-
-    /* Pagination Dots */
-    .turn-pagination {
-        display: flex;
-        justify-content: center;
-        gap: 8px;
-        margin-top: 2rem;
-    }
-    .turn-dot {
-        width: 10px;
-        height: 10px;
-        border-radius: 50%;
-        border: 1px solid #d3ccc3;
-        background: transparent;
-        cursor: pointer;
-    }
-    .turn-dot.active {
-        background: var(--niyam-terracotta);
-        border-color: var(--niyam-terracotta);
-    }
-    
-    /* Cover Pages */
-    .page-cover {
-        background: #fdfaf6;
-        color: var(--niyam-navy);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        flex-direction: column;
-    }
-    .page-cover h1 {
-        font-family: var(--ff-heading);
-        font-size: 3rem;
-        margin-bottom: 1rem;
-    }
-
-</style>
+  <link rel="stylesheet" href="css/home.css?v=14" />
+  <!-- Leaflet CSS for interactive map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <link rel="stylesheet" href="css/about.css" />
 </head>
 <body>
-
-<!-- NAV -->
 <nav class="nav" id="main-nav">
   <div class="container nav__inner">
     <a href="index.html" class="nav__brand">
@@ -661,10 +21,10 @@
       </div>
     </a>
     <ul class="nav__links" role="list">
-      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="index.html" class="nav__link active">Home</a></li>
       
       <li class="has-dropdown">
-        <a href="javascript:void(0)" class="nav__link active">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <a href="javascript:void(0)" class="nav__link">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
         <div class="dropdown-menu mega-menu-box">
           <div class="mega-menu__body">
             <div class="mega-column">
@@ -680,7 +40,7 @@
                     <span class="mega-item__desc">Discover the founding principles and journey of APSA.</span>
                   </div>
                 </a>
-                <a href="ten-niyams.html" class="mega-item active">
+                <a href="ten-niyams.html" class="mega-item">
                   <div class="mega-item__icon">
                     <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
                   </div>
@@ -744,7 +104,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -897,7 +257,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -996,7 +356,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1095,7 +455,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1194,7 +554,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1293,7 +653,7 @@
           </div>
           <div class="dropdown-footer">
             <div class="dropdown-footer__left">
-              <span class="dropdown-footer__sanskrit">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì</span>
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
               <span class="dropdown-footer__sep">|</span>
               <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
             </div>
@@ -1320,16 +680,14 @@
     </button>
   </div>
 </nav>
-
-<!-- Mobile drawer -->
 <div class="nav__drawer" id="nav-drawer">
-  <a href="index.html" class="nav__link">Home</a>
+  <a href="index.html" class="nav__link active">Home</a>
   
   <div class="drawer-group">
-    <a href="about.html" class="nav__link active">About Us</a>
+    <a href="about.html" class="nav__link">About Us</a>
     <div class="drawer-sub">
       <a href="about.html">Mission, Vision &amp; History</a>
-      <a href="ten-niyams.html" class="active">Ten Niyams</a>
+      <a href="ten-niyams.html">Ten Niyams</a>
       <a href="leadership.html">Leadership</a>
       <a href="governance.html">Constitution &amp; Governance</a>
       <a href="directory.html">Affiliated Directory</a>
@@ -1395,68 +753,10 @@
   <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
 </div>
 
-  <div class="drawer-group">
-    <a href="programs.html" class="nav__link">Programs</a>
-    <div class="drawer-sub">
-      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
-      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
-      <a href="balwadi.html">Balwadi & Online Programs</a>
-      <a href="vayu.html">VAYU (Youth Umbrella)</a>
-      <a href="vedic-village.html">Vedic Village</a>
-      <a href="programs.html#aham">AHAM</a>
-      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
-      <a href="programs.html#paropkaar">Paropkaar Foundation</a>
-      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
-      <a href="programs.html#apn">Arya Professional Network</a>
-      <a href="programs.html#amf">Arya Matrimony Forum</a>
-      <a href="programs.html#vpt">Vedic Purohit Training</a>
-    </div>
-  </div>
 
-  <div class="drawer-group">
-    <a href="resources.html" class="nav__link">Vedic Resources</a>
-    <div class="drawer-sub">
-      <a href="resources.html#library">Digital Library</a>
-      <a href="resources.html#practices">Daily Practices</a>
-      <a href="resources.html#audio">Audio & Audio-Visual Guides</a>
-      <a href="resources.html#purohit">Purohit Services & Request Form</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="events.html" class="nav__link">Events</a>
-    <div class="drawer-sub">
-      <a href="events.html#calendar">Central Event Calendar</a>
-      <a href="events.html#mahasammelan">Annual Arya Mahasammelan</a>
-      <a href="events.html#webinars">Regional Webinars & Satsangs</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="news.html" class="nav__link">News & Publications</a>
-    <div class="drawer-sub">
-      <a href="news.html#navrang">Navrang Times Archive</a>
-      <a href="news.html#publications">APSA Publications</a>
-      <a href="news.html#press">Press Releases & Announcements</a>
-    </div>
-  </div>
-
-  <div class="drawer-group">
-    <a href="contact.html" class="nav__link">Contact Us</a>
-    <div class="drawer-sub">
-      <a href="contact.html#general">General Contact & Office Location</a>
-      <a href="contact.html#media">Media & Inquiries Form</a>
-    </div>
-  </div>
-
-  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
-  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
-</div>
-
-<!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
-     HERO SECTION (Matching Mockup 1)
-     ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
-
+<!-- ═══════════════════════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════════════════════ -->
 <section class="about-hero-full about-hero-full--ten-niyams">
   <div class="container">
     <div class="about-hero-full__content">
@@ -1469,10 +769,6 @@
   </div>
 </section>
 
-
-<!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
-     PRINCIPLES LIST (Matching Mockup 2 with Vedic Line Art Illustrations)
-     ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
 
 <!-- ═══════════════════════════════════════════════════════════
      FLIPBOOK SECTION
@@ -1725,9 +1021,202 @@
 </div>
 </main>
 
+
+<style>
+    /* == turn.js Flipbook Custom Styling == */
+    .turn-wrapper-outer {
+        background-color: #fcfbf9;
+        padding: 4rem 0;
+        position: relative;
+        overflow: hidden;
+    }
+    .turn-container-inner {
+        position: relative;
+        width: 1000px;
+        height: 600px;
+        margin: 0 auto;
+        perspective: 2000px;
+        z-index: 2;
+    }
+    #flipbook {
+        width: 1000px;
+        height: 600px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        background: #fff;
+    }
+    #flipbook .page {
+        background-color: #fff;
+        width: 500px;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    /* Left Page Styles */
+    .page-left-content {
+        padding: 4rem;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-right: 1px solid rgba(0,0,0,0.04);
+        background: linear-gradient(to right, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        position: relative;
+    }
+    .page-number-ornament {
+        width: 40px;
+        height: 2px;
+        background-color: #c45b28;
+        margin-bottom: 2rem;
+        position: relative;
+    }
+    .page-number-ornament::after {
+        content: "❖";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #c45b28;
+        font-size: 10px;
+        background: #fff;
+        padding: 0 4px;
+    }
+    .page-number-huge {
+        font-family: var(--ff-heading);
+        font-size: 6rem;
+        color: #c45b28;
+        line-height: 1;
+        margin-bottom: 1rem;
+    }
+    .page-hindi-text {
+        font-size: 2rem;
+        color: #c45b28;
+        font-weight: bold;
+    }
+
+    /* Right Page Styles */
+    .page-right-content {
+        padding: 4rem;
+        height: 100%;
+        background: linear-gradient(to left, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .principle-subtitle {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-title {
+        color: #14233c;
+        font-family: var(--ff-heading);
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+        line-height: 1.3;
+    }
+    .principle-box {
+        background-color: #fdf8f4;
+        border-left: 4px solid #c45b28;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-radius: 0 8px 8px 0;
+    }
+    .principle-box-title {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-box-text {
+        color: #384252;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    .commentary-title {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .commentary-text {
+        color: #384252;
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    /* Navigation Arrows */
+    .turn-nav-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 50px;
+        height: 50px;
+        background: #fff;
+        border-radius: 50%;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        color: #c45b28;
+        transition: transform 0.2s;
+    }
+    .turn-nav-btn:hover {
+        transform: translateY(-50%) scale(1.05);
+    }
+    .turn-nav-prev { left: -80px; }
+    .turn-nav-next { right: -80px; }
+
+    /* Pagination Dots */
+    .turn-pagination {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 2rem;
+    }
+    .turn-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 1px solid #d3ccc3;
+        background: transparent;
+        cursor: pointer;
+    }
+    .turn-dot.active {
+        background: #c45b28;
+        border-color: #c45b28;
+    }
+    
+    /* Cover Pages */
+    .page-cover {
+        background: #fdfaf6;
+        color: #14233c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+    .page-cover h1 {
+        font-family: var(--ff-heading);
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+</style>
+
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer__top" style="grid-template-columns: 1fr 1fr; gap:4rem;">
+
+      <!-- Column 1: Stay Connected -->
       <div>
         <div class="footer__col-title">Subscribe for Updates</div>
         <p class="footer__tagline" style="margin-bottom:1rem">
@@ -1739,6 +1228,7 @@
         </div>
       </div>
 
+      <!-- Column 2: Quick Links -->
       <div>
         <div class="footer__col-title">Quick Links</div>
         <ul class="footer__links">
@@ -1751,86 +1241,211 @@
           <li><a href="contact.html" class="footer__link">Contact Us</a></li>
         </ul>
       </div>
+
     </div>
 
     <div class="footer__bottom" style="justify-content:center; padding: 2rem 0; flex-direction:column; align-items:center; gap:0.5rem;">
-      <span style="font-family:var(--ff-heading); color:var(--gold-light); font-size:0.85rem; letter-spacing:0.1em;">αñòαÑâαñúαÑìαñ╡αñ¿αÑìαññαÑï αñ╡αñ┐αñ╢αÑìαñ╡αñ«αñ╛αñ░αÑìαñ»αñ«αÑì &nbsp;|&nbsp; Making the world noble through knowledge and deeds.</span>
+      <span style="font-family:var(--ff-heading); color:var(--gold-light); font-size:0.85rem; letter-spacing:0.1em;">ओ३म् शान्तिः शान्तिः शान्तिः &nbsp;|&nbsp; AUM Shanti Shanti Shanti</span>
       <span>Copyright &copy; 2026 Arya Pratinidhi Sabha America (APSA). All Rights Reserved.</span>
     </div>
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 <script src="js/main.js?v=8"></script>
 <script>
-  // Accordion Expand/Collapse Behavior with Keyboard & Toolbar Controls
-  document.addEventListener('DOMContentLoaded', () => {
-    const cards = document.querySelectorAll('.niyam-card');
-    const expandAllBtn = document.getElementById('expand-all-btn');
-    const collapseAllBtn = document.getElementById('collapse-all-btn');
-    
-    cards.forEach((card, index) => {
-      const headerRow = card.querySelector('.niyam-card__header-row');
-      const toggleBtn = card.querySelector('.niyam-toggle-btn');
-      const cardBody = card.querySelector('.niyam-card__body');
-      
-      const bodyId = `niyam-body-${index + 1}`;
-      if (cardBody) cardBody.id = bodyId;
+  // Initiatives horizontal scroll
+  (function() {
+    const track = document.getElementById('init-track');
+    const prev = document.getElementById('init-prev');
+    const next = document.getElementById('init-next');
+    if (!track) return;
+    const scrollAmount = 360;
+    prev?.addEventListener('click', () => track.scrollBy({ left: -scrollAmount, behavior: 'smooth' }));
+    next?.addEventListener('click', () => track.scrollBy({ left: scrollAmount, behavior: 'smooth' }));
+  })();
 
-      headerRow.setAttribute('tabindex', '0');
-      headerRow.setAttribute('role', 'button');
-      headerRow.setAttribute('aria-expanded', 'true');
-      headerRow.setAttribute('aria-controls', bodyId);
-      toggleBtn.setAttribute('aria-expanded', 'true');
-      toggleBtn.setAttribute('aria-controls', bodyId);
+  // Niyam Vertical Accordion toggle with GSAP Auto-Rotation
+  (function() {
+    const items = document.querySelectorAll('.niyam-v-item');
+    if (!items.length) return;
 
-      const toggleCard = () => {
-        const isClosed = card.classList.toggle('is-closed');
-        const isExpanded = !isClosed;
-        headerRow.setAttribute('aria-expanded', isExpanded.toString());
-        toggleBtn.setAttribute('aria-expanded', isExpanded.toString());
-      };
+    let currentIndex = 0;
+    let autoRotateTween;
+    const ROTATION_DURATION = 6; // seconds per item
 
-      headerRow.addEventListener('click', toggleCard);
-      headerRow.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          toggleCard();
-        }
-      });
+    // Initialize DOM and open first item
+    items.forEach((item, index) => {
+      const header = item.querySelector('.niyam-v-item__header');
+      if (!header) return;
 
-      toggleBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        toggleCard();
+      // Create progress bar element dynamically
+      const progressBar = document.createElement('div');
+      progressBar.className = 'niyam-progress-bar';
+      header.appendChild(progressBar);
+
+      if (index === 0) {
+        item.classList.add('open');
+        header.setAttribute('aria-expanded', 'true');
+      }
+
+      header.addEventListener('click', () => {
+        if (autoRotateTween) autoRotateTween.kill();
+        openItem(index);
+        startAutoRotate(index);
       });
     });
 
-    if (expandAllBtn && collapseAllBtn) {
-      expandAllBtn.addEventListener('click', () => {
-        cards.forEach(card => {
-          card.classList.remove('is-closed');
-          const headerRow = card.querySelector('.niyam-card__header-row');
-          const toggleBtn = card.querySelector('.niyam-toggle-btn');
-          if (headerRow) headerRow.setAttribute('aria-expanded', 'true');
-          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
-        });
-      });
-
-      collapseAllBtn.addEventListener('click', () => {
-        cards.forEach(card => {
-          card.classList.add('is-closed');
-          const headerRow = card.querySelector('.niyam-card__header-row');
-          const toggleBtn = card.querySelector('.niyam-toggle-btn');
-          if (headerRow) headerRow.setAttribute('aria-expanded', 'false');
-          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
-        });
+    function openItem(index) {
+      items.forEach((item, i) => {
+        const header = item.querySelector('.niyam-v-item__header');
+        const progressBar = item.querySelector('.niyam-progress-bar');
+        
+        if (i === index) {
+          item.classList.add('open');
+          header.setAttribute('aria-expanded', 'true');
+        } else {
+          item.classList.remove('open');
+          header.setAttribute('aria-expanded', 'false');
+          gsap.set(progressBar, { width: '0%' }); // Reset other progress bars
+        }
       });
     }
+
+    function startAutoRotate(startIndex) {
+      currentIndex = startIndex;
+      const currentItem = items[currentIndex];
+      const progressBar = currentItem.querySelector('.niyam-progress-bar');
+
+      gsap.set(progressBar, { width: '0%' });
+      
+      autoRotateTween = gsap.to(progressBar, {
+        width: '100%',
+        duration: ROTATION_DURATION,
+        ease: 'none',
+        onComplete: () => {
+          let nextIndex = (currentIndex + 1) % items.length;
+          openItem(nextIndex);
+          
+          // Scroll slightly if item is out of view (optional, but good for UX)
+          const nextItem = items[nextIndex];
+          const container = document.querySelector('.niyams-split__accordion-container');
+          if(container) {
+             const offset = nextItem.offsetTop - container.offsetTop;
+             // Only scroll if we are not manually hovering maybe? 
+             // We'll keep it simple for now without auto page scroll, just let it expand
+          }
+          
+          startAutoRotate(nextIndex);
+        }
+      });
+    }
+
+    // Start initial rotation
+    startAutoRotate(0);
+  })();
+</script>
+
+<!-- Leaflet JS for interactive map -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // 1. Initialize the map (disable scroll zoom to prevent scroll trapping)
+    var map = L.map('interactive-samaj-map', {
+      scrollWheelZoom: false
+    }).setView([39.8283, -98.5795], 4); // Center of US
+    
+    // 2. Add OpenStreetMap tiles (free, no API key needed)
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    // 3. Define dummy Arya Samaj locations by state
+    var samajLocations = {
+      'CA': [
+        { name: 'Arya Samaj of Southern California', lat: 34.0522, lng: -118.2437 },
+        { name: 'Arya Samaj of Bay Area', lat: 37.7749, lng: -122.4194 }
+      ],
+      'GA': [
+        { name: 'Arya Samaj of Greater Atlanta', lat: 33.7490, lng: -84.3880 }
+      ],
+      'IL': [
+        { name: 'Arya Samaj of Chicagoland', lat: 41.8781, lng: -87.6298 }
+      ],
+      'NJ': [
+        { name: 'Arya Samaj of New Jersey', lat: 40.0583, lng: -74.4057 }
+      ],
+      'NY': [
+        { name: 'Arya Samaj of New York', lat: 40.7128, lng: -74.0060 }
+      ],
+      'ON': [
+        { name: 'Arya Samaj Markham', lat: 43.8561, lng: -79.3370 },
+        { name: 'Toronto Arya Samaj', lat: 43.6510, lng: -79.3470 }
+      ],
+      'TX': [
+        { name: 'Arya Samaj of Greater Houston', lat: 29.7604, lng: -95.3698 },
+        { name: 'Arya Samaj of Dallas', lat: 32.7767, lng: -96.7970 }
+      ]
+    };
+
+    var currentMarkers = [];
+
+    // 4. Handle dropdown selection
+    var selectElement = document.querySelector('.samaj-map__select');
+    var searchButton = document.querySelector('.samaj-map__search .btn-primary');
+
+    function updateMap() {
+      var state = selectElement.value;
+      
+      // Clear existing markers
+      currentMarkers.forEach(function(marker) {
+        map.removeLayer(marker);
+      });
+      currentMarkers = [];
+
+      if (state && samajLocations[state]) {
+        var bounds = L.latLngBounds();
+        var locations = samajLocations[state];
+
+        locations.forEach(function(loc) {
+          var marker = L.marker([loc.lat, loc.lng]).addTo(map);
+          marker.bindPopup('<b>' + loc.name + '</b><br>Join us for weekly satsang.');
+          currentMarkers.push(marker);
+          bounds.extend([loc.lat, loc.lng]);
+        });
+
+        // Fit map to show all markers for the selected state
+        map.flyToBounds(bounds, { padding: [50, 50], maxZoom: 10, duration: 1.5 });
+      } else {
+        // Reset to default view if no state is selected
+        map.flyTo([39.8283, -98.5795], 4, { duration: 1.5 });
+      }
+    }
+
+    // You can bind it to the select change directly, or the search button
+    selectElement.addEventListener('change', updateMap);
+    searchButton.addEventListener('click', updateMap);
+    
+    // Initial render
+    // Show all states initially or just wait? Let's show all initially.
+    var allBounds = L.latLngBounds();
+    Object.keys(samajLocations).forEach(function(st) {
+      samajLocations[st].forEach(function(loc) {
+        var marker = L.marker([loc.lat, loc.lng]).addTo(map);
+        marker.bindPopup('<b>' + loc.name + '</b><br>Join us for weekly satsang.');
+        currentMarkers.push(marker);
+        allBounds.extend([loc.lat, loc.lng]);
+      });
+    });
+    map.fitBounds(allBounds, { padding: [20, 20] });
   });
 </script>
+
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
 <script src="js/turn-init.js"></script>
-
 </body>
 </html>
