@@ -38,57 +38,109 @@
     /* ── Governance Highlights Grid ── */
     .gov-pillars-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.75rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
       margin-bottom: 3.5rem;
     }
     .gov-pillar-card {
-      background: var(--gov-card-bg);
-      border: 1px solid var(--gov-border);
-      border-radius: 16px;
-      padding: 2rem 1.75rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .gov-pillar-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
-      border-color: rgba(196, 91, 40, 0.35);
-    }
-    .gov-pillar-card__icon {
-      width: 52px;
-      height: 52px;
+      background: #ffffff;
+      border: 1px solid #eaeaea;
       border-radius: 12px;
-      background: #faf3e8;
-      border: 1px solid rgba(196, 91, 40, 0.2);
-      color: var(--gov-terracotta);
+      padding: 3rem 2.5rem;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .gov-pillar-card::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      right: -40px;
+      width: 200px;
+      height: 200px;
+      background-color: currentColor;
+      mask: url('images/pattern_niyam.png') no-repeat center center;
+      mask-size: contain;
+      -webkit-mask: url('images/pattern_niyam.png') no-repeat center center;
+      -webkit-mask-size: contain;
+      opacity: 0.07;
+      pointer-events: none;
+    }
+    
+    /* Themes */
+    .gov-pillar-card--orange { border-left: 6px solid #c45b28; }
+    .gov-pillar-card--blue { border-left: 6px solid #3a6988; }
+    .gov-pillar-card--green { border-left: 6px solid #708a63; }
+    
+    .gov-pillar-card--orange::after { color: #c45b28; }
+    .gov-pillar-card--blue::after { color: #3a6988; }
+    .gov-pillar-card--green::after { color: #708a63; }
+    
+    .gov-pillar-number {
+      font-family: var(--ff-heading);
+      font-size: 2.2rem;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .gov-pillar-card--orange .gov-pillar-number { color: #c45b28; }
+    .gov-pillar-card--blue .gov-pillar-number { color: #3a6988; }
+    .gov-pillar-card--green .gov-pillar-number { color: #708a63; }
+    
+    .gov-pillar-line-sm {
+      width: 25px;
+      height: 2px;
+      margin-bottom: 2rem;
+    }
+    .gov-pillar-card--orange .gov-pillar-line-sm { background-color: #c45b28; }
+    .gov-pillar-card--blue .gov-pillar-line-sm { background-color: #3a6988; }
+    .gov-pillar-card--green .gov-pillar-line-sm { background-color: #708a63; }
+
+    .gov-pillar-icon-wrap {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 1px solid #e0e0e0;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 1.25rem;
-      box-shadow: inset 0 0 0 2px #ffffff;
+      margin-bottom: 2rem;
     }
-    .gov-pillar-card__icon svg {
-      width: 28px;
-      height: 28px;
-      stroke: currentColor;
+    .gov-pillar-icon-wrap svg {
+      width: 40px;
+      height: 40px;
+      stroke-width: 1.5;
       fill: none;
-      stroke-width: 1.8;
     }
-    .gov-pillar-card__title {
+    .gov-pillar-card--orange .gov-pillar-icon-wrap svg { stroke: #c45b28; }
+    .gov-pillar-card--blue .gov-pillar-icon-wrap svg { stroke: #3a6988; }
+    .gov-pillar-card--green .gov-pillar-icon-wrap svg { stroke: #708a63; }
+    
+    .gov-pillar-card--orange .gov-pillar-icon-wrap { border-color: rgba(196,91,40,0.3); }
+    .gov-pillar-card--blue .gov-pillar-icon-wrap { border-color: rgba(58,105,136,0.3); }
+    .gov-pillar-card--green .gov-pillar-icon-wrap { border-color: rgba(112,138,99,0.3); }
+    
+    .gov-pillar-title {
       font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 500;
-      color: var(--gov-navy);
-      margin: 0 0 0.65rem;
-      text-wrap: balance;
+      font-size: 1.8rem;
+      color: #14233c;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
     }
-    .gov-pillar-card__desc {
-      font-size: 0.98rem;
+    
+    .gov-pillar-desc {
+      font-size: 0.95rem;
+      color: #555;
       line-height: 1.7;
-      color: #4a5568;
-      margin: 0;
       text-wrap: pretty;
+    }
+
+    @media (max-width: 900px) {
+      .gov-pillars-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* ── Main Trust & Bylaws Download Card ── */
@@ -1015,35 +1067,41 @@
     <!-- Pillars of Governance -->
     <div class="gov-pillars-grid">
       
-      <div class="gov-pillar-card">
-        <div class="gov-pillar-card__icon">
-          <!-- Courthouse / Pillar Icon -->
+      <div class="gov-pillar-card gov-pillar-card--orange">
+        <div class="gov-pillar-number">01</div>
+        <div class="gov-pillar-line-sm"></div>
+        <div class="gov-pillar-icon-wrap">
           <svg viewBox="0 0 24 24"><line x1="2" y1="20" x2="22" y2="20"/><line x1="6" y1="20" x2="6" y2="9"/><line x1="10" y1="20" x2="10" y2="9"/><line x1="14" y1="20" x2="14" y2="9"/><line x1="18" y1="20" x2="18" y2="9"/><polygon points="12 2 2 7 22 7 12 2"/></svg>
         </div>
-        <h3 class="gov-pillar-card__title">Democratic Accountability</h3>
-        <p class="gov-pillar-card__desc">
+        <h3 class="gov-pillar-title">Democratic<br>Accountability</h3>
+        <div class="gov-pillar-line-sm" style="margin-bottom: 1rem;"></div>
+        <p class="gov-pillar-desc">
           Guided by the ethical standards laid out by Maharshi Dayanand Saraswati, our Executive Committee and Board of Directors ensure fair elections, regular assembly meetings, and democratic decision-making.
         </p>
       </div>
 
-      <div class="gov-pillar-card">
-        <div class="gov-pillar-card__icon">
-          <!-- Scales of Ethics Icon -->
+      <div class="gov-pillar-card gov-pillar-card--blue">
+        <div class="gov-pillar-number">02</div>
+        <div class="gov-pillar-line-sm"></div>
+        <div class="gov-pillar-icon-wrap">
           <svg viewBox="0 0 24 24"><path d="M12 2v20 M4 8l8-3 8 3 M4 8l-2 7a3 3 0 0 0 6 0L6 8 M20 8l-2 7a3 3 0 0 0 6 0l-2-7"/></svg>
         </div>
-        <h3 class="gov-pillar-card__title">Financial Integrity</h3>
-        <p class="gov-pillar-card__desc">
+        <h3 class="gov-pillar-title">Financial<br>Integrity</h3>
+        <div class="gov-pillar-line-sm" style="margin-bottom: 1rem;"></div>
+        <p class="gov-pillar-desc">
           All operations and funds are strictly directed toward youth education, charitable disaster relief, community seva initiatives, and the preservation of Vedic Dharma.
         </p>
       </div>
 
-      <div class="gov-pillar-card">
-        <div class="gov-pillar-card__icon">
-          <!-- Document / Bylaws Icon -->
+      <div class="gov-pillar-card gov-pillar-card--green">
+        <div class="gov-pillar-number">03</div>
+        <div class="gov-pillar-line-sm"></div>
+        <div class="gov-pillar-icon-wrap">
           <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         </div>
-        <h3 class="gov-pillar-card__title">Standardized Bylaws</h3>
-        <p class="gov-pillar-card__desc">
+        <h3 class="gov-pillar-title">Standardized<br>Bylaws</h3>
+        <div class="gov-pillar-line-sm" style="margin-bottom: 1rem;"></div>
+        <p class="gov-pillar-desc">
           Our constitution defines the qualifications for affiliation, officer duties, and regional representation across all North American chapters and Vedic youth institutions.
         </p>
       </div>
