@@ -1,0 +1,352 @@
+diff --git a/leadership.html b/leadership.html
+index 2d84411..35b8312 100644
+--- a/leadership.html
++++ b/leadership.html
+@@ -6,6 +6,7 @@
+   <title>Leadership & Executive Committee — APSA</title>
+   <meta name="description" content="Meet the Executive Committee, Board of Directors, and Past Presidents guiding the Arya Pratinidhi Sabha America (APSA) in propagating Vedic values across North America." />
+   <link rel="stylesheet" href="css/style.css?v=8" />
++  <link rel="stylesheet" href="css/about.css?v=14" />
+   <style>
+     /* ── Leadership Page Custom Styling ── */
+     :root {
+@@ -23,115 +24,7 @@
+       background-color: var(--lead-bg);
+     }
+ 
+-    /* ── Hero Header ── */
+-    .lead-hero-section {
+-      background: #faf6f0;
+-      padding: 3.5rem 0 3.5rem;
+-      border-bottom: 1px solid var(--lead-border);
+-      position: relative;
+-    }
+ 
+-    .lead-breadcrumb {
+-      display: flex;
+-      align-items: center;
+-      gap: 0.5rem;
+-      font-size: 0.92rem;
+-      color: #717d8e;
+-      margin-bottom: 2rem;
+-      font-weight: 500;
+-    }
+-    .lead-breadcrumb a {
+-      color: var(--lead-navy);
+-      text-decoration: none;
+-      transition: color 0.2s ease;
+-    }
+-    .lead-breadcrumb a:hover {
+-      color: var(--lead-terracotta);
+-    }
+-    .lead-breadcrumb .active-hindi {
+-      color: var(--lead-terracotta);
+-      font-weight: 600;
+-    }
+-    .lead-breadcrumb .sep {
+-      color: #a0aec0;
+-    }
+-
+-    .lead-tagline {
+-      display: flex;
+-      align-items: center;
+-      gap: 0.65rem;
+-      color: var(--lead-terracotta);
+-      font-size: 0.9rem;
+-      font-weight: 700;
+-      letter-spacing: 0.14em;
+-      text-transform: uppercase;
+-      margin-bottom: 1.25rem;
+-    }
+-    .lead-tagline .tag-pipe {
+-      font-size: 1.15rem;
+-      font-weight: 400;
+-      opacity: 0.85;
+-    }
+-    .lead-tagline .tag-hindi {
+-      font-family: var(--ff-heading);
+-      letter-spacing: 0.05em;
+-      font-size: 1.05rem;
+-    }
+-    .lead-tagline .tag-dot {
+-      font-size: 0.8rem;
+-      opacity: 0.7;
+-    }
+-
+-    .lead-main-title {
+-      font-family: var(--ff-heading);
+-      font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+-      font-weight: 400;
+-      line-height: 1.15;
+-      color: var(--lead-navy);
+-      margin: 0 0 1rem;
+-      letter-spacing: -0.01em;
+-    }
+-
+-    .lead-title-line {
+-      width: 54px;
+-      height: 2px;
+-      background: var(--lead-terracotta);
+-      margin-bottom: 1.25rem;
+-      border-radius: 2px;
+-    }
+-
+-    .lead-subtitle {
+-      font-family: var(--ff-heading);
+-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+-      font-weight: 400;
+-      color: var(--lead-gold);
+-      margin-bottom: 2rem;
+-      line-height: 1.4;
+-    }
+-
+-    .lead-intro-card {
+-      background: #fdfaf6;
+-      border: 1px solid var(--lead-border);
+-      border-radius: 14px;
+-      padding: 1.5rem 1.85rem;
+-      max-width: 720px;
+-      box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.02);
+-      display: flex;
+-      gap: 1.25rem;
+-      align-items: stretch;
+-    }
+-    .lead-intro-card__bar {
+-      width: 3.5px;
+-      background: var(--lead-terracotta);
+-      border-radius: 4px;
+-      flex-shrink: 0;
+-    }
+-    .lead-intro-card__text {
+-      font-size: 1.02rem;
+-      line-height: 1.75;
+-      color: #4a5568;
+-      margin: 0;
+-    }
+ 
+     /* ── Content Sections Layout ── */
+     .lead-body-section {
+@@ -350,20 +243,23 @@
+ 
+     /* ── 3. Honoring Past Presidents & Founders ── */
+     .past-presidents-wrap {
+-      background: linear-gradient(145deg, #14233c 0%, #1c3254 100%);
++      background: #ffffff;
++      border: 1px solid var(--lead-border);
+       border-radius: 24px;
+       padding: 3.5rem 3rem;
+-      color: #ffffff;
++      color: var(--lead-navy);
+       position: relative;
+       overflow: hidden;
+-      box-shadow: 0 16px 36px -6px rgba(20, 35, 60, 0.25);
++      box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.06);
+     }
+     .past-presidents-wrap::before {
+       content: '';
+       position: absolute;
+-      inset: 0;
+-      background: radial-gradient(circle at 90% 15%, rgba(224, 109, 59, 0.18), transparent 45%),
+-                  radial-gradient(circle at 10% 85%, rgba(186, 109, 50, 0.12), transparent 40%);
++      top: 0;
++      left: 0;
++      right: 0;
++      height: 4px;
++      background: linear-gradient(90deg, var(--lead-terracotta), var(--lead-gold));
+       pointer-events: none;
+     }
+ 
+@@ -378,9 +274,9 @@
+       display: inline-flex;
+       align-items: center;
+       gap: 0.5rem;
+-      background: rgba(224, 109, 59, 0.2);
+-      border: 1px solid rgba(224, 109, 59, 0.4);
+-      color: #f7a97b;
++      background: rgba(196, 91, 40, 0.08);
++      border: 1px solid rgba(196, 91, 40, 0.2);
++      color: var(--lead-terracotta);
+       padding: 0.3rem 0.9rem;
+       border-radius: 999px;
+       font-size: 0.78rem;
+@@ -393,14 +289,14 @@
+       font-family: var(--ff-heading);
+       font-size: clamp(1.85rem, 4vw, 2.5rem);
+       font-weight: 400;
+-      color: #ffffff;
++      color: var(--lead-navy);
+       margin-bottom: 0.75rem;
+       letter-spacing: -0.01em;
+       text-wrap: balance;
+     }
+     .past-presidents-header__desc {
+       font-size: 1.02rem;
+-      color: rgba(255, 255, 255, 0.82);
++      color: var(--lead-charcoal);
+       line-height: 1.65;
+       margin: 0;
+       text-wrap: pretty;
+@@ -415,22 +311,21 @@
+     }
+ 
+     .past-card {
+-      background: rgba(255, 255, 255, 0.06);
+-      border: 1px solid rgba(255, 255, 255, 0.12);
++      background: var(--lead-card-bg);
++      border: 1px solid var(--lead-border);
+       border-radius: 14px;
+       padding: 1.35rem 1.5rem;
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       gap: 1rem;
+-      backdrop-filter: blur(8px);
+-      -webkit-backdrop-filter: blur(8px);
+-      transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
++      transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+     }
+     .past-card:hover {
+-      background: rgba(255, 255, 255, 0.1);
+-      border-color: rgba(247, 169, 123, 0.45);
++      background: #ffffff;
++      border-color: var(--lead-terracotta);
+       transform: translateY(-2px);
++      box-shadow: 0 6px 16px rgba(196, 91, 40, 0.1);
+     }
+     .past-card__info {
+       min-width: 0;
+@@ -439,19 +334,19 @@
+       font-family: var(--ff-heading);
+       font-size: 1.12rem;
+       font-weight: 500;
+-      color: #ffffff;
++      color: var(--lead-navy);
+       margin: 0 0 0.25rem;
+       line-height: 1.3;
+     }
+     .past-card__sub {
+       font-size: 0.82rem;
+-      color: #f7a97b;
++      color: var(--lead-terracotta);
+       font-weight: 600;
+     }
+     .past-card__state {
+-      background: rgba(255, 255, 255, 0.12);
+-      border: 1px solid rgba(255, 255, 255, 0.18);
+-      color: #ffffff;
++      background: rgba(196, 91, 40, 0.08);
++      border: 1px solid rgba(196, 91, 40, 0.18);
++      color: var(--lead-terracotta);
+       font-size: 0.75rem;
+       font-weight: 700;
+       padding: 0.2rem 0.55rem;
+@@ -1227,104 +1122,18 @@
+   <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+ </div>
+ 
+-  <div class="drawer-group">
+-    <a href="programs.html" class="nav__link">Programs</a>
+-    <div class="drawer-sub">
+-      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
+-      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
+-      <a href="balwadi.html">Balwadi & Online Programs</a>
+-      <a href="vayu.html">VAYU (Youth Umbrella)</a>
+-      <a href="vedic-village.html">Vedic Village</a>
+-      <a href="programs.html#aham">AHAM</a>
+-      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
+-      <a href="programs.html#paropkaar">Paropkaar Foundation</a>
+-      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
+-      <a href="programs.html#apn">Arya Professional Network</a>
+-      <a href="programs.html#amf">Arya Matrimony Forum</a>
+-      <a href="programs.html#vpt">Vedic Purohit Training</a>
+-    </div>
+-  </div>
+-
+-  <div class="drawer-group">
+-    <a href="resources.html" class="nav__link">Vedic Resources</a>
+-    <div class="drawer-sub">
+-      <a href="resources.html#library">Digital Library</a>
+-      <a href="resources.html#practices">Daily Practices</a>
+-      <a href="resources.html#audio">Audio & Audio-Visual Guides</a>
+-      <a href="resources.html#purohit">Purohit Services & Request Form</a>
+-    </div>
+-  </div>
+-
+-  <div class="drawer-group">
+-    <a href="events.html" class="nav__link">Events</a>
+-    <div class="drawer-sub">
+-      <a href="events.html#calendar">Central Event Calendar</a>
+-      <a href="events.html#mahasammelan">Annual Arya Mahasammelan</a>
+-      <a href="events.html#webinars">Regional Webinars & Satsangs</a>
+-    </div>
+-  </div>
+-
+-  <div class="drawer-group">
+-    <a href="news.html" class="nav__link">News & Publications</a>
+-    <div class="drawer-sub">
+-      <a href="news.html#navrang">Navrang Times Archive</a>
+-      <a href="news.html#publications">APSA Publications</a>
+-      <a href="news.html#press">Press Releases & Announcements</a>
+-    </div>
+-  </div>
+-
+-  <div class="drawer-group">
+-    <a href="contact.html" class="nav__link">Contact Us</a>
+-    <div class="drawer-sub">
+-      <a href="contact.html#general">General Contact & Office Location</a>
+-      <a href="contact.html#media">Media & Inquiries Form</a>
+-    </div>
+-  </div>
+-
+-  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+-  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+-</div>
+-
+ <!-- ═══════════════════════════════════════════════════════════
+      HERO SECTION
+      ═══════════════════════════════════════════════════════════ -->
+-<section class="lead-hero-section">
++<section class="about-hero-full about-hero-full--leadership">
+   <div class="container">
+-    
+-    <!-- Breadcrumb -->
+-    <div class="lead-breadcrumb">
+-      <a href="index.html">Home</a>
+-      <span class="sep">/</span>
+-      <a href="about.html">About Us</a>
+-      <span class="sep">/</span>
+-      <span class="active-hindi">नेतृत्व</span>
+-    </div>
+-
+-    <!-- Tagline Badge -->
+-    <div class="lead-tagline">
+-      <span class="tag-pipe">|</span>
+-      <span class="tag-hindi">नेतृत्व</span>
+-      <span class="tag-dot">•</span>
+-      <span>EXECUTIVE & GOVERNANCE</span>
+-    </div>
+-
+-    <!-- Main Heading -->
+-    <h1 class="lead-main-title">Leadership</h1>
+-    
+-    <!-- Saffron Underline Accent -->
+-    <div class="lead-title-line"></div>
+-
+-    <!-- Subtitle -->
+-    <div class="lead-subtitle">Meet the dedicated officers guiding our mission.</div>
+-
+-    <!-- Introduction Card -->
+-    <div class="lead-intro-card">
+-      <div class="lead-intro-card__bar"></div>
+-      <p class="lead-intro-card__text">
++    <div class="about-hero-full__content">
++      <div class="about-tagline-orange">| नेतृत्व • EXECUTIVE & GOVERNANCE</div>
++      <h1 class="about-hero-full__title">Leadership</h1>
++      <p class="about-hero-full__desc">
+         The Arya Pratinidhi Sabha America (APSA) is guided by a dedicated team of leaders committed to the propagation of Vedic values, community service, and the continued growth of the Arya Samaj across North America.
+       </p>
+     </div>
+-
+   </div>
+ </section>
+ 

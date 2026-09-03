@@ -1,0 +1,258 @@
+<style>
+    /* == turn.js Flipbook Custom Styling == */
+    .turn-wrapper-outer {
+        background-color: #fcfbf9;
+        padding: 4rem 0;
+        position: relative;
+        overflow: hidden;
+    }
+    .turn-container-inner {
+        position: relative;
+        width: 1000px;
+        height: 600px;
+        margin: 0 auto;
+        perspective: 2000px;
+        z-index: 2;
+    }
+    #flipbook {
+        width: 1000px;
+        height: 600px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        background: #fff;
+    }
+    #flipbook .page {
+        background-color: #fff;
+        width: 500px;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    /* Left Page Styles */
+    .page-left-content {
+        padding: 4rem;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-right: 1px solid rgba(0,0,0,0.04);
+        background: linear-gradient(to right, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        position: relative;
+    }
+    .page-number-ornament {
+        width: 40px;
+        height: 2px;
+        background-color: #c45b28;
+        margin-bottom: 2rem;
+        position: relative;
+    }
+    .page-number-ornament::after {
+        content: "❖";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #c45b28;
+        font-size: 10px;
+        background: #fff;
+        padding: 0 4px;
+    }
+    .page-number-huge {
+        font-family: var(--ff-heading);
+        font-size: 6rem;
+        color: #c45b28;
+        line-height: 1;
+        margin-bottom: 1rem;
+    }
+    .page-hindi-text {
+        font-size: 2rem;
+        color: #c45b28;
+        font-weight: bold;
+    }
+
+    /* Right Page Styles */
+    .page-right-content {
+        padding: 4rem;
+        height: 100%;
+        background: linear-gradient(to left, #fff 0%, #f9f9f9 95%, #eaeaea 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .principle-subtitle {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-title {
+        color: #14233c;
+        font-family: var(--ff-heading);
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+        line-height: 1.3;
+    }
+    .principle-box {
+        background-color: #fdf8f4;
+        border-left: 4px solid #c45b28;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-radius: 0 8px 8px 0;
+    }
+    .principle-box-title {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+    }
+    .principle-box-text {
+        color: #384252;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    .commentary-title {
+        color: #c45b28;
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .commentary-text {
+        color: #384252;
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    /* Navigation Arrows */
+    .turn-nav-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 50px;
+        height: 50px;
+        background: #fff;
+        border-radius: 50%;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        color: #c45b28;
+        transition: transform 0.2s;
+    }
+    .turn-nav-btn:hover {
+        transform: translateY(-50%) scale(1.05);
+    }
+    .turn-nav-prev { left: -80px; }
+    .turn-nav-next { right: -80px; }
+
+    /* Pagination Dots */
+    .turn-pagination {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 2rem;
+    }
+    .turn-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 1px solid #d3ccc3;
+        background: transparent;
+        cursor: pointer;
+    }
+    .turn-dot.active {
+        background: #c45b28;
+        border-color: #c45b28;
+    }
+    
+    /* Cover Pages */
+    .page-cover {
+        background: #fdfaf6;
+        color: #14233c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+    .page-cover h1 {
+        font-family: var(--ff-heading);
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    /* New Cover Styles */
+    .page-cover-left {
+        background: #fdfaf6;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        border-right: 1px solid rgba(0,0,0,0.05);
+    }
+    .page-cover-right {
+        background: #fdfaf6;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 4rem;
+    }
+    .mandala-tl {
+        position: absolute;
+        top: -100px;
+        left: -100px;
+        width: 300px;
+        height: 300px;
+        background: url('images/pattern_niyam.png');
+        background-size: cover;
+        opacity: 0.15;
+        border-radius: 50%;
+    }
+    .mandala-bl {
+        position: absolute;
+        bottom: -100px;
+        left: -100px;
+        width: 300px;
+        height: 300px;
+        background: url('images/pattern_niyam.png');
+        background-size: cover;
+        opacity: 0.15;
+        border-radius: 50%;
+    }
+    .cover-title {
+        font-family: var(--ff-heading);
+        font-size: 3.5rem;
+        color: #14233c;
+        margin: 1rem 0;
+    }
+    .cover-subtitle {
+        font-size: 0.9rem;
+        color: #555;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    .huge-quote {
+        font-family: Georgia, serif;
+        font-size: 8rem;
+        color: #c45b28;
+        line-height: 0.5;
+        margin-bottom: 1rem;
+    }
+    .quote-text {
+        font-size: 1.2rem;
+        color: #384252;
+        line-height: 2;
+        margin-bottom: 2rem;
+    }
+
+</style>
