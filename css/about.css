@@ -1284,7 +1284,7 @@
   overflow: hidden;
 }
 .about-hero-full--about-page {
-  background-image: url("../images/about us hero.png");
+  background-image: url("../images/about%20us%201.png");
 }
 .about-hero-full--leadership {
   background-image: url("../images/leadership_hero.jpg");
@@ -1345,6 +1345,44 @@
 @media (max-width: 900px) {
   .about-hero-full::before {
     background: rgba(255,255,255,0.9);
+  }
+}
+
+/* -- About Hero Bottom Bar -- */
+.about-hero-bottom-bar {
+  background: #ffffff;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.about-hbb-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.about-hbb-inner .about-tagline-orange {
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+.about-hbb-divider {
+  width: 1px;
+  height: 32px;
+  background-color: var(--saffron);
+  opacity: 0.3;
+}
+.about-hbb-text {
+  color: var(--charcoal);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .about-hbb-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .about-hbb-divider {
+    width: 100%;
+    height: 1px;
   }
 }
 
