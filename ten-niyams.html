@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/about.css" />
 </head>
 <body>
+<!-- NAV -->
 <nav class="nav" id="main-nav">
   <div class="container nav__inner">
     <a href="index.html" class="nav__brand">
@@ -21,10 +22,10 @@
       </div>
     </a>
     <ul class="nav__links" role="list">
-      <li><a href="index.html" class="nav__link active">Home</a></li>
+      <li><a href="index.html" class="nav__link">Home</a></li>
       
       <li class="has-dropdown">
-        <a href="javascript:void(0)" class="nav__link">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <a href="javascript:void(0)" class="nav__link active">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
         <div class="dropdown-menu mega-menu-box">
           <div class="mega-menu__body">
             <div class="mega-column">
@@ -40,7 +41,7 @@
                     <span class="mega-item__desc">Discover the founding principles and journey of APSA.</span>
                   </div>
                 </a>
-                <a href="ten-niyams.html" class="mega-item">
+                <a href="ten-niyams.html" class="mega-item active">
                   <div class="mega-item__icon">
                     <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
                   </div>
@@ -200,7 +201,7 @@
                     <span class="mega-item__desc">Seva and aid for communities in need.</span>
                   </div>
                 </a>
-                <a href="programs.html#paropkaar" class="mega-item">
+                <a href="paropkaar.html" class="mega-item">
                   <div class="mega-item__icon">
                     <svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
                   </div>
@@ -680,20 +681,80 @@
     </button>
   </div>
 </nav>
+
+<!-- Mobile drawer -->
 <div class="nav__drawer" id="nav-drawer">
-  <a href="index.html" class="nav__link active">Home</a>
+  <a href="index.html" class="nav__link">Home</a>
   
   <div class="drawer-group">
-    <a href="about.html" class="nav__link">About Us</a>
+    <a href="about.html" class="nav__link active">About Us</a>
     <div class="drawer-sub">
       <a href="about.html">Mission, Vision &amp; History</a>
-      <a href="ten-niyams.html">Ten Niyams</a>
+      <a href="ten-niyams.html" class="active">Ten Niyams</a>
       <a href="leadership.html">Leadership</a>
       <a href="governance.html">Constitution &amp; Governance</a>
       <a href="directory.html">Affiliated Directory</a>
       <a href="get-involved.html">Get Involved &amp; Seva</a>
     </div>
   </div>
+
+  <div class="drawer-group">
+    <a href="programs.html" class="nav__link">Programs</a>
+    <div class="drawer-sub">
+      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
+      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
+      <a href="balwadi.html">Balwadi &amp; Online Programs</a>
+      <a href="vayu.html">VAYU (Youth Umbrella)</a>
+      <a href="vedic-village.html">Vedic Village</a>
+      <a href="aham.html">AHAM (Mental Health)</a>
+      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
+      <a href="paropkaar.html">Paropkaar Foundation</a>
+      <a href="programs.html#new-samaj">Establishing a New Arya Samaj</a>
+      <a href="programs.html#apn">Arya Professional Network</a>
+      <a href="programs.html#amf">Arya Matrimony Forum</a>
+      <a href="programs.html#vpt">Vedic Purohit Training</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="resources.html" class="nav__link">Vedic Resources</a>
+    <div class="drawer-sub">
+      <a href="resources.html#library">Digital Library</a>
+      <a href="resources.html#practices">Daily Practices</a>
+      <a href="resources.html#audio">Audio &amp; Video Guides</a>
+      <a href="resources.html#purohit">Purohit Services &amp; Request Form</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="events.html" class="nav__link">Events</a>
+    <div class="drawer-sub">
+      <a href="events.html#calendar">Central Event Calendar</a>
+      <a href="events.html#sammelan">Annual Arya Mahasammelan</a>
+      <a href="events.html#webinars">Regional Webinars &amp; Satsangs</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="news.html" class="nav__link">News &amp; Publications</a>
+    <div class="drawer-sub">
+      <a href="news.html#navrang">Navrang Times Archive</a>
+      <a href="news.html#publications">APSA Publications</a>
+      <a href="news.html#press">Press Releases &amp; Announcements</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="contact.html" class="nav__link">Contact Us</a>
+    <div class="drawer-sub">
+      <a href="contact.html#general">General Contact &amp; Office Location</a>
+      <a href="contact.html#media">Media &amp; Inquiries Form</a>
+    </div>
+  </div>
+
+  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+</div>
 
   <div class="drawer-group">
     <a href="programs.html" class="nav__link">Programs</a>
