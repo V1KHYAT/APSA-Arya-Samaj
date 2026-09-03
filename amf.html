@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arya Matrimony Forum — Facilitating Vedic Matrimonial Alliances — APSA</title>
+  <meta name="description" content="A trusted, community-vetted matrimonial network helping Hindu American families and young adults find values-aligned life partners rooted in Sanatana Vedic Dharma." />
+  <link rel="stylesheet" href="css/style.css?v=8" />
+  <style>
+    /* ── Arya Matrimony Forum Elegant & Warm Styling ── */
+    :root {
+      --amf-bg: #fffbfb;
+      --amf-surface: #ffffff;
+      --amf-border: #f1dfdf;
+      --amf-border-subtle: #eed5d7;
+      
+      /* Warm Blush, Rose-Gold & Vedic Saffron Palette */
+      --amf-blush: #fdf2f4;
+      --amf-blush-soft: #fff5f6;
+      --amf-rose: #be185d;
+      --amf-burgundy: #831843;
+      --amf-saffron: #d97706;
+      --amf-saffron-dark: #b45309;
+      --amf-terracotta: #c25e2a;
+      --amf-gold: #b36e2f;
+      
+      /* Deep Navy & Charcoal for Readability */
+      --amf-navy: #1e293b;
+      --amf-navy-dark: #0f172a;
+      --amf-charcoal: #334155;
+      --amf-slate: #475569;
+      --amf-muted: #64748b;
+    }
+
+    body {
+      background-color: var(--amf-bg);
+      color: var(--amf-charcoal);
+    }
+
+    /* ── Hero Section ── */
+    .amf-hero {
+      background: linear-gradient(180deg, #fff3f5 0%, #fffbfb 100%);
+      padding: 3.5rem 0 4.5rem;
+      border-bottom: 1px solid var(--amf-border);
+      position: relative;
+    }
+
+    .amf-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      color: var(--amf-muted);
+      margin-bottom: 2rem;
+      font-weight: 500;
+    }
+    .amf-breadcrumb a {
+      color: var(--amf-navy);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .amf-breadcrumb a:hover {
+      color: var(--amf-terracotta);
+    }
+    .amf-breadcrumb .active-link {
+      color: var(--amf-terracotta);
+      font-weight: 600;
+    }
+    .amf-breadcrumb .sep {
+      color: var(--amf-border-subtle);
+    }
+
+    .amf-hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .amf-tagline {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      color: var(--amf-terracotta);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+    .amf-tagline .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #fce7eb;
+      color: var(--amf-burgundy);
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      border: 1px solid rgba(190, 24, 93, 0.2);
+    }
+    .amf-tagline .tag-pipe {
+      color: var(--amf-border-subtle);
+    }
+    .amf-tagline .tag-sanskrit {
+      font-family: var(--ff-heading);
+      letter-spacing: 0.04em;
+      font-size: 0.98rem;
+      color: var(--amf-terracotta);
+      text-transform: none;
+    }
+
+    .amf-main-title {
+      font-family: var(--ff-heading);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--amf-navy);
+      margin: 0 0 1rem;
+      letter-spacing: -0.015em;
+      text-wrap: balance;
+    }
+
+    .amf-title-line {
+      width: 56px;
+      height: 2px;
+      background: var(--amf-terracotta);
+      margin-bottom: 1.25rem;
+    }
+
+    .amf-subtitle {
+      font-family: var(--ff-heading);
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--amf-saffron-dark);
+      margin-bottom: 1.75rem;
+      line-height: 1.4;
+    }
+
+    .amf-intro-lead {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: var(--amf-navy);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      border-left: 3.5px solid var(--amf-terracotta);
+      padding-left: 1.25rem;
+    }
+
+    .amf-intro-body {
+      font-size: 1.04rem;
+      line-height: 1.75;
+      color: var(--amf-charcoal);
+      margin-bottom: 2rem;
+      text-wrap: pretty;
+    }
+
+    /* Trust Badges */
+    .amf-trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .amf-trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #ffffff;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--amf-border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--amf-navy);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+    }
+    .amf-trust-item svg {
+      color: var(--amf-terracotta);
+      flex-shrink: 0;
+    }
+
+    /* Hero Media Visual */
+    .amf-hero-media-wrap {
+      position: relative;
+    }
+    .amf-hero-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 0.85rem;
+      border: 1px solid rgba(241, 223, 223, 0.9);
+      box-shadow: 0 20px 45px -15px rgba(131, 24, 67, 0.12), 0 8px 16px -6px rgba(131, 24, 67, 0.04);
+      position: relative;
+    }
+    .amf-hero-img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .amf-hero-badge {
+      margin-top: 0.85rem;
+      padding: 0.95rem 1.25rem;
+      background: linear-gradient(135deg, #1e293b 0%, #2e1065 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .hero-badge-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .hero-badge-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #d97706 0%, #c25e2a 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      box-shadow: 0 4px 10px rgba(194, 94, 42, 0.35);
+    }
+    .hero-badge-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+    .hero-badge-desc {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+      line-height: 1.2;
+    }
+    .hero-badge-pill {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.35rem 0.75rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    /* ── Content Sections Layout ── */
+    .amf-section {
+      padding: 5.5rem 0;
+    }
+    .amf-section--white {
+      background: #ffffff;
+      border-top: 1px solid var(--amf-border);
+      border-bottom: 1px solid var(--amf-border);
+    }
+    .amf-section--alt {
+      background: #fff8f9;
+      border-top: 1px solid var(--amf-border);
+      border-bottom: 1px solid var(--amf-border);
+    }
+
+    .section-header-centered {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 3.75rem;
+    }
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--amf-terracotta);
+      margin-bottom: 0.75rem;
+    }
+    .section-heading-h2 {
+      font-family: var(--ff-heading);
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      font-weight: 400;
+      color: var(--amf-navy);
+      margin: 0 0 1rem;
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+    .section-header-line {
+      width: 48px;
+      height: 2px;
+      background: var(--amf-terracotta);
+      margin: 0 auto 1.25rem;
+    }
+    .section-header-desc {
+      font-size: 1.05rem;
+      color: var(--amf-slate);
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    /* ── 3-Column Pillars of Trust & Tradition ── */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .pillar-card {
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid var(--amf-border);
+      padding: 2.5rem 2.25rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      box-shadow: 0 4px 14px rgba(131, 24, 67, 0.03);
+    }
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -8px rgba(131, 24, 67, 0.1);
+      border-color: var(--amf-terracotta);
+    }
+
+    .pillar-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      transition: all 0.2s ease;
+    }
+    .icon-box--privacy {
+      background: #fdf2f4;
+      color: var(--amf-rose);
+      border: 1px solid #fbcfe8;
+    }
+    .icon-box--values {
+      background: #fffbeb;
+      color: var(--amf-saffron-dark);
+      border: 1px solid rgba(217, 119, 6, 0.25);
+    }
+    .icon-box--mixers {
+      background: #f5f3ff;
+      color: #7c3aed;
+      border: 1px solid #ddd6fe;
+    }
+    .pillar-icon-box svg {
+      width: 28px;
+      height: 28px;
+      stroke-width: 1.8;
+    }
+
+    .pillar-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amf-muted);
+      margin-bottom: 0.5rem;
+    }
+    .pillar-title {
+      font-family: var(--ff-heading);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--amf-navy);
+      margin: 0 0 1rem;
+      line-height: 1.3;
+    }
+    .pillar-desc {
+      font-size: 0.98rem;
+      color: var(--amf-slate);
+      line-height: 1.7;
+      margin-bottom: 1.75rem;
+      flex-grow: 1;
+    }
+
+    .pillar-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #fdf2f4;
+    }
+    .pillar-tag-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      background: #fff5f6;
+      color: var(--amf-charcoal);
+      border: 1px solid var(--amf-border);
+    }
+
+    /* ── Begin Your Journey (Secure Portal Box) ── */
+    .portal-box-wrap {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .portal-card {
+      background: linear-gradient(135deg, #ffffff 0%, #fff8f9 100%);
+      border: 1.5px solid var(--amf-border);
+      border-radius: 24px;
+      padding: 3.75rem 4rem;
+      box-shadow: 0 20px 50px -15px rgba(131, 24, 67, 0.1), 0 8px 20px rgba(0, 0, 0, 0.02);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .portal-card::before {
+      content: "";
+      position: absolute;
+      top: -70px;
+      right: -70px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.08) 0%, rgba(217, 119, 6, 0) 70%);
+      pointer-events: none;
+    }
+
+    .portal-lock-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #ffffff;
+      color: var(--amf-terracotta);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.45rem 1rem;
+      border-radius: 9999px;
+      border: 1px solid var(--amf-border);
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    .portal-title {
+      font-family: var(--ff-heading);
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      font-weight: 400;
+      color: var(--amf-navy);
+      line-height: 1.2;
+      margin: 0 0 1.25rem;
+    }
+    .portal-lead {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: var(--amf-charcoal);
+      margin: 0 auto 1rem;
+      max-width: 680px;
+      font-weight: 500;
+    }
+    .portal-note {
+      font-size: 0.95rem;
+      color: var(--amf-muted);
+      line-height: 1.6;
+      margin: 0 auto 2.5rem;
+      max-width: 640px;
+      font-style: italic;
+    }
+
+    .portal-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .btn-portal-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background: linear-gradient(135deg, #d97706 0%, #c25e2a 100%);
+      color: #ffffff;
+      padding: 1.05rem 2.25rem;
+      border-radius: 12px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 6px 20px rgba(194, 94, 42, 0.35);
+    }
+    .btn-portal-primary:hover {
+      background: linear-gradient(135deg, #b45309 0%, #a14518 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(194, 94, 42, 0.45);
+      color: #ffffff;
+    }
+    .btn-portal-primary:active {
+      transform: scale(0.96);
+    }
+
+    .btn-portal-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background: #ffffff;
+      color: var(--amf-navy);
+      border: 1.5px solid var(--amf-navy);
+      padding: 1.05rem 2.25rem;
+      border-radius: 12px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-portal-outline:hover {
+      background: var(--amf-navy);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(30, 41, 59, 0.2);
+    }
+    .btn-portal-outline:active {
+      transform: scale(0.96);
+    }
+
+    /* ── Profile Registration Form Area (#register-profile) ── */
+    .profile-reg-wrap {
+      max-width: 860px;
+      margin: 4.5rem auto 0;
+      text-align: left;
+    }
+    .profile-form-card {
+      background: #ffffff;
+      border: 1px solid var(--amf-border);
+      border-radius: 24px;
+      padding: 3.5rem 4rem;
+      box-shadow: 0 20px 45px -15px rgba(131, 24, 67, 0.08), 0 6px 18px rgba(0, 0, 0, 0.02);
+      position: relative;
+    }
+
+    .form-head-block {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .form-head-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--amf-blush);
+      color: var(--amf-burgundy);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.95rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(190, 24, 93, 0.2);
+      margin-bottom: 1rem;
+    }
+    .form-head-title {
+      font-family: var(--ff-heading);
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      font-weight: 400;
+      color: var(--amf-navy);
+      margin: 0 0 0.75rem;
+    }
+    .form-head-lead {
+      font-size: 1.02rem;
+      color: var(--amf-slate);
+      line-height: 1.6;
+      margin: 0 auto;
+      max-width: 650px;
+    }
+
+    .amf-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .form-row-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .form-field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .form-label {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--amf-navy);
+    }
+    .form-label .req {
+      color: var(--amf-terracotta);
+    }
+
+    .form-input, .form-select, .form-textarea {
+      font-family: inherit;
+      font-size: 0.98rem;
+      color: var(--amf-charcoal);
+      background: #fffafa;
+      border: 1px solid var(--amf-border-subtle);
+      border-radius: 10px;
+      padding: 0.85rem 1.15rem;
+      transition: all 0.2s ease;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      outline: none;
+      background: #ffffff;
+      border-color: var(--amf-terracotta);
+      box-shadow: 0 0 0 3px rgba(194, 94, 42, 0.15);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 110px;
+      line-height: 1.55;
+    }
+
+    .btn-submit-profile {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background: linear-gradient(135deg, #d97706 0%, #c25e2a 100%);
+      color: #ffffff;
+      padding: 1.05rem 2.25rem;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 6px 20px rgba(194, 94, 42, 0.35);
+      margin-top: 0.5rem;
+      width: 100%;
+    }
+    .btn-submit-profile:hover {
+      background: linear-gradient(135deg, #b45309 0%, #a14518 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(194, 94, 42, 0.45);
+    }
+    .btn-submit-profile:active {
+      transform: scale(0.96);
+    }
+
+    .form-privacy-note {
+      font-size: 0.84rem;
+      color: var(--amf-muted);
+      text-align: center;
+      margin-top: 1rem;
+      line-height: 1.45;
+    }
+
+    .form-success-message {
+      display: none;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      text-align: center;
+      color: #065f46;
+      margin-top: 1.5rem;
+    }
+    .form-success-message h4 {
+      font-family: var(--ff-heading);
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+      color: #047857;
+    }
+    .form-success-message p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
+
+    /* ── Member Login Modal ── */
+    .login-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      padding: 1.5rem;
+    }
+    .login-modal-overlay.open {
+      display: flex;
+    }
+    .login-modal-box {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2.75rem 2.5rem;
+      max-width: 440px;
+      width: 100%;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+    .modal-close-btn {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      background: transparent;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--amf-muted);
+      line-height: 1;
+    }
+    .modal-close-btn:hover {
+      color: var(--amf-navy);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .amf-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.75rem;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+      .portal-card {
+        padding: 2.75rem 2rem;
+      }
+      .profile-form-card {
+        padding: 2.5rem 2rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .form-row-grid {
+        grid-template-columns: 1fr;
+      }
+      .portal-actions-row {
+        flex-direction: column;
+        width: 100%;
+      }
+      .btn-portal-primary, .btn-portal-outline {
+        width: 100%;
+        text-align: center;
+      }
+      .amf-hero-badge {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-badge-pill {
+        align-self: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="main-nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__brand">
+      <div>
+        <div class="nav__brand-name">APSA</div>
+        <div class="nav__brand-sub">Arya Pratinidhi Sabha of America</div>
+      </div>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">Foundation & Vision</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="about.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Mission, Vision & History</span>
+                    <span class="mega-item__desc">Discover the founding principles and journey of APSA.</span>
+                  </div>
+                </a>
+                <a href="ten-niyams.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Ten Niyams</span>
+                    <span class="mega-item__desc">The core guiding principles of the Arya Samaj.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Leadership & Governance</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="leadership.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Executive Committee</span>
+                    <span class="mega-item__desc">Meet the dedicated officers guiding our mission.</span>
+                  </div>
+                </a>
+                <a href="governance.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><line x1="2" y1="20" x2="22" y2="20"/><line x1="6" y1="20" x2="6" y2="9"/><line x1="10" y1="20" x2="10" y2="9"/><line x1="14" y1="20" x2="14" y2="9"/><line x1="18" y1="20" x2="18" y2="9"/><polygon points="12 2 2 7 22 7 12 2"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Constitution & Governance</span>
+                    <span class="mega-item__desc">Our organizational bylaws and commitment to transparency.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Community Directory</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="directory.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Affiliated Directory</span>
+                    <span class="mega-item__desc">Find your local Arya Samaj chapter across North America.</span>
+                  </div>
+                </a>
+                <a href="get-involved.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Get Involved</span>
+                    <span class="mega-item__desc">Connect with national committees and seva initiatives.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link active">Programs <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">Education & Youth</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="vss.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Vedic Sanskriti Schools</span>
+                    <span class="mega-item__desc">Preserving heritage for the next generation.</span>
+                  </div>
+                </a>
+                <a href="vdat.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Vedic Dharma Aptitude Test</span>
+                    <span class="mega-item__desc">Annual test to evaluate Vedic knowledge.</span>
+                  </div>
+                </a>
+                <a href="balwadi.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Balwadi & Online Programs</span>
+                    <span class="mega-item__desc">Early childhood and remote learning.</span>
+                  </div>
+                </a>
+                <a href="vayu.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">VAYU</span>
+                    <span class="mega-item__desc">Vedic Arya Youth Umbrella initiatives.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Community & Wellness</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="vedic-village.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Vedic Village</span>
+                    <span class="mega-item__desc">A sanctuary for spiritual and communal living.</span>
+                  </div>
+                </a>
+                <a href="aham.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">AHAM</span>
+                    <span class="mega-item__desc">Mental health awareness and support.</span>
+                  </div>
+                </a>
+                <a href="seva.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Natural Disaster Relief</span>
+                    <span class="mega-item__desc">Seva and aid for communities in need.</span>
+                  </div>
+                </a>
+                <a href="paropkaar.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Paropkaar Foundation</span>
+                    <span class="mega-item__desc">Philanthropic initiatives for the greater good.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Growth & Networking</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="new-samaj.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><line x1="2" y1="20" x2="22" y2="20"/><line x1="6" y1="20" x2="6" y2="9"/><line x1="10" y1="20" x2="10" y2="9"/><line x1="14" y1="20" x2="14" y2="9"/><line x1="18" y1="20" x2="18" y2="9"/><polygon points="12 2 2 7 22 7 12 2"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Establishing a New Samaj</span>
+                    <span class="mega-item__desc">Guidance for starting an Arya Samaj.</span>
+                  </div>
+                </a>
+                <a href="apn.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Arya Professional Network</span>
+                    <span class="mega-item__desc">Empowering entrepreneurs and professionals.</span>
+                  </div>
+                </a>
+                <a href="amf.html" class="mega-item active">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Arya Matrimony Forum</span>
+                    <span class="mega-item__desc">Facilitating Vedic matrimonial alliances.</span>
+                  </div>
+                </a>
+                <a href="programs.html#vpt" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Vedic Purohit Training</span>
+                    <span class="mega-item__desc">Training the next generation of scholars.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link">Vedic Resources <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">Vedic Knowledge</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="resources.html#library" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Digital Library</span>
+                    <span class="mega-item__desc">Read the four Vedas, Satyarth Prakash, and Vedic texts.</span>
+                  </div>
+                </a>
+                <a href="resources.html#practices" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Daily Practices</span>
+                    <span class="mega-item__desc">Sandhya, Havan rituals, and daily prayers.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Multimedia & Media</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="resources.html#audio" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Audio & Video Guides</span>
+                    <span class="mega-item__desc">Vedic audio guides, bhajans, and video tutorials.</span>
+                  </div>
+                </a>
+                <a href="resources.html#purohit" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Purohit Services</span>
+                    <span class="mega-item__desc">Request qualified Purohits for family ceremonies.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Educational Tools</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="resources.html#children" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Children's Corner</span>
+                    <span class="mega-item__desc">Stories, coloring sheets, and foundational lessons.</span>
+                  </div>
+                </a>
+                <a href="resources.html#downloads" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Downloadable PDFs</span>
+                    <span class="mega-item__desc">Printable prayer booklets and curriculum resources.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link">Events <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">National Conferences</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="events.html#sammelan" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Arya Maha Sammelan</span>
+                    <span class="mega-item__desc">The premier annual continental conference.</span>
+                  </div>
+                </a>
+                <a href="events.html#youth" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Youth Camps &amp; Retreats</span>
+                    <span class="mega-item__desc">Summer learning, leadership, and bonding.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Workshops & Webinars</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="events.html#calendar" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">National Calendar</span>
+                    <span class="mega-item__desc">Explore upcoming regional Havans and celebrations.</span>
+                  </div>
+                </a>
+                <a href="events.html#webinars" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Online Satsangs &amp; Webinars</span>
+                    <span class="mega-item__desc">Virtual discourses with Vedic scholars.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Regional Celebrations</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="events.html#utsavs" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Vedic Parvas &amp; Utsavs</span>
+                    <span class="mega-item__desc">Dayanand Jayanti, Rishi Bodh Utsav, and more.</span>
+                  </div>
+                </a>
+                <a href="events.html#submit" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Submit an Event</span>
+                    <span class="mega-item__desc">Feature your local Arya Samaj's event nationwide.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link">News &amp; Media <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">Publications</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="news.html#navrang" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Navrang Times Archive</span>
+                    <span class="mega-item__desc">Read monthly magazine publications and archives.</span>
+                  </div>
+                </a>
+                <a href="news.html#publications" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">APSA Publications</span>
+                    <span class="mega-item__desc">Books, literature, and Annual Vedic Calendars.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Press & Announcements</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="news.html#press" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Press Releases</span>
+                    <span class="mega-item__desc">Official statements and national announcements.</span>
+                  </div>
+                </a>
+                <a href="news.html#updates" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Community Spotlights</span>
+                    <span class="mega-item__desc">Inspiring seva stories and grassroots initiatives.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Media Outreach</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="contact.html#media" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Media Inquiries</span>
+                    <span class="mega-item__desc">Official channels for journalists and interviews.</span>
+                  </div>
+                </a>
+                <a href="news.html#gallery" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Photo & Video Gallery</span>
+                    <span class="mega-item__desc">Highlights from conventions and community Havans.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="javascript:void(0)" class="nav__link">Contact Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dropdown-menu mega-menu-box">
+          <div class="mega-menu__body">
+            <div class="mega-column">
+              <h3 class="mega-column__title">National Headquarters</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="contact.html#general" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">General Contact &amp; Office</span>
+                    <span class="mega-item__desc">Address, central phone, and official mailbox.</span>
+                  </div>
+                </a>
+                <a href="contact.html#media" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Media &amp; Inquiries</span>
+                    <span class="mega-item__desc">Press releases, interviews, and official inquiries.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Support & Seva</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="donate.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Make a Contribution</span>
+                    <span class="mega-item__desc">Support youth education, relief funds, and Vedic mission.</span>
+                  </div>
+                </a>
+                <a href="get-involved.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Volunteer Your Skills</span>
+                    <span class="mega-item__desc">Join national teams in seva, media, or logistics.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="mega-column">
+              <h3 class="mega-column__title">Community Connect</h3>
+              <div class="mega-column__line"></div>
+              <div class="mega-column__items">
+                <a href="directory.html" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Local Samaj Chapters</span>
+                    <span class="mega-item__desc">Connect with regional leaders near your city.</span>
+                  </div>
+                </a>
+                <a href="contact.html#feedback" class="mega-item">
+                  <div class="mega-item__icon">
+                    <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </div>
+                  <div class="mega-item__content">
+                    <span class="mega-item__title">Community Feedback</span>
+                    <span class="mega-item__desc">Share suggestions, feedback, and ideas with APSA.</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="dropdown-footer">
+            <div class="dropdown-footer__left">
+              <span class="dropdown-footer__sanskrit">कृण्वन्तो विश्वमार्यम्</span>
+              <span class="dropdown-footer__sep">|</span>
+              <span class="dropdown-footer__text">Making the world noble through knowledge and deeds.</span>
+            </div>
+            <svg class="dropdown-footer__sunburst" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+              <circle cx="90" cy="90" r="30" stroke-width="1.5"/>
+              <circle cx="90" cy="90" r="50" stroke-width="1"/>
+              <circle cx="90" cy="90" r="70" stroke-width="0.75" stroke-dasharray="3 3"/>
+              <line x1="90" y1="20" x2="90" y2="55" stroke-width="1.2"/>
+              <line x1="20" y1="90" x2="55" y2="90" stroke-width="1.2"/>
+              <line x1="40" y1="40" x2="65" y2="65" stroke-width="1.2"/>
+              <line x1="28" y1="65" x2="58" y2="78" stroke-width="1"/>
+              <line x1="65" y1="28" x2="78" y2="58" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <div class="nav__actions">
+      <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+      <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="nav__drawer" id="nav-drawer">
+  <a href="index.html" class="nav__link">Home</a>
+  
+  <div class="drawer-group">
+    <a href="about.html" class="nav__link">About Us</a>
+    <div class="drawer-sub">
+      <a href="about.html">Mission, Vision &amp; History</a>
+      <a href="ten-niyams.html">Ten Niyams</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="governance.html">Constitution &amp; Governance</a>
+      <a href="directory.html">Affiliated Directory</a>
+      <a href="get-involved.html">Get Involved &amp; Seva</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="programs.html" class="nav__link active">Programs</a>
+    <div class="drawer-sub">
+      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
+      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
+      <a href="balwadi.html">Balwadi &amp; Online Programs</a>
+      <a href="vayu.html">VAYU (Youth Umbrella)</a>
+      <a href="vedic-village.html">Vedic Village</a>
+      <a href="aham.html">AHAM (Mental Health)</a>
+      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
+      <a href="paropkaar.html">Paropkaar Foundation</a>
+      <a href="new-samaj.html">Establishing a New Arya Samaj</a>
+      <a href="apn.html">Arya Professional Network</a>
+      <a href="amf.html" class="active">Arya Matrimony Forum</a>
+      <a href="programs.html#vpt">Vedic Purohit Training</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="resources.html" class="nav__link">Vedic Resources</a>
+    <div class="drawer-sub">
+      <a href="resources.html#library">Digital Library</a>
+      <a href="resources.html#practices">Daily Practices</a>
+      <a href="resources.html#audio">Audio &amp; Video Guides</a>
+      <a href="resources.html#purohit">Purohit Services &amp; Request Form</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="events.html" class="nav__link">Events</a>
+    <div class="drawer-sub">
+      <a href="events.html#calendar">Central Event Calendar</a>
+      <a href="events.html#sammelan">Annual Arya Mahasammelan</a>
+      <a href="events.html#webinars">Regional Webinars &amp; Satsangs</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="news.html" class="nav__link">News &amp; Publications</a>
+    <div class="drawer-sub">
+      <a href="news.html#navrang">Navrang Times Archive</a>
+      <a href="news.html#publications">APSA Publications</a>
+      <a href="news.html#press">Press Releases &amp; Announcements</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="contact.html" class="nav__link">Contact Us</a>
+    <div class="drawer-sub">
+      <a href="contact.html#general">General Contact &amp; Office Location</a>
+      <a href="contact.html#media">Media &amp; Inquiries Form</a>
+    </div>
+  </div>
+
+  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+</div>
+
+  <div class="drawer-group">
+    <a href="programs.html" class="nav__link active">Programs</a>
+    <div class="drawer-sub">
+      <a href="vss.html">Vedic Sanskriti Schools (VSS)</a>
+      <a href="vdat.html">Vedic Dharma Aptitude Test (VDAT)</a>
+      <a href="balwadi.html">Balwadi &amp; Online Programs</a>
+      <a href="vayu.html">VAYU (Youth Umbrella)</a>
+      <a href="vedic-village.html">Vedic Village</a>
+      <a href="aham.html">AHAM (Mental Health)</a>
+      <a href="seva.html">Natural Disaster Relief &amp; Seva</a>
+      <a href="paropkaar.html">Paropkaar Foundation</a>
+      <a href="new-samaj.html">Establishing a New Arya Samaj</a>
+      <a href="apn.html">Arya Professional Network</a>
+      <a href="amf.html" class="active">Arya Matrimony Forum</a>
+      <a href="programs.html#vpt">Vedic Purohit Training</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="resources.html" class="nav__link">Vedic Resources</a>
+    <div class="drawer-sub">
+      <a href="resources.html#library">Digital Library</a>
+      <a href="resources.html#practices">Daily Practices</a>
+      <a href="resources.html#audio">Audio &amp; Video Guides</a>
+      <a href="resources.html#purohit">Purohit Services &amp; Request Form</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="events.html" class="nav__link">Events</a>
+    <div class="drawer-sub">
+      <a href="events.html#calendar">Central Event Calendar</a>
+      <a href="events.html#sammelan">Annual Arya Mahasammelan</a>
+      <a href="events.html#webinars">Regional Webinars &amp; Satsangs</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="news.html" class="nav__link">News &amp; Publications</a>
+    <div class="drawer-sub">
+      <a href="news.html#navrang">Navrang Times Archive</a>
+      <a href="news.html#publications">APSA Publications</a>
+      <a href="news.html#press">Press Releases &amp; Announcements</a>
+    </div>
+  </div>
+
+  <div class="drawer-group">
+    <a href="contact.html" class="nav__link">Contact Us</a>
+    <div class="drawer-sub">
+      <a href="contact.html#general">General Contact &amp; Office Location</a>
+      <a href="contact.html#media">Media &amp; Inquiries Form</a>
+    </div>
+  </div>
+
+  <a href="directory.html" class="btn btn-outline btn-sm">Find a Samaj</a>
+  <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+</div>
+
+<main id="main-content">
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="amf-hero">
+    <div class="container">
+      
+      <!-- Breadcrumb -->
+      <nav class="amf-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="programs.html">Programs</a>
+        <span class="sep">/</span>
+        <span class="active-link" aria-current="page">Arya Matrimony Forum</span>
+      </nav>
+
+      <div class="amf-hero-grid">
+        <div class="amf-hero-content">
+          <div class="amf-tagline">
+            <span class="tag-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              APSA Matrimonial Wing
+            </span>
+            <span class="tag-pipe">|</span>
+            <span class="tag-sanskrit">समञ्जन्तु विश्वेदेवाः समापो हृदयानि नौ</span>
+          </div>
+
+          <h1 class="amf-main-title">Arya Matrimony Forum</h1>
+          <div class="amf-title-line"></div>
+          <div class="amf-subtitle">Facilitating Vedic matrimonial alliances.</div>
+
+          <p class="amf-intro-lead">
+            A strong family is the foundation of a strong society.
+          </p>
+
+          <p class="amf-intro-body">
+            The <strong>Arya Matrimony Forum</strong> was created to help young adults and families within the North American diaspora find life partners who share their cultural roots, spiritual values, and commitment to Sanatana Vedic Dharma.
+            <br /><br />
+            We understand the unique challenges of finding meaningful connections in the modern world. Our platform provides a trusted, community-vetted space designed to facilitate genuine alliances based on shared Sanskars (core values) and mutual respect.
+          </p>
+
+          <!-- Trust Badges -->
+          <div class="amf-trust-badges">
+            <div class="amf-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Vetted &amp; Confidential Network</span>
+            </div>
+            <div class="amf-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Vedic Sanskar Alignment</span>
+            </div>
+            <div class="amf-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>Dedicated Sammelan Mixers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Photo: Vedic Wedding Vivah -->
+        <div class="amf-hero-media-wrap">
+          <div class="amf-hero-card">
+            <img src="images/amf_hero.jpg" alt="A radiant bride in traditional blush and groom in gold and saffron walking together around a sacred Havan kund during Vedic Vivah Sanskar" class="amf-hero-img" width="1024" height="576" />
+            <div class="amf-hero-badge">
+              <div class="hero-badge-left">
+                <div class="hero-badge-mark" aria-hidden="true">💍</div>
+                <div>
+                  <div class="hero-badge-title">Vedic Vivah Sanskar</div>
+                  <div class="hero-badge-desc">Sacred Alliances Rooted in Character &amp; Dharma</div>
+                </div>
+              </div>
+              <span class="hero-badge-pill">AMF Matrimony</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 1: A PLATFORM BUILT ON TRUST & TRADITION (3-COLUMN)
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="amf-section amf-section--white" id="trust-tradition">
+    <div class="container">
+      
+      <div class="section-header-centered">
+        <div class="section-eyebrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Foundational Values
+        </div>
+        <h2 class="section-heading-h2">A Platform Built on Trust &amp; Tradition</h2>
+        <div class="section-header-line"></div>
+        <p class="section-header-desc">
+          Guided by the ideals of Maharshi Dayanand Saraswati, the Arya Matrimony Forum prioritizes genuine compatibility, moral character, and mutual family respect over superficial criteria.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        
+        <!-- Pillar 1: Privacy & Security First -->
+        <div class="pillar-card">
+          <div class="pillar-icon-box icon-box--privacy" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div class="pillar-num">Pillar 01</div>
+          <h3 class="pillar-title">🔒 Privacy &amp; Security First</h3>
+          <p class="pillar-desc">
+            Unlike public dating apps or open matrimonial sites, the Arya Matrimony Forum is a moderated, closed network. Profiles are carefully vetted to ensure a safe, respectful, and highly confidential environment for our families and individuals.
+          </p>
+          <div class="pillar-tags">
+            <span class="pillar-tag-pill">Closed Network</span>
+            <span class="pillar-tag-pill">Committee Vetting</span>
+            <span class="pillar-tag-pill">Strict Privacy</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Values-Aligned Matching -->
+        <div class="pillar-card">
+          <div class="pillar-icon-box icon-box--values" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </div>
+          <div class="pillar-num">Pillar 02</div>
+          <h3 class="pillar-title">🕉️ Values-Aligned Matching</h3>
+          <p class="pillar-desc">
+            Connect with individuals who truly understand your background. Our forum is designed for those who value the balance of a modern North American lifestyle with traditional Vedic ethics, vegetarianism, and community service.
+          </p>
+          <div class="pillar-tags">
+            <span class="pillar-tag-pill">Shared Sanskars</span>
+            <span class="pillar-tag-pill">Vegetarian Lifestyle</span>
+            <span class="pillar-tag-pill">Dharmic Ethics</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3: In-Person Matrimonial Mixers -->
+        <div class="pillar-card">
+          <div class="pillar-icon-box icon-box--mixers" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <div class="pillar-num">Pillar 03</div>
+          <h3 class="pillar-title">🤝 In-Person Matrimonial Mixers</h3>
+          <p class="pillar-desc">
+            In addition to our secure online directory, the Forum hosts dedicated, pressure-free networking mixers and matrimonial events. These highly anticipated sessions take place annually at the Arya Mahasammelan, allowing families and candidates to interact in a safe, guided environment.
+          </p>
+          <div class="pillar-tags">
+            <span class="pillar-tag-pill">Annual Sammelan Events</span>
+            <span class="pillar-tag-pill">Pressure-Free Mixers</span>
+            <span class="pillar-tag-pill">Family Guided</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 2: BEGIN YOUR JOURNEY (SECURE PORTAL BOX)
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="amf-section amf-section--alt" id="portal">
+    <div class="container">
+      
+      <div class="portal-box-wrap">
+        <div class="portal-card">
+          
+          <div class="portal-lock-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Secure Matrimonial Portal
+          </div>
+
+          <h2 class="portal-title">Begin Your Journey</h2>
+
+          <p class="portal-lead">
+            Are you ready to find a partner who shares your vision for a Vedic life? Create your confidential profile today to begin connecting with prospective matches across the United States and Canada.
+          </p>
+
+          <p class="portal-note">
+            (Please note: All new profiles undergo a brief verification process by our committee to maintain the integrity of the forum).
+          </p>
+
+          <div class="portal-actions-row">
+            <a href="#register-profile" class="btn-portal-primary" aria-label="Create Your Confidential Profile">
+              <span>Create Your Confidential Profile</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+
+            <button type="button" class="btn-portal-outline" onclick="openLoginModal()" aria-label="Existing Member Login">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+              <span>Existing Member Login</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- ── Confidential Profile Registration Form Area ── -->
+        <div class="profile-reg-wrap" id="register-profile">
+          <div class="profile-form-card">
+            
+            <div class="form-head-block">
+              <div class="form-head-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                Confidential Registration
+              </div>
+              <h3 class="form-head-title">Create Candidate Profile</h3>
+              <p class="form-head-lead">
+                Fill out the initial verification details below. Our Matrimonial Committee will reach out via email or phone to confirm details before profile activation.
+              </p>
+            </div>
+
+            <form class="amf-form" id="matrimonyForm" onsubmit="handleMatrimonySubmit(event)">
+              
+              <div class="form-row-grid">
+                <div class="form-field-group">
+                  <label class="form-label" for="candName">Candidate Full Name <span class="req">*</span></label>
+                  <input type="text" id="candName" name="candName" class="form-input" placeholder="e.g., Ananya Verma" required />
+                </div>
+
+                <div class="form-field-group">
+                  <label class="form-label" for="registeredBy">Profile Registered By <span class="req">*</span></label>
+                  <select id="registeredBy" name="registeredBy" class="form-select" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="Self (Candidate)">Self (Candidate)</option>
+                    <option value="Parent / Guardian">Parent / Guardian</option>
+                    <option value="Sibling / Relative">Sibling / Relative</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-grid">
+                <div class="form-field-group">
+                  <label class="form-label" for="contactEmail">Confidential Contact Email <span class="req">*</span></label>
+                  <input type="email" id="contactEmail" name="contactEmail" class="form-input" placeholder="contact@example.com" required />
+                </div>
+
+                <div class="form-field-group">
+                  <label class="form-label" for="contactPhone">Phone Number <span class="req">*</span></label>
+                  <input type="tel" id="contactPhone" name="contactPhone" class="form-input" placeholder="(555) 000-0000" required />
+                </div>
+              </div>
+
+              <div class="form-row-grid">
+                <div class="form-field-group">
+                  <label class="form-label" for="location">Current City &amp; State / Province <span class="req">*</span></label>
+                  <input type="text" id="location" name="location" class="form-input" placeholder="e.g., Boston, MA or Toronto, ON" required />
+                </div>
+
+                <div class="form-field-group">
+                  <label class="form-label" for="yob">Year of Birth &amp; Gender <span class="req">*</span></label>
+                  <input type="text" id="yob" name="yob" class="form-input" placeholder="e.g., 1996 · Female" required />
+                </div>
+              </div>
+
+              <div class="form-row-grid">
+                <div class="form-field-group">
+                  <label class="form-label" for="education">Highest Education &amp; Profession <span class="req">*</span></label>
+                  <input type="text" id="education" name="education" class="form-input" placeholder="e.g., M.S. Data Science · Product Manager" required />
+                </div>
+
+                <div class="form-field-group">
+                  <label class="form-label" for="dietary">Dietary &amp; Lifestyle Preferences <span class="req">*</span></label>
+                  <select id="dietary" name="dietary" class="form-select" required>
+                    <option value="" disabled selected>Select preference</option>
+                    <option value="Strict Vegetarian">Strict Vegetarian (Vedic)</option>
+                    <option value="Vegetarian / Plant-Based">Vegetarian / Plant-Based</option>
+                    <option value="Open / Flexible">Open / Flexible</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field-group">
+                <label class="form-label" for="valuesDesc">
+                  Values, Sanskars &amp; Partner Expectations <span class="req">*</span>
+                </label>
+                <textarea id="valuesDesc" name="valuesDesc" class="form-textarea" placeholder="Briefly share candidate's background, spiritual outlook, hobbies, and what qualities are most valued in a life partner..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit-profile" id="profileSubmitBtn">
+                <span>Submit Profile for Verification</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+
+              <p class="form-privacy-note">
+                🔒 100% Confidentiality Guarantee: Profile information is never posted on public web pages. Only approved, verified members and families are granted access to profile portfolios.
+              </p>
+            </form>
+
+            <div class="form-success-message" id="amfSuccessMsg">
+              <h4>Profile Submitted for Verification!</h4>
+              <p>Thank you for registering with the Arya Matrimony Forum. A member of our confidential Matrimony Committee will review your submission and contact you within 2-3 business days to finalize your account verification.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ── Member Login Modal ── -->
+<div class="login-modal-overlay" id="loginModal" onclick="handleModalClick(event)">
+  <div class="login-modal-box">
+    <button type="button" class="modal-close-btn" onclick="closeLoginModal()" aria-label="Close modal">&times;</button>
+    <div style="text-align:center; margin-bottom:1.5rem;">
+      <div style="width:48px; height:48px; border-radius:12px; background:#fdf2f4; color:#be185d; display:inline-flex; align-items:center; justify-content:center; margin-bottom:0.75rem;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h3 style="font-family:var(--ff-heading); font-size:1.6rem; color:var(--amf-navy); margin:0 0 0.5rem;">Member Portal Login</h3>
+      <p style="font-size:0.9rem; color:var(--amf-slate); margin:0;">Enter your verified credentials to access the closed matrimonial network.</p>
+    </div>
+
+    <form onsubmit="handleLoginSubmit(event)" style="display:flex; flex-direction:column; gap:1.25rem;">
+      <div style="display:flex; flex-direction:column; gap:0.4rem;">
+        <label style="font-size:0.88rem; font-weight:600; color:var(--amf-navy);" for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" class="form-input" placeholder="name@domain.com" required />
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.4rem;">
+        <label style="font-size:0.88rem; font-weight:600; color:var(--amf-navy);" for="loginPass">Password</label>
+        <input type="password" id="loginPass" class="form-input" placeholder="••••••••" required />
+      </div>
+      <button type="submit" class="btn-submit-profile" style="margin-top:0.5rem;">
+        <span>Sign In to Forum</span>
+      </button>
+      <div style="text-align:center; font-size:0.85rem; color:var(--amf-muted);">
+        Don't have an account? <a href="#register-profile" onclick="closeLoginModal()" style="color:var(--amf-terracotta); font-weight:600;">Register here</a>.
+      </div>
+    </form>
+    <div id="loginAlert" style="display:none; margin-top:1rem; padding:0.75rem; background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; color:#065f46; font-size:0.85rem; text-align:center;">
+      Authentication verified. Redirecting to confidential candidate directory...
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand-name">APSA</div>
+        <p class="footer__tagline">Arya Pratinidhi Sabha of America — upholding Vedic principles across North America.</p>
+        <div style="margin-bottom:0.75rem; font-size:0.8rem; color:rgba(255,255,255,0.45); text-transform:uppercase; letter-spacing:0.08em">Stay Updated</div>
+        <div class="footer__newsletter"><input type="email" placeholder="Your email address" /><button type="button">Subscribe</button></div>
+      </div>
+      <div>
+        <div class="footer__col-title">Organisation</div>
+        <ul class="footer__links">
+          <li><a href="about.html" class="footer__link">Mission &amp; History</a></li>
+          <li><a href="ten-niyams.html" class="footer__link">Ten Niyams</a></li>
+          <li><a href="leadership.html" class="footer__link">Leadership</a></li>
+          <li><a href="governance.html" class="footer__link">Constitution &amp; Governance</a></li>
+          <li><a href="directory.html" class="footer__link">Affiliated Directory</a></li>
+          <li><a href="get-involved.html" class="footer__link">Get Involved</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Programs</div>
+        <ul class="footer__links">
+          <li><a href="vss.html" class="footer__link">Vedic Sanskriti Schools</a></li>
+          <li><a href="vdat.html" class="footer__link">VDAT Aptitude Test</a></li>
+          <li><a href="balwadi.html" class="footer__link">Balwadi &amp; Online Programs</a></li>
+          <li><a href="vayu.html" class="footer__link">VAYU Youth Movement</a></li>
+          <li><a href="vedic-village.html" class="footer__link">Vedic Village</a></li>
+          <li><a href="aham.html" class="footer__link">Project AHAM (Mental Health)</a></li>
+          <li><a href="seva.html" class="footer__link">Natural Disaster Relief &amp; Seva</a></li>
+          <li><a href="paropkaar.html" class="footer__link">Paropkaar Foundation</a></li>
+          <li><a href="new-samaj.html" class="footer__link">Establishing a New Samaj</a></li>
+          <li><a href="apn.html" class="footer__link">Arya Professional Network</a></li>
+          <li><a href="amf.html" class="footer__link">Arya Matrimony Forum</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Resources</div>
+        <ul class="footer__links">
+          <li><a href="resources.html#library" class="footer__link">Digital Library</a></li>
+          <li><a href="resources.html#practices" class="footer__link">Daily Practices</a></li>
+          <li><a href="donate.html" class="footer__link">Donate to Seva</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Arya Pratinidhi Sabha of America. All rights reserved.</span>
+      <div class="footer__socials">
+        <a href="#" class="footer__social" aria-label="Facebook">f</a>
+        <a href="#" class="footer__social" aria-label="YouTube">▶</a>
+        <a href="#" class="footer__social" aria-label="Instagram">◉</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  function handleMatrimonySubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('profileSubmitBtn');
+    btn.disabled = true;
+    btn.innerHTML = '<span>Submitting Profile...</span>';
+    
+    setTimeout(() => {
+      document.getElementById('matrimonyForm').style.display = 'none';
+      document.getElementById('amfSuccessMsg').style.display = 'block';
+    }, 600);
+  }
+
+  function openLoginModal() {
+    document.getElementById('loginModal').classList.add('open');
+  }
+
+  function closeLoginModal() {
+    document.getElementById('loginModal').classList.remove('open');
+  }
+
+  function handleModalClick(e) {
+    if (e.target.id === 'loginModal') {
+      closeLoginModal();
+    }
+  }
+
+  function handleLoginSubmit(e) {
+    e.preventDefault();
+    document.getElementById('loginAlert').style.display = 'block';
+    setTimeout(() => {
+      closeLoginModal();
+    }, 1500);
+  }
+</script>
+</body>
+</html>
