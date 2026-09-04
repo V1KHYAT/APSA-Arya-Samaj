@@ -32,178 +32,215 @@
       background: var(--inv-bg);
     }
     .inv-container {
-      max-width: 1140px;
+      max-width: 1240px;
       margin: 0 auto;
+      padding: 0 1.5rem;
     }
 
-    .section-header-block {
-      margin-bottom: 2.5rem;
+    /* ── Ways to Give Back (Solid Editorial Cards Layout) ── */
+    .ways-giveback-section {
+      margin-bottom: 5.5rem;
+      scroll-margin-top: 100px;
     }
-    .section-header-block__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--inv-terracotta);
-      font-size: 0.82rem;
+
+    .giveback-header {
+      margin-bottom: 3.25rem;
+    }
+    .giveback-header__eyebrow {
+      display: inline-block;
+      color: #c45b28;
+      font-size: 0.84rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.4rem;
     }
-    .section-header-block__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3.5vw, 2.3rem);
+    .giveback-header__dash {
+      width: 32px;
+      height: 2.5px;
+      background-color: #c45b28;
+      margin-bottom: 1.15rem;
+    }
+    .giveback-header__title {
+      font-family: var(--ff-heading, 'Recia', Georgia, serif);
+      font-size: clamp(2.3rem, 4vw, 3.2rem);
       font-weight: 500;
-      color: var(--inv-navy);
-      line-height: 1.25;
-      margin: 0 0 0.5rem;
-      text-wrap: balance;
+      color: #14233c;
+      line-height: 1.2;
+      margin: 0 0 0.85rem;
+      letter-spacing: -0.01em;
     }
-    .section-header-block__desc {
-      color: #64748b;
-      font-size: 1.02rem;
-      max-width: 680px;
+    .giveback-header__desc {
+      color: #5d6d80;
+      font-size: 1.04rem;
+      line-height: 1.65;
+      max-width: 540px;
       margin: 0;
       text-wrap: pretty;
     }
 
-    /* ── 3 Ways to Give Back Cards ── */
-    .ways-grid {
+    /* 3-Column Card Grid */
+    .giveback-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 2rem;
-      margin-bottom: 5.5rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
     }
 
-    .way-card {
-      background: #ffffff;
-      border: 1px solid #eaeaea;
-      border-radius: 12px;
-      padding: 3rem 2.5rem;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+    /* Card Base */
+    .giveback-box {
+      border-radius: 16px;
+      padding: 2.75rem 2.25rem 2.5rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-height: 440px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
       position: relative;
       overflow: hidden;
-      border-top-width: 6px;
-      border-top-style: solid;
     }
-    .way-card--orange { border-top-color: #c45b28; }
-    .way-card--green { border-top-color: #637754; }
-    
-    .way-card__top {
-      margin-bottom: 1.75rem;
+    .giveback-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.12);
     }
-    
-    .way-card__icon-wrap {
-      width: 80px;
-      height: 80px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 2rem;
+
+    /* Card 1 - Terracotta */
+    .giveback-box--terracotta {
+      background: #b85232;
     }
-    .way-card--orange .way-card__icon-wrap { background: #fef4ec; color: #c45b28; }
-    .way-card--green .way-card__icon-wrap { background: #f2f5f1; color: #637754; }
-    
-    .way-card__icon-wrap svg {
-      width: 32px;
-      height: 32px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 1.5;
+    .giveback-box--terracotta .giveback-box__num { color: #f2ba9e; }
+    .giveback-box--terracotta .giveback-box__dash { background-color: #f2ba9e; }
+    .giveback-box--terracotta .giveback-box__title { color: #ffffff; }
+    .giveback-box--terracotta .giveback-box__desc { color: rgba(255, 255, 255, 0.88); }
+    .giveback-box--terracotta .giveback-box__arrow-btn {
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      color: #ffffff;
     }
-    
-    .way-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.6rem;
-      font-weight: 500;
-      color: var(--inv-navy);
-      margin: 0 0 1rem;
-      line-height: 1.3;
-      text-wrap: balance;
+    .giveback-box--terracotta:hover .giveback-box__arrow-btn {
+      border-color: #ffffff;
+      background: rgba(255, 255, 255, 0.15);
     }
-    .way-card__desc {
-      font-size: 0.95rem;
-      line-height: 1.7;
-      color: #555;
-      margin: 0 0 2rem;
-      text-wrap: pretty;
+
+    /* Card 2 - Warm Cream */
+    .giveback-box--cream {
+      background: #f4ece0;
     }
-    
-    .way-card__needs-box {
-      border-radius: 10px;
-      padding: 1.5rem 1.25rem;
-      margin-bottom: 1.5rem;
+    .giveback-box--cream .giveback-box__num { color: #b85232; }
+    .giveback-box--cream .giveback-box__dash { background-color: #b85232; }
+    .giveback-box--cream .giveback-box__title { color: #14233c; }
+    .giveback-box--cream .giveback-box__desc { color: #586374; }
+    .giveback-box--cream .giveback-box__arrow-btn {
+      border: 1.5px solid #b85232;
+      color: #b85232;
     }
-    .way-card--orange .way-card__needs-box { background: #fdf3ed; }
-    .way-card--green .way-card__needs-box { background: #f3f5f2; }
-    
-    .way-card__needs-label {
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+    .giveback-box--cream:hover .giveback-box__arrow-btn {
+      background: #b85232;
+      color: #ffffff;
     }
-    .way-card--orange .way-card__needs-label { color: #c45b28; }
-    .way-card--green .way-card__needs-label { color: #637754; }
-    
-    .way-card__needs-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
+
+    /* Card 3 - Deep Slate Navy */
+    .giveback-box--navy {
+      background: #1c3a54;
+    }
+    .giveback-box--navy .giveback-box__num { color: #8ba5ba; }
+    .giveback-box--navy .giveback-box__dash { background-color: #8ba5ba; }
+    .giveback-box--navy .giveback-box__title { color: #ffffff; }
+    .giveback-box--navy .giveback-box__desc { color: rgba(255, 255, 255, 0.86); }
+    .giveback-box--navy .giveback-box__arrow-btn {
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      color: #ffffff;
+    }
+    .giveback-box--navy:hover .giveback-box__arrow-btn {
+      border-color: #ffffff;
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* Card Number & Dash */
+    .giveback-box__num-wrap {
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
+      margin-bottom: 2rem;
     }
-    .way-card__needs-list li {
-      font-size: 0.9rem;
-      color: #333;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.5rem;
-      line-height: 1.4;
+    .giveback-box__num {
+      font-family: var(--ff-heading, 'Recia', Georgia, serif);
+      font-size: 2.65rem;
+      font-weight: 400;
+      line-height: 1;
+      display: block;
     }
-    .way-card__needs-list li svg {
-      width: 16px;
-      height: 16px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 2;
-      flex-shrink: 0;
-      margin-top: 2px;
+    .giveback-box__dash {
+      width: 26px;
+      height: 2px;
+      margin-top: 0.55rem;
     }
-    .way-card--orange .way-card__needs-list li svg { stroke: #c45b28; }
-    .way-card--green .way-card__needs-list li svg { stroke: #637754; }
-    
-    .way-card__cta {
+
+    /* Card Title */
+    .giveback-box__title {
+      font-family: var(--ff-heading, 'Recia', Georgia, serif);
+      font-size: 1.85rem;
+      font-weight: 500;
+      line-height: 1.25;
+      margin: 0 0 1.25rem;
+      text-wrap: balance;
+    }
+
+    /* Card Description */
+    .giveback-box__desc {
+      font-family: var(--ff-body, 'Supreme', sans-serif);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    /* Bottom Action: Circular Arrow Button */
+    .giveback-box__action {
+      margin-top: auto;
+      padding-top: 2.25rem;
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      width: 100%;
-      padding: 1rem;
-      border-radius: 8px;
-      font-family: var(--ff-heading);
-      font-weight: 500;
-      font-size: 1rem;
-      color: #ffffff;
-      border: none;
-      cursor: pointer;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease;
     }
-    .way-card--orange .way-card__cta { background: #c45b28; }
-    .way-card--orange .way-card__cta:hover { background: #a94b1f; }
-    
-    .way-card--green .way-card__cta { background: #637754; }
-    .way-card--green .way-card__cta:hover { background: #4d5e41; }
+    .giveback-box__arrow-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+      background: transparent;
+    }
+    .giveback-box__arrow-btn svg {
+      transition: transform 0.25s ease;
+    }
+    .giveback-box:hover .giveback-box__arrow-btn svg {
+      transform: translateX(4px);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .giveback-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 1.5rem;
+      }
+      .giveback-box {
+        min-height: auto;
+        padding: 2.5rem 2rem 2.75rem;
+      }
+    }
+    @media (max-width: 576px) {
+      .giveback-box {
+        padding: 2.25rem 1.65rem 2.5rem;
+      }
+      .giveback-box__title {
+        font-size: 1.65rem;
+      }
+    }
 
     /* ── Volunteer Intake Form Section ── */
     .volunteer-form-wrap {
@@ -1205,114 +1242,82 @@
 <main class="inv-body-section">
   <div class="container inv-container">
 
-    <section id="ways-to-help">
-      <div class="section-header-block">
-        <div class="section-header-block__tag">
-          <span>✿</span>
-          <span>Volunteer Pathways</span>
-        </div>
-        <h2 class="section-header-block__title">Ways to Give Back</h2>
-        <p class="section-header-block__desc">
-          Discover how your specialized skills, dedication, and compassionate spirit can elevate our community across North America.
+    <section id="ways-to-help" class="ways-giveback-section">
+      <div class="giveback-header">
+        <span class="giveback-header__eyebrow">GET INVOLVED</span>
+        <div class="giveback-header__dash"></div>
+        <h2 class="giveback-header__title">Ways to Give Back</h2>
+        <p class="giveback-header__desc">
+          Discover how your skills, time, and compassion can strengthen our community and help carry Vedic values forward.
         </p>
       </div>
 
-      <div class="ways-grid">
-        
-        <!-- 1. Join a National Committee -->
-        <article class="way-card way-card--orange">
-          <div class="way-card__top">
-            <div class="way-card__icon-wrap">
-              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <div class="giveback-grid">
+        <!-- 01. Join a Committee -->
+        <article class="giveback-box giveback-box--terracotta" onclick="preselectInterest('it')">
+          <div class="giveback-box__content">
+            <div class="giveback-box__num-wrap">
+              <span class="giveback-box__num">01</span>
+              <div class="giveback-box__dash"></div>
             </div>
-            <h3 class="way-card__title">1. Join a<br>National Committee</h3>
-            <p class="way-card__desc">
-              APSA operates across North America through dedicated volunteer committees. We are always looking for passionate individuals to contribute their professional skills.
+            <h3 class="giveback-box__title">Join a<br>Committee</h3>
+            <p class="giveback-box__desc">
+              Contribute your skills and experience to help shape APSA’s programs, events, and community initiatives.
             </p>
-            
-            <div class="way-card__needs-box">
-              <div class="way-card__needs-label">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                CURRENT NEEDS
-              </div>
-              <ul class="way-card__needs-list">
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> IT &amp; Website Management</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Marketing &amp; Communications</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Navrang Times Editorial Support</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Event Planning (Mahasammelan)</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Legal &amp; Governance</li>
-              </ul>
+          </div>
+          <div class="giveback-box__action">
+            <div class="giveback-box__arrow-btn" aria-label="Join a Committee">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
             </div>
           </div>
-
-          <button type="button" class="way-card__cta" onclick="preselectInterest('it')">
-            <span>Offer Your Skills</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
         </article>
 
-        <!-- 2. Seva & Humanitarian Relief -->
-        <article class="way-card way-card--orange">
-          <div class="way-card__top">
-            <div class="way-card__icon-wrap">
-              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <!-- 02. Serve & Support Communities -->
+        <article class="giveback-box giveback-box--cream" onclick="preselectInterest('seva')">
+          <div class="giveback-box__content">
+            <div class="giveback-box__num-wrap">
+              <span class="giveback-box__num">02</span>
+              <div class="giveback-box__dash"></div>
             </div>
-            <h3 class="way-card__title">2. Seva &amp;<br>Humanitarian Relief</h3>
-            <p class="way-card__desc">
-              APSA has a long legacy of answering the call during global crises. Join our Seva network to help mobilize resources for natural disaster relief and support child welfare charities.
+            <h3 class="giveback-box__title">Serve &amp;<br>Support Communities</h3>
+            <p class="giveback-box__desc">
+              Be part of Seva initiatives, humanitarian relief efforts, and outreach programs that make a real difference.
             </p>
-            
-            <div class="way-card__needs-box">
-              <div class="way-card__needs-label">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                CURRENT NEEDS
-              </div>
-              <ul class="way-card__needs-list">
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Fundraising Coordinators</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Local Relief Drive Organizers</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> On-the-Ground Coordination</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Jeevan Prabhat Center Support</li>
-              </ul>
+          </div>
+          <div class="giveback-box__action">
+            <div class="giveback-box__arrow-btn" aria-label="Serve &amp; Support Communities">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
             </div>
           </div>
-
-          <button type="button" class="way-card__cta" onclick="preselectInterest('seva')">
-            <span>Join the Seva Network</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
         </article>
 
-        <!-- 3. Mentor the Next Generation -->
-        <article class="way-card way-card--green">
-          <div class="way-card__top">
-            <div class="way-card__icon-wrap">
-              <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        <!-- 03. Mentor the Next Generation -->
+        <article class="giveback-box giveback-box--navy" onclick="preselectInterest('mentorship')">
+          <div class="giveback-box__content">
+            <div class="giveback-box__num-wrap">
+              <span class="giveback-box__num">03</span>
+              <div class="giveback-box__dash"></div>
             </div>
-            <h3 class="way-card__title">3. Mentor the<br>Next Generation</h3>
-            <p class="way-card__desc">
-              Help us bridge timeless Vedic wisdom with modern life by empowering our youth. Our educational initiatives are constantly growing and require dedicated mentors and teachers.
+            <h3 class="giveback-box__title">Mentor the<br>Next Generation</h3>
+            <p class="giveback-box__desc">
+              Share your knowledge and guide young minds through Vedic education, youth programs, and cultural initiatives.
             </p>
-            
-            <div class="way-card__needs-box">
-              <div class="way-card__needs-label">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                CURRENT NEEDS
-              </div>
-              <ul class="way-card__needs-list">
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Vedic Sanskriti School (VSS) Coordinators</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> VDAT National Exam Proctors</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> VAYU Youth Camp Counselors</li>
-                <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Balwadi Online Guides</li>
-              </ul>
+          </div>
+          <div class="giveback-box__action">
+            <div class="giveback-box__arrow-btn" aria-label="Mentor the Next Generation">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
             </div>
           </div>
-
-          <button type="button" class="way-card__cta" onclick="preselectInterest('mentorship')">
-            <span>Become a Mentor</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
         </article>
-
       </div>
     </section>
 
