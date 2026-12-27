@@ -766,21 +766,17 @@
 <!-- IMPACT STATS -->
 <section style="background:var(--cream-dark); padding:2.5rem 0; border-bottom:1px solid var(--border)">
   <div class="container">
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; text-align:center">
-      <div class="reveal">
-        <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">$250K+</div>
-        <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">Distributed in scholarships &amp; relief since 2020</div>
-      </div>
-      <div class="reveal">
-        <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">20+</div>
-        <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">VSS locations funded by donor support</div>
-      </div>
-      <div class="reveal">
-        <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">500+</div>
-        <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">Youth camp participants each year</div>
-      </div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; text-align:center">
       <div class="reveal">
         <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">501(c)(3)</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">IRS-recognised tax-exempt non-profit since 1991</div>
+      </div>
+      <div class="reveal">
+        <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">03-0507314</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">Federal EIN for tax-deductible US giving</div>
+      </div>
+      <div class="reveal">
+        <div style="font-family:var(--ff-heading); font-size:2.2rem; font-weight:700; color:var(--saffron)">100%</div>
         <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.3rem">Tax-deductible in the United States</div>
       </div>
     </div>
@@ -799,103 +795,51 @@
         <div class="divider"></div>
 
         <div class="donate-card">
-          <div class="donate-card__title">🌿 General Fund</div>
-          <div class="donate-card__body">Support APSA's core operations — administration, publications, community outreach, and general program funding.</div>
-          <div class="amount-options" id="general-amounts">
-            <button class="amount-btn active">$25</button>
-            <button class="amount-btn">$50</button>
-            <button class="amount-btn">$100</button>
-            <button class="amount-btn">$250</button>
-            <button class="amount-btn">Custom</button>
-          </div>
-          <input type="number" class="form-input amount-custom" placeholder="Enter custom amount ($)" style="margin-bottom:1rem" />
-          <a href="#donation-form" class="btn btn-primary btn-sm">Donate to General Fund</a>
+          <div class="donate-card__title">General Fund</div>
+          <div class="donate-card__body">Support APSA's core operations — administration, publications, community outreach, education, and general program funding.</div>
+          <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Donate to General Fund</a>
         </div>
 
         <div class="donate-card" id="youth">
-          <div class="donate-card__title">🌬️ Youth Camp &amp; Scholarship Fund</div>
-          <div class="donate-card__body">Directly sponsor a young Arya's participation in VAYU camps, VSS education, or the Vedic Dharma Aptitude Test. Help preserve the next generation's heritage.</div>
-          <div class="amount-options" id="youth-amounts">
-            <button class="amount-btn active">$50</button>
-            <button class="amount-btn">$100</button>
-            <button class="amount-btn">$250</button>
-            <button class="amount-btn">$500</button>
-            <button class="amount-btn">Custom</button>
-          </div>
-          <input type="number" class="form-input amount-custom" placeholder="Enter custom amount ($)" style="margin-bottom:1rem" />
-          <a href="#donation-form" class="btn btn-primary btn-sm">Donate to Youth Fund</a>
+          <div class="donate-card__title">Youth &amp; Vedic Education</div>
+          <div class="donate-card__body">Support APSA youth and Vedic education initiatives, including VSS, VDAT, and community programming across North America.</div>
+          <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Donate to Youth Fund</a>
         </div>
 
         <div class="donate-card" id="sponsor">
-          <div class="donate-card__title">🏛️ Sponsorship &amp; Yajaman Opportunities</div>
-          <div class="donate-card__body">Become a Yajaman — a sacred patron — of the Annual Sammelan, a Vedic publication, or a specific APSA program. Receive recognition and blessings at events.</div>
-          <div style="display:flex; flex-direction:column; gap:0.6rem; margin-bottom:1rem">
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem 1rem; border:1.5px solid var(--border); border-radius:var(--radius-sm); font-size:0.9rem; cursor:pointer; transition:0.2s" onclick="this.style.borderColor='var(--saffron)'; this.style.background='rgba(224,123,42,0.04)'">
-              <span><strong>Bronze Yajaman</strong> — Event Sponsor</span><span style="color:var(--saffron); font-family:var(--ff-heading); font-weight:700">$500</span>
-            </div>
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem 1rem; border:1.5px solid var(--border); border-radius:var(--radius-sm); font-size:0.9rem; cursor:pointer; transition:0.2s" onclick="this.style.borderColor='var(--saffron)'; this.style.background='rgba(224,123,42,0.04)'">
-              <span><strong>Silver Yajaman</strong> — Program Sponsor</span><span style="color:var(--saffron); font-family:var(--ff-heading); font-weight:700">$1,500</span>
-            </div>
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0.75rem 1rem; border:1.5px solid var(--saffron); border-radius:var(--radius-sm); font-size:0.9rem; cursor:pointer; background:rgba(224,123,42,0.04); transition:0.2s">
-              <span><strong>Gold Yajaman</strong> — Title Sponsor</span><span style="color:var(--saffron); font-family:var(--ff-heading); font-weight:700">$5,000+</span>
-            </div>
+          <div class="donate-card__title">Yajaman &amp; Sponsorship Inquiries</div>
+          <div class="donate-card__body">Interested in becoming a Yajaman or sponsoring an APSA event, publication, or initiative? Contact our team for current sponsorship opportunities.</div>
+          <a href="mailto:donate@aryasamaj.com?subject=Sponsorship%20%2F%20Yajaman%20Inquiry" class="btn btn-outline btn-sm">Email donate@aryasamaj.com</a>
+        </div>
+
+        <div class="donate-card" id="other-ways">
+          <div class="donate-card__title">Other Ways to Give</div>
+          <div class="donate-card__body">
+            <p style="margin-bottom:0.75rem"><strong>Zelle / QuickPay:</strong> Send to <strong>donate@aryasamaj.com</strong> (Arya Pratinidhi Sabha America, Troy, MI). Please email <a href="mailto:donate@aryasamaj.com" style="color:var(--saffron)">donate@aryasamaj.com</a> with your details for a receipt.</p>
+            <p style="margin-bottom:0.75rem"><strong>By Cheque:</strong> Make payable to <strong>Arya Pratinidhi Sabha America</strong> and mail to:<br />65 Elaine Drive, Kingston, NY 12401<br /><span style="font-size:0.85rem; color:var(--text-muted)">Please include your name, email address, postal address, and phone number for receipt purposes.</span></p>
+            <p style="margin-bottom:0; font-size:0.88rem; color:var(--text-muted)"><strong>IRS Status:</strong> Arya Pratinidhi Sabha America is a 501(c)(3) tax-exempt non-profit organisation (EIN: <strong>03-0507314</strong>).</p>
           </div>
-          <a href="contact.html" class="btn btn-outline btn-sm">Enquire About Sponsorship</a>
         </div>
       </div>
 
-      <!-- Donation form -->
+      <!-- Online Donation Card -->
       <div id="donation-form">
         <div style="background:var(--cream); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2rem; position:sticky; top:90px">
           <div style="text-align:center; margin-bottom:1.75rem; padding-bottom:1.25rem; border-bottom:1px solid var(--border)">
-            <div style="font-size:2rem; margin-bottom:0.25rem">ॐ</div>
+            <div style="font-size:2rem; margin-bottom:0.25rem">ओ३म्</div>
             <div style="font-family:var(--ff-heading); font-size:1.15rem; font-weight:700; color:var(--blue)">Make a Donation</div>
-            <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem">APSA is a 501(c)(3) — donations are tax-deductible</div>
+            <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem">APSA is a 501(c)(3) (EIN: 03-0507314) — donations are tax-deductible</div>
           </div>
-          <form class="ajax-form">
-            <div class="form-group">
-              <label class="form-label" for="d-name">Full Name</label>
-              <input class="form-input" type="text" id="d-name" placeholder="Your full name" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="d-email">Email Address</label>
-              <input class="form-input" type="email" id="d-email" placeholder="your@email.com" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="d-fund">Donation Fund</label>
-              <select class="form-select" id="d-fund">
-                <option>General Fund</option>
-                <option>Youth Camp &amp; Scholarship Fund</option>
-                <option>Disaster Relief Fund</option>
-                <option>VSS Education Fund</option>
-                <option>Sammelan Fund</option>
-                <option>Yajaman Sponsorship</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="d-amount">Amount (USD)</label>
-              <input class="form-input" type="number" id="d-amount" placeholder="e.g. 100" min="5" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="d-frequency">Frequency</label>
-              <select class="form-select" id="d-frequency">
-                <option>One-time donation</option>
-                <option>Monthly recurring</option>
-                <option>Annual tithe</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="d-note">Dedication / Message (optional)</label>
-              <input class="form-input" type="text" id="d-note" placeholder="In memory of, or in honour of…" />
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%; margin-bottom:0.75rem">Proceed to Payment</button>
-            <div style="display:flex; gap:0.5rem; justify-content:center; flex-wrap:wrap">
-              <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">PayPal</span>
-              <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Zelle</span>
-              <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Bank Transfer</span>
-              <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Cheque</span>
-            </div>
-          </form>
+          <p style="font-size:0.92rem; color:var(--text-muted); line-height:1.65; margin-bottom:1.5rem">
+            Use our official online donation portal below to give securely. You may also give via Zelle or by cheque.
+          </p>
+          <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%; display:flex; justify-content:center; margin-bottom:1rem">Make a Donation Online</a>
+          <a href="mailto:donate@aryasamaj.com?subject=Donation%20Receipt%20or%20Inquiry" class="btn btn-outline" style="width:100%; display:flex; justify-content:center; margin-bottom:1.25rem">Email donate@aryasamaj.com</a>
+          <div style="display:flex; gap:0.5rem; justify-content:center; flex-wrap:wrap">
+            <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Online Portal</span>
+            <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Zelle: donate@aryasamaj.com</span>
+            <span style="font-size:0.75rem; color:var(--text-muted); background:var(--white); border:1px solid var(--border); border-radius:4px; padding:0.2rem 0.5rem">Cheque</span>
+          </div>
         </div>
       </div>
     </div>

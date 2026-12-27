@@ -222,18 +222,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ── Form submit feedback ── */
+  /* ── Form submit guard (no fake success states) ── */
   document.querySelectorAll('form.ajax-form').forEach(form => {
     form.addEventListener('submit', e => {
       e.preventDefault();
-      const btn = form.querySelector('[type="submit"]');
-      const original = btn.textContent;
-      btn.textContent = 'Sending…';
-      btn.disabled = true;
-      setTimeout(() => {
-        btn.textContent = '✓ Sent!';
-        setTimeout(() => { btn.textContent = original; btn.disabled = false; }, 2500);
-      }, 1200);
+      window.location.href = 'mailto:info@aryasamaj.com';
     });
   });
 
