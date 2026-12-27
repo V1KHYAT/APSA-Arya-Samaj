@@ -29,7 +29,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const trigger = item.querySelector('a.nav__link');
     if (trigger) {
       trigger.addEventListener('click', (e) => {
-        e.preventDefault(); // Clicking parent links like About Us does not navigate
+        const href = trigger.getAttribute('href');
+        if (!href || href === 'javascript:void(0)' || href === '#') {
+          e.preventDefault(); // Clicking parent links like About Us does not navigate
+        }
       });
     }
 
