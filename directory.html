@@ -1150,28 +1150,28 @@
         <div class="dir-hero-panel dir-hero-panel--intro">
           <h2>A Continental<br>Network of Dharma</h2>
           <div class="dir-hero-divider dir-hero-divider--terracotta"></div>
-          <p>With over 35 active chapters and affiliate centers spanning from California and Texas to New York, New Jersey, and Canada, a welcoming Vedic spiritual family is closer than you think.</p>
+          <p>Browse 35 listed affiliated chapters and centers across 14 states and provinces in the United States and Canada. Contact details and service times are managed directly by each local Samaj.</p>
         </div>
 
         <!-- Panel 2: Stats -->
         <div class="dir-hero-panel dir-hero-panel--stat dir-hero-panel--bg1">
-          <div class="dir-hero-stat-num dir-hero-stat-num--orange">35+</div>
+          <div class="dir-hero-stat-num dir-hero-stat-num--orange">35</div>
           <div class="dir-hero-divider dir-hero-divider--orange"></div>
-          <div class="dir-hero-stat-label">Active<br>Chapters</div>
+          <div class="dir-hero-stat-label">Listed<br>Chapters</div>
         </div>
 
         <!-- Panel 3: Stats -->
         <div class="dir-hero-panel dir-hero-panel--stat dir-hero-panel--bg2">
-          <div class="dir-hero-stat-num dir-hero-stat-num--olive">15+</div>
+          <div class="dir-hero-stat-num dir-hero-stat-num--olive">14</div>
           <div class="dir-hero-divider dir-hero-divider--olive"></div>
           <div class="dir-hero-stat-label">States &amp;<br>Provinces</div>
         </div>
 
         <!-- Panel 4: Stats -->
         <div class="dir-hero-panel dir-hero-panel--stat dir-hero-panel--bg3">
-          <div class="dir-hero-stat-num dir-hero-stat-num--navy">100%</div>
+          <div class="dir-hero-stat-num dir-hero-stat-num--navy">2</div>
           <div class="dir-hero-divider dir-hero-divider--navy"></div>
-          <div class="dir-hero-stat-label">Volunteer<br>Led</div>
+          <div class="dir-hero-stat-label">Countries<br>(US &amp; CA)</div>
         </div>
       </div>
 
@@ -1192,13 +1192,13 @@
       <div class="dir-pills-row" role="tablist" aria-label="Filter chapters by region">
         <button type="button" class="dir-pill-btn active" data-filter="all">All Chapters (35)</button>
         <button type="button" class="dir-pill-btn" data-filter="California">California (4)</button>
-        <button type="button" class="dir-pill-btn" data-filter="Texas">Texas (4)</button>
+        <button type="button" class="dir-pill-btn" data-filter="Texas">Texas (5)</button>
         <button type="button" class="dir-pill-btn" data-filter="New York">New York (7)</button>
         <button type="button" class="dir-pill-btn" data-filter="New Jersey">New Jersey (4)</button>
         <button type="button" class="dir-pill-btn" data-filter="Florida">Florida (3)</button>
         <button type="button" class="dir-pill-btn" data-filter="Canada">Canada (4)</button>
         <button type="button" class="dir-pill-btn" data-filter="Midwest">Midwest (4)</button>
-        <button type="button" class="dir-pill-btn" data-filter="Other">Other Regions (5)</button>
+        <button type="button" class="dir-pill-btn" data-filter="Other">Other Regions (4)</button>
       </div>
     </div>
 
@@ -1504,7 +1504,7 @@
         </tbody>
       </table>
 
-      <div class="dir-empty-state" id="dir-empty-state">
+      <div class="dir-empty-state" id="dir-empty-state" hidden aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
         <h3>No chapters found matching your search.</h3>
         <p>Try searching for a different city, state, or clearing the filter.</p>
@@ -1612,9 +1612,13 @@
 
       // Empty state
       if (visibleCount === 0) {
+        emptyState.hidden = false;
+        emptyState.setAttribute('aria-hidden', 'false');
         emptyState.style.display = 'block';
         tableEl.style.display = 'none';
       } else {
+        emptyState.hidden = true;
+        emptyState.setAttribute('aria-hidden', 'true');
         emptyState.style.display = 'none';
         tableEl.style.display = '';
       }

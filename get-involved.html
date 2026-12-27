@@ -1254,7 +1254,7 @@
 
       <div class="giveback-grid">
         <!-- 01. Join a Committee -->
-        <article class="giveback-box giveback-box--terracotta" onclick="preselectInterest('it')">
+        <a href="mailto:info@aryasamaj.com?subject=Interest%20in%20Joining%20an%20APSA%20Committee" class="giveback-box giveback-box--terracotta" style="text-decoration:none; color:inherit">
           <div class="giveback-box__content">
             <div class="giveback-box__num-wrap">
               <span class="giveback-box__num">01</span>
@@ -1266,17 +1266,17 @@
             </p>
           </div>
           <div class="giveback-box__action">
-            <div class="giveback-box__arrow-btn" aria-label="Join a Committee">
+            <div class="giveback-box__arrow-btn" aria-label="Email info@aryasamaj.com to join a committee">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </div>
           </div>
-        </article>
+        </a>
 
         <!-- 02. Serve & Support Communities -->
-        <article class="giveback-box giveback-box--cream" onclick="preselectInterest('seva')">
+        <a href="seva.html" class="giveback-box giveback-box--cream" style="text-decoration:none; color:inherit">
           <div class="giveback-box__content">
             <div class="giveback-box__num-wrap">
               <span class="giveback-box__num">02</span>
@@ -1288,17 +1288,17 @@
             </p>
           </div>
           <div class="giveback-box__action">
-            <div class="giveback-box__arrow-btn" aria-label="Serve &amp; Support Communities">
+            <div class="giveback-box__arrow-btn" aria-label="Explore Seva and Relief">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </div>
           </div>
-        </article>
+        </a>
 
         <!-- 03. Mentor the Next Generation -->
-        <article class="giveback-box giveback-box--navy" onclick="preselectInterest('mentorship')">
+        <a href="vss.html" class="giveback-box giveback-box--navy" style="text-decoration:none; color:inherit">
           <div class="giveback-box__content">
             <div class="giveback-box__num-wrap">
               <span class="giveback-box__num">03</span>
@@ -1310,19 +1310,19 @@
             </p>
           </div>
           <div class="giveback-box__action">
-            <div class="giveback-box__arrow-btn" aria-label="Mentor the Next Generation">
+            <div class="giveback-box__arrow-btn" aria-label="Explore Vedic Sanskriti Schools">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </div>
           </div>
-        </article>
+        </a>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════
-         VOLUNTEER INTAKE FORM
+         VOLUNTEER CONTACT CTA (NO FAKE FORM)
          ═══════════════════════════════════════════════════════════ -->
     <section class="volunteer-form-wrap" id="volunteer-form-section">
       <div class="form-header-box">
@@ -1332,115 +1332,15 @@
         </div>
         <h2 class="form-header-box__title">Ready to make the world noble? Let’s get to work.</h2>
         <p class="form-header-box__desc">
-          Fill out the brief form below, and an APSA committee member will reach out to connect you with the right initiative.
+          An online volunteer form is not yet active on this site. Please email <a href="mailto:info@aryasamaj.com" style="color:var(--saffron); font-weight:600">info@aryasamaj.com</a> with your name, local chapter (if any), and how you would like to help — or visit a local chapter in our directory.
         </p>
       </div>
 
-      <form id="volunteer-intake-form" class="volunteer-form" onsubmit="handleVolunteerSubmit(event)">
-        
-        <!-- Name & Email -->
-        <div class="form-row">
-          <div class="form-group">
-            <label for="vol-name" class="form-label">Full Name <span class="required-mark">*</span></label>
-            <input type="text" id="vol-name" class="form-input" required placeholder="e.g., Arya Sharma" autocomplete="name" />
-          </div>
-          
-          <div class="form-group">
-            <label for="vol-email" class="form-label">Email Address <span class="required-mark">*</span></label>
-            <input type="email" id="vol-email" class="form-input" required placeholder="e.g., arya.sharma@example.com" autocomplete="email" />
-          </div>
-        </div>
-
-        <!-- Phone & Chapter Dropdown -->
-        <div class="form-row">
-          <div class="form-group">
-            <label for="vol-phone" class="form-label">Phone Number</label>
-            <input type="tel" id="vol-phone" class="form-input" placeholder="e.g., (555) 000-0000" autocomplete="tel" />
-          </div>
-          
-          <div class="form-group">
-            <label for="vol-chapter" class="form-label">Your Local Arya Samaj (if applicable)</label>
-            <select id="vol-chapter" class="form-select">
-              <option value="">-- Select Your Local Chapter --</option>
-              <option value="California - SoCal">Arya Samaj Southern California (CA)</option>
-              <option value="California - Silicon Valley">Arya Samaj of Silicon Valley (CA)</option>
-              <option value="California - San Francisco">Arya Samaj San Francisco Bay Area (CA)</option>
-              <option value="Texas - Houston">Arya Samaj Greater Houston (TX)</option>
-              <option value="Texas - DFW">Arya Samaj of DFW (TX)</option>
-              <option value="Illinois - Chicago">Arya Samaj of Chicagoland (IL)</option>
-              <option value="Michigan - Detroit">Arya Samaj of Michigan / Detroit (MI)</option>
-              <option value="New York - Garden City">Arya Samaj of Long Island (NY)</option>
-              <option value="New York - Queens">Arya Samaj USA, Queens (NY)</option>
-              <option value="New Jersey - Central">Arya Samaj of Central New Jersey (NJ)</option>
-              <option value="New Jersey - Edison">Arya Samaj of New Jersey, Edison (NJ)</option>
-              <option value="Florida - Central">Arya Samaj Central Florida (FL)</option>
-              <option value="Florida - South">Arya Samaj of South Florida (FL)</option>
-              <option value="Georgia - Atlanta">Arya Samaj of Atlanta (GA)</option>
-              <option value="Ohio - Columbus">Arya Samaj of Central Ohio (OH)</option>
-              <option value="Ontario - Toronto">Arya Samaj Markham / Toronto (Canada)</option>
-              <option value="Other">Not Affiliated / Other Location</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- Checkboxes: How would you like to help? -->
-        <div class="form-group">
-          <label class="form-label">How would you like to help? <span class="required-mark">*</span></label>
-          <div class="checkbox-grid">
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="it" id="chk-it" />
-              <span>IT &amp; Website Management</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="marketing" id="chk-marketing" />
-              <span>Marketing &amp; Social Media</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="events" id="chk-events" />
-              <span>Event Planning (Mahasammelan)</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="mentorship" id="chk-mentorship" />
-              <span>Teaching &amp; Youth Mentoring</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="seva" id="chk-seva" />
-              <span>Disaster Relief &amp; Seva</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="writing" id="chk-writing" />
-              <span>Writing &amp; Navrang Times</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="governance" id="chk-governance" />
-              <span>Legal &amp; Governance</span>
-            </label>
-            <label class="checkbox-chip">
-              <input type="checkbox" name="interest" value="other" id="chk-other" />
-              <span>Other / General Volunteering</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Professional Background / Skills Textarea -->
-        <div class="form-group">
-          <label for="vol-skills" class="form-label">Briefly tell us about your professional background or skills</label>
-          <textarea id="vol-skills" class="form-textarea" placeholder="Share your background, profession, areas of expertise, or specific ways you would love to contribute to our mission..."></textarea>
-        </div>
-
-        <!-- Submit Button -->
-        <button type="submit" class="form-submit-btn" id="submit-btn">
-          <svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          <span>Sign Up to Volunteer</span>
-        </button>
-
-        <!-- Success Feedback Banner -->
-        <div class="form-success-banner" id="form-success">
-          <h4>Dhanyawad! Your Volunteer Sign-Up Has Been Received.</h4>
-          <p>An APSA committee coordinator will review your profile and reach out via email shortly to welcome you and connect you with the appropriate initiative.</p>
-        </div>
-
-      </form>
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem">
+        <a href="mailto:info@aryasamaj.com?subject=Volunteer%20%26%20Get%20Involved%20%E2%80%94%20APSA" class="btn btn-primary btn-lg">Email info@aryasamaj.com</a>
+        <a href="directory.html" class="btn btn-outline btn-lg">Find an Affiliated Chapter</a>
+        <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">Support APSA (Donate)</a>
+      </div>
     </section>
 
   </div>
