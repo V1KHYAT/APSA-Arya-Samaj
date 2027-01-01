@@ -155,27 +155,27 @@
 .mv-split {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 2.25rem;
+  gap: 1.75rem;
   position: relative;
   z-index: 2;
-  max-width: 1220px;
+  max-width: 1140px;
   margin: 0 auto;
   align-items: stretch;
 }
 
 .mv-card {
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
   position: relative;
-  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.05);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
   display: flex;
   flex-direction: column;
 }
 
 .mv-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
 }
 
 .mv-card--mission {
@@ -197,7 +197,7 @@
 .mv-card__content {
   position: relative;
   z-index: 1;
-  padding: 3.5rem 3rem 3.75rem;
+  padding: 2.75rem 2.5rem 2.5rem;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -207,86 +207,86 @@
 
 .mv-card__number {
   font-family: var(--ff-heading, 'Recia', serif);
-  font-size: 2.85rem;
-  font-weight: 400;
+  font-size: 2.35rem;
+  font-weight: 500;
   line-height: 1;
   margin-bottom: 0;
 }
 .mv-card--mission .mv-card__number {
-  color: #f2ba9e;
+  color: #e7c4aa;
 }
 .mv-card--vision .mv-card__number {
-  color: #637754;
+  color: #787f60;
 }
 
 .mv-card__line-top {
-  width: 28px;
-  height: 2px;
-  margin-top: 0.55rem;
-  margin-bottom: 2.25rem;
+  width: 32px;
+  height: 1.5px;
+  margin-top: 0.45rem;
+  margin-bottom: 1.5rem;
 }
 .mv-card--mission .mv-card__line-top {
-  background-color: #f2ba9e;
+  background-color: #e7c4aa;
 }
 .mv-card--vision .mv-card__line-top {
-  background-color: #637754;
+  background-color: #787f60;
 }
 
 .mv-card__title {
   font-family: var(--ff-heading, 'Recia', serif);
-  font-size: 2.85rem;
+  font-size: 2.75rem;
   font-weight: 500;
   line-height: 1.15;
-  margin: 0 0 1.75rem 0;
+  margin: 0 0 1.35rem 0;
 }
 .mv-card--mission .mv-card__title {
   color: #ffffff;
 }
 .mv-card--vision .mv-card__title {
-  color: #14233c;
+  color: #08182e;
 }
 
 .mv-card__statement {
   font-family: var(--ff-heading, 'Recia', serif);
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 400;
-  line-height: 1.5;
-  margin-bottom: 2rem;
-  max-width: 82%;
+  line-height: 1.48;
+  margin-bottom: 1.6rem;
+  max-width: 420px;
   text-wrap: pretty;
 }
 .mv-card--mission .mv-card__statement {
   color: #ffffff;
 }
 .mv-card--vision .mv-card__statement {
-  color: #14233c;
+  color: #1c2538;
 }
 
 .mv-card__line-bottom {
   width: 28px;
   height: 1.5px;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.35rem;
 }
 .mv-card--mission .mv-card__line-bottom {
-  background-color: rgba(255, 255, 255, 0.4);
+  background-color: rgba(255, 255, 255, 0.45);
 }
 .mv-card--vision .mv-card__line-bottom {
-  background-color: rgba(20, 35, 60, 0.25);
+  background-color: rgba(28, 37, 56, 0.25);
 }
 
 .mv-card__desc {
-  font-family: var(--ff-body, 'Supreme', sans-serif);
-  font-size: 0.95rem;
-  line-height: 1.65;
+  font-family: var(--ff-heading, 'Recia', serif);
+  font-size: 0.92rem;
+  line-height: 1.58;
   margin: 0;
-  max-width: 84%;
+  max-width: 420px;
   text-wrap: pretty;
 }
 .mv-card--mission .mv-card__desc {
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.78);
 }
 .mv-card--vision .mv-card__desc {
-  color: #586374;
+  color: #606164;
 }
 
 @media (max-width: 900px) {

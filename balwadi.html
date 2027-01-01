@@ -6,612 +6,9 @@
   <title>Balwadi &amp; Online Programs — APSA</title>
   <meta name="description" content="Balwadi &amp; Online Programs by Arya Pratinidhi Sabha America — early-childhood and online learning for families who cannot attend a local Arya Samaj." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Balwadi & Online Programs Custom Styles ── */
-    :root {
-      --online-bg: #f9f5ee;
-      --online-card-bg: #fdfbf7;
-      --online-border: #ebdcd0;
-      --online-terracotta: #c45b28;
-      --online-gold: #ba6d32;
-      --online-navy: #14233c;
-      --online-navy-light: #1f3659;
-      --online-charcoal: #384252;
-    }
-
-    body {
-      background-color: var(--online-bg);
-    }
-
-    /* ── Hero Header ── */
-    .online-hero-section {
-      background: #faf6f0;
-      padding: 3.5rem 0 3.5rem;
-      border-bottom: 1px solid var(--online-border);
-      position: relative;
-    }
-
-    .online-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .online-breadcrumb a {
-      color: var(--online-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .online-breadcrumb a:hover {
-      color: var(--online-terracotta);
-    }
-    .online-breadcrumb .active-hindi {
-      color: var(--online-terracotta);
-      font-weight: 600;
-    }
-    .online-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .online-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--online-terracotta);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .online-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .online-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .online-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .online-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.3rem, 5vw, 3.6rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--online-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-
-    .online-title-line {
-      width: 54px;
-      height: 2px;
-      background: var(--online-terracotta);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .online-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 400;
-      color: var(--online-gold);
-      margin-bottom: 2.25rem;
-      line-height: 1.4;
-      text-wrap: balance;
-    }
-
-    .online-intro-card {
-      background: #fdfaf6;
-      border: 1px solid var(--online-border);
-      border-radius: 18px;
-      padding: 2.25rem 2.5rem;
-      max-width: 900px;
-      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .online-intro-card p {
-      font-size: 1.05rem;
-      line-height: 1.8;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
-    .online-intro-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 0.25rem;
-    }
-    .online-intro-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: #ffffff;
-      border: 1px solid var(--online-border);
-      border-radius: 999px;
-      padding: 0.4rem 1rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--online-navy);
-    }
-
-    /* ── Main Layout ── */
-    .online-body-section {
-      padding: 4.5rem 0 6rem;
-      background: var(--online-bg);
-    }
-    .online-container {
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .section-header-block {
-      margin-bottom: 2.5rem;
-    }
-    .section-header-block__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--online-terracotta);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-    .section-header-block__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3.5vw, 2.3rem);
-      font-weight: 500;
-      color: var(--online-navy);
-      line-height: 1.25;
-      margin: 0 0 0.5rem;
-      text-wrap: balance;
-    }
-    .section-header-block__desc {
-      color: #64748b;
-      font-size: 1.02rem;
-      max-width: 720px;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── Section 1: Balwadi Highlight Card ── */
-    .balwadi-hero-card {
-      background: linear-gradient(135deg, #ffffff 0%, #fdf8f2 100%);
-      border: 1px solid var(--online-border);
-      border-radius: 22px;
-      padding: 3.5rem 3rem;
-      box-shadow: 0 10px 32px rgba(196, 91, 40, 0.05);
-      margin-bottom: 5.5rem;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 3rem;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .balwadi-hero-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 6px;
-      height: 100%;
-      background: linear-gradient(180deg, var(--online-terracotta) 0%, var(--online-gold) 100%);
-    }
-    .balwadi-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: rgba(196, 91, 40, 0.1);
-      color: var(--online-terracotta);
-      padding: 0.35rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-    .balwadi-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3vw, 2.3rem);
-      font-weight: 500;
-      color: var(--online-navy);
-      margin: 0 0 1.25rem;
-      line-height: 1.2;
-    }
-    .balwadi-text {
-      font-size: 1.05rem;
-      line-height: 1.8;
-      color: #384252;
-      margin: 0 0 1.75rem;
-      text-wrap: pretty;
-    }
-    .balwadi-features-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-bottom: 2rem;
-    }
-    .balwadi-feature-item {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      font-size: 0.92rem;
-      color: #4a5568;
-      font-weight: 500;
-    }
-    .balwadi-feature-item svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--online-terracotta);
-      fill: none;
-      stroke-width: 2.2;
-      flex-shrink: 0;
-    }
-
-    .balwadi-graphic-box {
-      background: #faf3e8;
-      border: 1px solid rgba(196, 91, 40, 0.2);
-      border-radius: 18px;
-      padding: 2.5rem 2rem;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-    .balwadi-graphic-icon {
-      font-size: 3.5rem;
-      margin-bottom: 1rem;
-    }
-    .balwadi-graphic-title {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 500;
-      color: var(--online-navy);
-      margin: 0 0 0.5rem;
-    }
-    .balwadi-graphic-desc {
-      font-size: 0.9rem;
-      color: #64748b;
-      line-height: 1.6;
-      margin: 0 0 1.5rem;
-    }
-
-    /* ── Section 2: Tabbed Adult & Family Programs ── */
-    .tabs-nav-container {
-      display: flex;
-      gap: 0.75rem;
-      border-bottom: 2px solid var(--online-border);
-      margin-bottom: 2.5rem;
-      overflow-x: auto;
-      padding-bottom: 4px;
-    }
-    .tab-btn {
-      background: transparent;
-      border: none;
-      padding: 0.85rem 1.75rem;
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: #64748b;
-      cursor: pointer;
-      border-radius: 10px 10px 0 0;
-      transition: all 0.2s ease;
-      white-space: nowrap;
-      position: relative;
-    }
-    .tab-btn:hover {
-      color: var(--online-terracotta);
-      background: rgba(196, 91, 40, 0.04);
-    }
-    .tab-btn.active {
-      color: var(--online-terracotta);
-      font-weight: 600;
-      background: #ffffff;
-      border: 1px solid var(--online-border);
-      border-bottom: 2px solid #ffffff;
-      margin-bottom: -2px;
-    }
-
-    .tab-pane {
-      display: none;
-    }
-    .tab-pane.active {
-      display: block;
-      animation: fadeIn 0.3s ease;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .program-detail-card {
-      background: #ffffff;
-      border: 1px solid var(--online-border);
-      border-radius: 20px;
-      padding: 3rem 2.75rem;
-      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.03);
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 3rem;
-      align-items: start;
-    }
-    .prog-header-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1.25rem;
-    }
-    .prog-meta-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: #faf3e8;
-      border: 1px solid rgba(196, 91, 40, 0.2);
-      color: var(--online-terracotta);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-    .prog-detail-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.6rem, 3vw, 2.1rem);
-      font-weight: 500;
-      color: var(--online-navy);
-      margin: 0 0 1rem;
-      line-height: 1.25;
-    }
-    .prog-detail-overview {
-      font-size: 1.05rem;
-      line-height: 1.8;
-      color: #384252;
-      margin-bottom: 1.75rem;
-      text-wrap: pretty;
-    }
-
-    .prog-structure-box h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--online-navy);
-      margin: 0 0 1rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .prog-structure-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .prog-structure-list li {
-      background: #faf6f0;
-      border: 1px solid var(--online-border);
-      border-radius: 12px;
-      padding: 1.15rem 1.25rem;
-    }
-    .prog-structure-list li strong {
-      display: block;
-      color: var(--online-navy);
-      font-size: 0.98rem;
-      margin-bottom: 0.25rem;
-    }
-    .prog-structure-list li span {
-      font-size: 0.9rem;
-      line-height: 1.6;
-      color: #64748b;
-      display: block;
-    }
-
-    .prog-sidebar-card {
-      background: #fdfaf6;
-      border: 1px solid var(--online-border);
-      border-radius: 16px;
-      padding: 2rem 1.75rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-    .prog-sidebar-card h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: var(--online-navy);
-      margin: 0;
-    }
-    .prog-info-rows {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .prog-info-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.75rem;
-      font-size: 0.92rem;
-    }
-    .prog-info-row svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--online-terracotta);
-      fill: none;
-      stroke-width: 2;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-    .prog-info-row__label {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #718096;
-      margin-bottom: 0.15rem;
-    }
-    .prog-info-row__val {
-      color: var(--online-navy);
-      font-weight: 600;
-    }
-
-    /* ── Section 3: Social & Digital Archive Banner ── */
-    .archive-banner {
-      background: linear-gradient(145deg, #14233c 0%, #1e3557 100%);
-      border-radius: 22px;
-      padding: 3.5rem 3rem;
-      color: #ffffff;
-      margin-top: 5.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 2.5rem;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 16px 40px rgba(20, 35, 60, 0.2);
-    }
-    .archive-banner::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 85% 20%, rgba(224, 109, 59, 0.2), transparent 45%);
-      pointer-events: none;
-    }
-    .archive-banner__content {
-      max-width: 600px;
-      position: relative;
-      z-index: 2;
-    }
-    .archive-banner__tag {
-      font-size: 0.78rem;
-      color: #f7a97b;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 0.5rem;
-    }
-    .archive-banner__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3.5vw, 2.3rem);
-      font-weight: 400;
-      color: #ffffff;
-      margin: 0 0 0.75rem;
-      line-height: 1.25;
-    }
-    .archive-banner__desc {
-      font-size: 1.02rem;
-      line-height: 1.7;
-      color: rgba(255, 255, 255, 0.88);
-      margin: 0;
-    }
-    .archive-banner__actions {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      flex-shrink: 0;
-      position: relative;
-      z-index: 2;
-    }
-
-    .btn-online-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: var(--online-terracotta);
-      color: #ffffff;
-      padding: 0.9rem 1.75rem;
-      min-height: 48px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 4px 14px rgba(196, 91, 40, 0.35);
-      text-align: center;
-    }
-    .btn-online-primary:hover {
-      background: #a94b1f;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(196, 91, 40, 0.45);
-    }
-
-    .btn-online-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: transparent;
-      color: #ffffff;
-      border: 1.5px solid rgba(255, 255, 255, 0.4);
-      padding: 0.9rem 1.75rem;
-      min-height: 48px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-      text-align: center;
-    }
-    .btn-online-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    @media (max-width: 992px) {
-      .balwadi-hero-card {
-        grid-template-columns: 1fr;
-      }
-      .program-detail-card {
-        grid-template-columns: 1fr;
-      }
-      .archive-banner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .archive-banner__actions {
-        width: 100%;
-      }
-      .archive-banner__actions a {
-        width: 100%;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .balwadi-hero-card {
-        padding: 2.5rem 1.75rem;
-      }
-      .program-detail-card {
-        padding: 2rem 1.5rem;
-      }
-      .balwadi-features-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1352,126 +749,129 @@
 
 
 <!-- ── SECTION 1: HERO INTRO ── -->
-<header class="online-hero-section">
+<header class="prog-hero">
   <div class="container">
-    
-    <nav class="online-breadcrumb" aria-label="Breadcrumb">
+    <nav class="prog-breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">Home</a>
       <span class="sep">/</span>
       <a href="programs.html">Programs</a>
       <span class="sep">/</span>
-      <span class="active-hindi">Balwadi &amp; Online Programs</span>
+      <span class="active-crumb">Balwadi &amp; Online Programs</span>
     </nav>
 
-    <div class="online-tagline">
+    <div class="prog-tagline">
       <span class="tag-pipe">|</span>
       <span class="tag-hindi">बालवाड़ी एवं ऑनलाइन कार्यक्रम</span>
       <span class="tag-dot">•</span>
       <span>EDUCATION &amp; ONLINE LEARNING</span>
     </div>
 
-    <h1 class="online-main-title">Balwadi &amp; Online Programs</h1>
-    <div class="online-title-line"></div>
-    <p class="online-subtitle">Early childhood education in India, and online sessions for families everywhere.</p>
+    <h1 class="prog-main-title">Balwadi &amp; Online Programs</h1>
+    <div class="prog-title-rule"></div>
+    <p class="prog-subtitle">Early childhood education in India, and online sessions for families everywhere.</p>
 
-    <div class="online-intro-card">
+    <div class="prog-intro-card">
       <p>
         The Balwaadi Project supports early childhood education in remote, underserved, and tribal communities in India. APSA's online programs bring daily and weekly Vedic sessions to families across North America. All online session times are listed in Eastern Time (ET).
       </p>
-      <div class="online-intro-chips">
-        <span class="online-intro-chip">Balwaadi Project (India)</span>
-        <span class="online-intro-chip">Dainik Sandhya &amp; Swadhyaya (Mon-Fri 6 PM ET)</span>
-        <span class="online-intro-chip">APSA Saturday Program (11 AM-12:30 PM ET)</span>
-        <span class="online-intro-chip">Rigvedadi Bhashya Bhumika (Wed 8 PM ET)</span>
+      <div class="prog-chips">
+        <span class="prog-chip">Balwaadi Project (India)</span>
+        <span class="prog-chip">Dainik Sandhya &amp; Swadhyaya (Mon-Fri 6 PM ET)</span>
+        <span class="prog-chip">APSA Saturday Program (11 AM-12:30 PM ET)</span>
+        <span class="prog-chip">Rigvedadi Bhashya Bhumika (Wed 8 PM ET)</span>
       </div>
     </div>
-
   </div>
 </header>
 
 <!-- ── MAIN BODY CONTENT ── -->
-<main class="online-body-section">
-  <div class="container online-container">
+<main>
 
-    <!-- ── SECTION 2: BALWADI ── -->
-    <section class="section-block" id="balwadi-section" aria-labelledby="balwadi-heading">
-      
-      <div class="balwadi-hero-card">
-        <div>
-          <span class="balwadi-badge">Early Childhood Education in India</span>
-          <h2 id="balwadi-heading" class="balwadi-title">The Balwaadi Project</h2>
-          <p class="balwadi-text">
+  <!-- ── SECTION 2: BALWADI ── -->
+  <section class="prog-section prog-section--white" id="balwadi-section" aria-labelledby="balwadi-heading">
+    <div class="container">
+      <div class="ms-split-grid reveal" style="grid-template-columns: 1.3fr 0.7fr;">
+        <div class="ms-panel ms-panel--light">
+          <div class="ms-panel__tag">Early Childhood Education in India</div>
+          <h2 id="balwadi-heading" class="ms-panel__title">The Balwaadi Project</h2>
+          <div class="ms-panel__bar"></div>
+          <p class="ms-panel__text">
             The Balwaadi Project provides early childhood education to children aged 3 to 6 in remote, underserved, and tribal communities in India. It helps children develop the foundational skills, values, and confidence they need to learn, grow, and thrive.
           </p>
-          <p class="balwadi-text">
+          <p class="ms-panel__text">
             The project focuses on foundational literacy, cognitive and social development, nutrition, and Vedic Sanskars, through structural play, cognitive stimulation, basic literacy, and values and well-being.
           </p>
 
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:1rem; margin:0 0 2rem;">
-            <div style="background:#faf3e8; border:1px solid var(--online-border); border-radius:14px; padding:1.1rem 1.2rem;">
-              <div style="font-family:var(--ff-heading); font-size:1.6rem; font-weight:600; color:var(--online-terracotta); line-height:1.15; margin-bottom:0.35rem;">120+</div>
-              <div style="font-size:0.88rem; color:#4a5568; line-height:1.45;">Balwaadis established and funded</div>
+          <div class="prog-stats-row">
+            <div class="prog-stat-box">
+              <div class="prog-stat-box__num">120+</div>
+              <div class="prog-stat-box__label">Balwaadis established and funded</div>
             </div>
-            <div style="background:#faf3e8; border:1px solid var(--online-border); border-radius:14px; padding:1.1rem 1.2rem;">
-              <div style="font-family:var(--ff-heading); font-size:1.6rem; font-weight:600; color:var(--online-terracotta); line-height:1.15; margin-bottom:0.35rem;">Ages 3-6</div>
-              <div style="font-size:0.88rem; color:#4a5568; line-height:1.45;">Early childhood education</div>
+            <div class="prog-stat-box">
+              <div class="prog-stat-box__num">Ages 3-6</div>
+              <div class="prog-stat-box__label">Early childhood education</div>
             </div>
-            <div style="background:#faf3e8; border:1px solid var(--online-border); border-radius:14px; padding:1.1rem 1.2rem;">
-              <div style="font-family:var(--ff-heading); font-size:1.6rem; font-weight:600; color:var(--online-terracotta); line-height:1.15; margin-bottom:0.35rem;">$600/year</div>
-              <div style="font-size:0.88rem; color:#4a5568; line-height:1.45;">Supports approximately 25-35 children</div>
+            <div class="prog-stat-box">
+              <div class="prog-stat-box__num">$600/year</div>
+              <div class="prog-stat-box__label">Supports approximately 25-35 children</div>
             </div>
           </div>
 
-          <h3 style="font-family:var(--ff-heading); font-size:1.35rem; font-weight:500; color:var(--online-navy); margin:0 0 0.75rem;">Adopt-a-Balwaadi</h3>
-          <p class="balwadi-text">
+          <h3 style="font-family:var(--ff-heading); font-size:1.35rem; font-weight:500; color:var(--prog-navy); margin:0.75rem 0 0.65rem;">Adopt-a-Balwaadi</h3>
+          <p class="ms-panel__text">
             Through Adopt-a-Balwaadi, Arya Samaj chapters across North America sponsor a specific Balwaadi in India, creating a direct connection between the supporting community and the children. Sponsors receive regular reporting, including photographs, attendance information, and expense details. A chapter or donor can sponsor one or more Balwaadis every year.
           </p>
 
-          <div style="margin:0 0 1.25rem;">
-            <a href="https://tinyurl.com/apsabalwadi" target="_blank" rel="noopener noreferrer" class="btn-online-primary">
-              Donate to the Balwaadi Project
-              <span aria-hidden="true">↗</span>
+          <div class="ms-panel__actions" style="margin-bottom:1.15rem;">
+            <a href="https://tinyurl.com/apsabalwadi" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Donate to the Balwaadi Project <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <p class="balwadi-text" style="margin-bottom:0; font-size:0.95rem;">
+          <p class="ms-panel__text" style="margin-bottom:0; font-size:0.92rem;">
             Cheques are payable to Paropkaar Foundation. Corporate matching is available through Benevity Causes and Fidelity Charitable. Search for Paropkaar Foundation.
           </p>
         </div>
 
         <!-- Companion Card: VSS for older children -->
-        <div class="balwadi-graphic-box">
-          <div class="balwadi-graphic-icon" aria-hidden="true">📚</div>
-          <h3 class="balwadi-graphic-title">For Older Children</h3>
-          <p class="balwadi-graphic-desc">
+        <div class="ms-panel ms-panel--saffron" style="justify-content:center;">
+          <div class="apsa-card__icon" style="background:rgba(255,255,255,0.18); color:#ffffff; margin-bottom:1.25rem;" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div class="ms-panel__tag">Sunday School Pathway</div>
+          <h3 class="ms-panel__title">For Older Children</h3>
+          <div class="ms-panel__bar"></div>
+          <p class="ms-panel__text">
             Looking for structured Sunday school classes for older children in North America? Explore Vedic Sanskriti Schools (VSS), offered in person at local Samajs and online.
           </p>
-          <a href="vss.html" class="btn-online-primary" style="background:var(--online-navy); box-shadow:none;">
-            Vedic Sanskriti Schools (VSS)
-            <span aria-hidden="true">→</span>
-          </a>
+          <div class="ms-panel__actions" style="margin-top:0.5rem;">
+            <a href="vss.html" class="btn btn-white" style="color:var(--prog-saffron);">
+              Vedic Sanskriti Schools (VSS) <span aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 3: ONLINE PROGRAMS ── -->
-    <section class="section-block" id="virtual-programs" aria-labelledby="virtual-heading">
-      
-      <div class="section-header-block">
-        <div class="section-header-block__tag">
-          <span>| नित्य स्वाध्याय एवं सत्संग</span>
-          <span>•</span>
-          <span>ONLINE PROGRAMS</span>
+  <!-- ── SECTION 3: ONLINE PROGRAMS ── -->
+  <section class="prog-section prog-section--waves" id="virtual-programs" aria-labelledby="virtual-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          नित्य स्वाध्याय एवं सत्संग • ONLINE PROGRAMS
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
-        <h2 id="virtual-heading" class="section-header-block__title">Online Programs</h2>
-        <p class="section-header-block__desc">
-          Recurring online sessions listed in Eastern Time (ET). Email <a href="mailto:info@aryasamaj.com?subject=Online%20Programs%20Join%20Details" style="color:var(--online-terracotta); font-weight:600;">info@aryasamaj.com</a> for join details.
+        <h2 id="virtual-heading" class="prog-sec-title">Online Programs</h2>
+        <p class="prog-sec-desc">
+          Recurring online sessions listed in Eastern Time (ET). Email <a href="mailto:info@aryasamaj.com?subject=Online%20Programs%20Join%20Details" style="color:var(--prog-terracotta); font-weight:600;">info@aryasamaj.com</a> for join details.
         </p>
       </div>
 
       <!-- Tab Navigation Buttons -->
-      <div class="tabs-nav-container" role="tablist" aria-label="Online Programs Tabs">
+      <div class="prog-tabs-nav" role="tablist" aria-label="Online Programs Tabs">
         <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-sandhya" id="tab-btn-1" onclick="switchTab(0)">
           Dainik Sandhya &amp; Swadhyaya
         </button>
@@ -1485,40 +885,39 @@
 
       <!-- Tab Content 1: Dainik Sandhya -->
       <div class="tab-pane active" id="tab-sandhya" role="tabpanel" aria-labelledby="tab-btn-1">
-        <article class="program-detail-card">
-          <div>
-            <div class="prog-header-meta">
-              <span class="prog-meta-badge">Monday – Friday</span>
-              <span class="prog-meta-badge">6:00 PM ET</span>
-              <span class="prog-meta-badge">Zoom / YouTube / Facebook</span>
+        <div class="session-detail-grid">
+          <article class="apsa-card apsa-card--white apsa-card--flourish">
+            <div class="apsa-card__top">
+              <div class="apsa-card__num">01</div>
+              <span class="apsa-card__badge">Monday – Friday · 6:00 PM ET · Zoom / YouTube / Facebook</span>
             </div>
-            
-            <h3 class="prog-detail-title">Dainik Sandhya &amp; Swadhyaya</h3>
-            <p class="prog-detail-overview">
+            <div class="apsa-card__rule"></div>
+            <h3 class="apsa-card__title">Dainik Sandhya &amp; Swadhyaya</h3>
+            <p class="apsa-card__desc">
               Weekday online gathering held Monday through Friday at 6:00 PM ET on Zoom, YouTube, and Facebook.
             </p>
+            <h4 style="font-family:var(--ff-heading); font-size:1.05rem; color:var(--prog-navy); margin:0 0 0.75rem;">Session Components</h4>
+            <ul class="apsa-card__list" style="margin-bottom:0;">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Sandhya Upasana:</strong> Daily Vedic prayer and meditation practice.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Mantra Swadhyaya:</strong> Guided study and reflection on Vedic mantras.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Satsang &amp; Q&amp;A:</strong> Community discussion and question-and-answer session.</span>
+              </li>
+            </ul>
+          </article>
 
-            <div class="prog-structure-box">
-              <h4>Session Components</h4>
-              <ul class="prog-structure-list">
-                <li>
-                  <strong>Sandhya Upasana</strong>
-                  <span>Daily Vedic prayer and meditation practice.</span>
-                </li>
-                <li>
-                  <strong>Mantra Swadhyaya</strong>
-                  <span>Guided study and reflection on Vedic mantras.</span>
-                </li>
-                <li>
-                  <strong>Satsang &amp; Q&amp;A</strong>
-                  <span>Community discussion and question-and-answer session.</span>
-                </li>
-              </ul>
+          <div class="apsa-card apsa-card--navy">
+            <div class="apsa-card__top">
+              <span class="apsa-card__badge">Session Details</span>
             </div>
-          </div>
-
-          <div class="prog-sidebar-card">
-            <h4>Session Details</h4>
+            <div class="apsa-card__rule"></div>
             <div class="prog-info-rows">
               <div class="prog-info-row">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
@@ -1542,55 +941,52 @@
                 </div>
               </div>
             </div>
-
-            <a href="mailto:info@aryasamaj.com?subject=Dainik%20Sandhya%20%26%20Swadhyaya%20Join%20Details" class="btn-online-primary" style="width:100%;">
-              Ask APSA for Join Details
-              <span aria-hidden="true">→</span>
+            <a href="mailto:info@aryasamaj.com?subject=Dainik%20Sandhya%20%26%20Swadhyaya%20Join%20Details" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Ask APSA for Join Details <span aria-hidden="true">→</span>
             </a>
           </div>
-        </article>
+        </div>
       </div>
 
       <!-- Tab Content 2: Saturday Program -->
       <div class="tab-pane" id="tab-saturday" role="tabpanel" aria-labelledby="tab-btn-2">
-        <article class="program-detail-card">
-          <div>
-            <div class="prog-header-meta">
-              <span class="prog-meta-badge">Every Saturday</span>
-              <span class="prog-meta-badge">11:00 AM – 12:30 PM ET</span>
-              <span class="prog-meta-badge">Online</span>
+        <div class="session-detail-grid">
+          <article class="apsa-card apsa-card--white apsa-card--flourish">
+            <div class="apsa-card__top">
+              <div class="apsa-card__num">02</div>
+              <span class="apsa-card__badge">Every Saturday · 11:00 AM – 12:30 PM ET · Online</span>
             </div>
-            
-            <h3 class="prog-detail-title">APSA Saturday Program</h3>
-            <p class="prog-detail-overview">
+            <div class="apsa-card__rule"></div>
+            <h3 class="apsa-card__title">APSA Saturday Program</h3>
+            <p class="apsa-card__desc">
               Weekly Saturday online programme from 11:00 AM to 12:30 PM ET bringing families together for Agnihotra, devotional singing, discourse, and peace chanting.
             </p>
+            <h4 style="font-family:var(--ff-heading); font-size:1.05rem; color:var(--prog-navy); margin:0 0 0.75rem;">Session Components</h4>
+            <ul class="apsa-card__list" style="margin-bottom:0;">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Online Agnihotra:</strong> Guided Yajnya / Agnihotra session performed online.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Bhajans &amp; Stutis:</strong> Devotional hymns and stutis.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Pravachan:</strong> Discourse on Vedic principles and daily life.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Shanti Path:</strong> Closing Vedic peace chanting.</span>
+              </li>
+            </ul>
+          </article>
 
-            <div class="prog-structure-box">
-              <h4>Session Components</h4>
-              <ul class="prog-structure-list">
-                <li>
-                  <strong>Online Agnihotra</strong>
-                  <span>Guided Yajnya / Agnihotra session performed online.</span>
-                </li>
-                <li>
-                  <strong>Bhajans &amp; Stutis</strong>
-                  <span>Devotional hymns and stutis.</span>
-                </li>
-                <li>
-                  <strong>Pravachan</strong>
-                  <span>Discourse on Vedic principles and daily life.</span>
-                </li>
-                <li>
-                  <strong>Shanti Path</strong>
-                  <span>Closing Vedic peace chanting.</span>
-                </li>
-              </ul>
+          <div class="apsa-card apsa-card--navy">
+            <div class="apsa-card__top">
+              <span class="apsa-card__badge">Session Details</span>
             </div>
-          </div>
-
-          <div class="prog-sidebar-card">
-            <h4>Session Details</h4>
+            <div class="apsa-card__rule"></div>
             <div class="prog-info-rows">
               <div class="prog-info-row">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
@@ -1614,51 +1010,48 @@
                 </div>
               </div>
             </div>
-
-            <a href="mailto:info@aryasamaj.com?subject=APSA%20Saturday%20Program%20Join%20Details" class="btn-online-primary" style="width:100%;">
-              Ask APSA for Join Details
-              <span aria-hidden="true">→</span>
+            <a href="mailto:info@aryasamaj.com?subject=APSA%20Saturday%20Program%20Join%20Details" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Ask APSA for Join Details <span aria-hidden="true">→</span>
             </a>
           </div>
-        </article>
+        </div>
       </div>
 
       <!-- Tab Content 3: Rigvedadi Bhashya Bhumika -->
       <div class="tab-pane" id="tab-bhashya" role="tabpanel" aria-labelledby="tab-btn-3">
-        <article class="program-detail-card">
-          <div>
-            <div class="prog-header-meta">
-              <span class="prog-meta-badge">Every Wednesday</span>
-              <span class="prog-meta-badge">8:00 PM ET</span>
-              <span class="prog-meta-badge">Online Study Class</span>
+        <div class="session-detail-grid">
+          <article class="apsa-card apsa-card--white apsa-card--flourish">
+            <div class="apsa-card__top">
+              <div class="apsa-card__num">03</div>
+              <span class="apsa-card__badge">Every Wednesday · 8:00 PM ET · Online Study Class</span>
             </div>
-            
-            <h3 class="prog-detail-title">Rigvedadi Bhashya Bhumika</h3>
-            <p class="prog-detail-overview">
+            <div class="apsa-card__rule"></div>
+            <h3 class="apsa-card__title">Rigvedadi Bhashya Bhumika</h3>
+            <p class="apsa-card__desc">
               Weekly study class on Maharshi Dayanand Saraswati’s prose introduction to Vedic commentary, led by <strong>Acharya Ankit Prabhakar Ji</strong> every Wednesday at 8:00 PM ET.
             </p>
+            <h4 style="font-family:var(--ff-heading); font-size:1.05rem; color:var(--prog-navy); margin:0 0 0.75rem;">Class Overview</h4>
+            <ul class="apsa-card__list" style="margin-bottom:0;">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Text:</strong> Rigvedadi Bhashya Bhumika, Maharshi Dayanand Saraswati’s prose introduction to Vedic commentary.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Instructor:</strong> Acharya Ankit Prabhakar Ji.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>How to Join:</strong> Email info@aryasamaj.com to request session access details.</span>
+              </li>
+            </ul>
+          </article>
 
-            <div class="prog-structure-box">
-              <h4>Class Overview</h4>
-              <ul class="prog-structure-list">
-                <li>
-                  <strong>Text</strong>
-                  <span>Rigvedadi Bhashya Bhumika, Maharshi Dayanand Saraswati’s prose introduction to Vedic commentary.</span>
-                </li>
-                <li>
-                  <strong>Instructor</strong>
-                  <span>Acharya Ankit Prabhakar Ji.</span>
-                </li>
-                <li>
-                  <strong>How to Join</strong>
-                  <span>Email info@aryasamaj.com to request session access details.</span>
-                </li>
-              </ul>
+          <div class="apsa-card apsa-card--navy">
+            <div class="apsa-card__top">
+              <span class="apsa-card__badge">Class Details</span>
             </div>
-          </div>
-
-          <div class="prog-sidebar-card">
-            <h4>Class Details</h4>
+            <div class="apsa-card__rule"></div>
             <div class="prog-info-rows">
               <div class="prog-info-row">
                 <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -1682,42 +1075,44 @@
                 </div>
               </div>
             </div>
-
-            <a href="mailto:info@aryasamaj.com?subject=Rigvedadi%20Bhashya%20Bhumika%20Join%20Details" class="btn-online-primary" style="width:100%;">
-              Ask APSA for Join Details
-              <span aria-hidden="true">→</span>
+            <a href="mailto:info@aryasamaj.com?subject=Rigvedadi%20Bhashya%20Bhumika%20Join%20Details" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Ask APSA for Join Details <span aria-hidden="true">→</span>
             </a>
           </div>
-        </article>
+        </div>
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 4: JOIN CTA ── -->
-    <section class="archive-banner" id="join-cta" aria-labelledby="join-heading">
-      <div class="archive-banner__content">
-        <h2 id="join-heading" class="archive-banner__title">Join or Ask APSA</h2>
-        <p class="archive-banner__desc">
-          Email info@aryasamaj.com or call (347) 770-2792 for Adopt-a-Balwaadi enquiries and online session join details. For in-person programmes, find an affiliated Arya Samaj near you.
-        </p>
+  <!-- ── SECTION 4: JOIN CTA ── -->
+  <section class="vedic-banner" id="join-cta" aria-labelledby="join-heading">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
+    <div class="container">
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">Connect &amp; Participate</div>
+          <h2 id="join-heading" class="vedic-banner__title">Join or Ask APSA</h2>
+          <p class="vedic-banner__text">
+            Email info@aryasamaj.com or call (347) 770-2792 for Adopt-a-Balwaadi enquiries and online session join details. For in-person programmes, find an affiliated Arya Samaj near you.
+          </p>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="mailto:info@aryasamaj.com?subject=Balwadi%20%26%20Online%20Programs%20Inquiry" class="btn btn-primary btn-lg">
+              Email info@aryasamaj.com <span aria-hidden="true">→</span>
+            </a>
+            <a href="tel:+13477702792" class="btn btn-white btn-lg">
+              Call (347) 770-2792
+            </a>
+            <a href="directory.html" class="btn btn-white btn-lg">
+              Find a Samaj <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="archive-banner__actions">
-        <a href="mailto:info@aryasamaj.com?subject=Balwadi%20%26%20Online%20Programs%20Inquiry" class="btn-online-primary">
-          Email info@aryasamaj.com
-          <span aria-hidden="true">→</span>
-        </a>
-        <a href="tel:+13477702792" class="btn-online-outline">
-          Call (347) 770-2792
-        </a>
-        <a href="directory.html" class="btn-online-outline">
-          Find a Samaj
-          <span aria-hidden="true">→</span>
-        </a>
-      </div>
-    </section>
-
-  </div>
 </main>
 
 <!-- FOOTER -->

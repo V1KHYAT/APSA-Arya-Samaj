@@ -6,491 +6,9 @@
   <title>Vedic Village — Sanctuary for Spiritual &amp; Communal Living — APSA</title>
   <meta name="description" content="Vedic Village is a proposed national center and retreat campus in Lawrenceville, Georgia, being developed by Arya Pratinidhi Sabha America and the Paropkaar Foundation. It is not yet an operating facility." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Vedic Village Custom Sanctuary Styles ── */
-    :root {
-      --vv-bg: #faf7f2;
-      --vv-card-bg: #ffffff;
-      --vv-border: #e6ded3;
-      --vv-terracotta: #c45b28;
-      --vv-gold: #ba6d32;
-      --vv-sage: #2d5a43;
-      --vv-sage-light: #eef5f0;
-      --vv-navy: #14233c;
-      --vv-charcoal: #384252;
-    }
-
-    body {
-      background-color: var(--vv-bg);
-    }
-
-    /* ── Hero Header ── */
-    .vv-hero-section {
-      background: linear-gradient(180deg, #f7f3eb 0%, #faf7f2 100%);
-      padding: 4rem 0 3.5rem;
-      border-bottom: 1px solid var(--vv-border);
-      position: relative;
-    }
-
-    .vv-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .vv-breadcrumb a {
-      color: var(--vv-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .vv-breadcrumb a:hover {
-      color: var(--vv-terracotta);
-    }
-    .vv-breadcrumb .active-hindi {
-      color: var(--vv-terracotta);
-      font-weight: 600;
-    }
-    .vv-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .vv-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--vv-sage);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .vv-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .vv-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .vv-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .vv-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5.5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--vv-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-
-    .vv-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--vv-sage);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .vv-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.25rem, 2.5vw, 1.6rem);
-      font-weight: 400;
-      color: var(--vv-gold);
-      margin-bottom: 2.25rem;
-      line-height: 1.4;
-      text-wrap: balance;
-    }
-
-    .vv-intro-card {
-      background: #ffffff;
-      border: 1px solid var(--vv-border);
-      border-radius: 20px;
-      padding: 2.5rem 2.75rem;
-      max-width: 940px;
-      box-shadow: 0 6px 24px -4px rgba(45, 90, 67, 0.04);
-      display: flex;
-      flex-direction: column;
-      gap: 1.35rem;
-    }
-    .vv-intro-card p {
-      font-size: 1.06rem;
-      line-height: 1.85;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
-    .vv-intro-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 0.25rem;
-    }
-    .vv-intro-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: var(--vv-sage-light);
-      border: 1px solid rgba(45, 90, 67, 0.2);
-      border-radius: 999px;
-      padding: 0.45rem 1.1rem;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--vv-sage);
-    }
-
-    /* ── Main Layout ── */
-    .vv-body-section {
-      padding: 5rem 0 6.5rem;
-      background: var(--vv-bg);
-    }
-    .vv-container {
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .section-header-block {
-      margin-bottom: 3.5rem;
-      text-align: center;
-    }
-    .section-header-block__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--vv-sage);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-    .section-header-block__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.8vw, 2.5rem);
-      font-weight: 500;
-      color: var(--vv-navy);
-      line-height: 1.25;
-      margin: 0 0 0.75rem;
-      text-wrap: balance;
-    }
-    .section-header-block__desc {
-      color: #64748b;
-      font-size: 1.05rem;
-      max-width: 760px;
-      margin: 0 auto;
-      text-wrap: pretty;
-    }
-
-    /* ── Cascading Alternate Feature Blocks ── */
-    .journey-cascade {
-      display: flex;
-      flex-direction: column;
-      gap: 3.5rem;
-      margin-bottom: 6rem;
-    }
-
-    .journey-row {
-      background: #ffffff;
-      border: 1px solid var(--vv-border);
-      border-radius: 24px;
-      padding: 3.5rem 3rem;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.025);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-    .journey-row:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 40px rgba(45, 90, 67, 0.06);
-    }
-    .journey-row.journey-row--reverse {
-      grid-template-columns: 1fr 1.2fr;
-    }
-    .journey-row.journey-row--reverse .journey-row__content {
-      order: 2;
-    }
-    .journey-row.journey-row--reverse .journey-row__visual {
-      order: 1;
-    }
-
-    .journey-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: var(--vv-sage-light);
-      color: var(--vv-sage);
-      padding: 0.35rem 0.95rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-    .journey-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.7rem, 2.8vw, 2.2rem);
-      font-weight: 500;
-      color: var(--vv-navy);
-      margin: 0 0 1.25rem;
-      line-height: 1.25;
-    }
-    .journey-text {
-      font-size: 1.05rem;
-      line-height: 1.85;
-      color: #4a5568;
-      margin: 0 0 1.75rem;
-      text-wrap: pretty;
-    }
-
-    .journey-highlights-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-    .journey-highlights-list li {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-size: 0.94rem;
-      color: #384252;
-      font-weight: 500;
-    }
-    .journey-highlights-list li svg {
-      width: 17px;
-      height: 17px;
-      stroke: var(--vv-sage);
-      fill: none;
-      stroke-width: 2.4;
-      flex-shrink: 0;
-    }
-
-    /* Visual Aesthetic Cards */
-    .journey-visual-card {
-      background: linear-gradient(135deg, #f7f4ee 0%, #edf5f0 100%);
-      border: 1px solid rgba(45, 90, 67, 0.18);
-      border-radius: 20px;
-      padding: 3rem 2.25rem;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-    .journey-visual-icon {
-      font-size: 3.5rem;
-      margin-bottom: 1.25rem;
-      line-height: 1;
-    }
-    .journey-visual-tag {
-      font-family: var(--ff-heading);
-      font-size: 1.3rem;
-      font-weight: 500;
-      color: var(--vv-navy);
-      margin: 0 0 0.6rem;
-    }
-    .journey-visual-desc {
-      font-size: 0.92rem;
-      color: #64748b;
-      line-height: 1.65;
-      margin: 0 0 1.5rem;
-      max-width: 320px;
-    }
-    .journey-pill-tag {
-      background: #ffffff;
-      border: 1px solid var(--vv-border);
-      border-radius: 999px;
-      padding: 0.4rem 1.1rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--vv-sage);
-    }
-
-    /* ── Bottom Section: Community Legacy & Support ── */
-    .legacy-banner {
-      background: linear-gradient(145deg, #14233c 0%, #1e385e 100%);
-      border-radius: 24px;
-      padding: 4.5rem 3.5rem;
-      color: #ffffff;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 18px 48px rgba(20, 35, 60, 0.22);
-    }
-    .legacy-banner::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 85% 15%, rgba(196, 91, 40, 0.22), transparent 50%),
-                  radial-gradient(circle at 15% 85%, rgba(45, 90, 67, 0.25), transparent 50%);
-      pointer-events: none;
-    }
-    .legacy-content {
-      position: relative;
-      z-index: 2;
-      max-width: 860px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    .legacy-tag {
-      font-size: 0.8rem;
-      color: #f7a97b;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      margin-bottom: 0.75rem;
-    }
-    .legacy-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 4vw, 2.7rem);
-      font-weight: 400;
-      color: #ffffff;
-      margin: 0 0 1.25rem;
-      line-height: 1.25;
-      text-wrap: balance;
-    }
-    .legacy-desc {
-      font-size: 1.08rem;
-      line-height: 1.85;
-      color: rgba(255, 255, 255, 0.9);
-      margin: 0 0 2.5rem;
-      text-wrap: pretty;
-    }
-
-    .legacy-pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
-      margin-bottom: 3rem;
-      text-align: left;
-    }
-    .legacy-pillar-item {
-      background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 14px;
-      padding: 1.5rem 1.25rem;
-    }
-    .legacy-pillar-icon {
-      font-size: 1.6rem;
-      margin-bottom: 0.65rem;
-    }
-    .legacy-pillar-title {
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: #ffffff;
-      margin: 0 0 0.35rem;
-    }
-    .legacy-pillar-desc {
-      font-size: 0.86rem;
-      color: rgba(255, 255, 255, 0.75);
-      line-height: 1.55;
-      margin: 0;
-    }
-
-    .legacy-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-    }
-
-    .btn-vv-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: var(--vv-terracotta);
-      color: #ffffff;
-      padding: 1rem 2rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 4px 16px rgba(196, 91, 40, 0.35);
-    }
-    .btn-vv-primary:hover {
-      background: #a94b1f;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 22px rgba(196, 91, 40, 0.45);
-    }
-
-    .btn-vv-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: transparent;
-      color: #ffffff;
-      border: 1.5px solid rgba(255, 255, 255, 0.4);
-      padding: 1rem 2rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-    }
-    .btn-vv-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    @media (max-width: 992px) {
-      .journey-row, .journey-row.journey-row--reverse {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
-      .journey-row.journey-row--reverse .journey-row__content {
-        order: 1;
-      }
-      .journey-row.journey-row--reverse .journey-row__visual {
-        order: 2;
-      }
-      .legacy-pillars-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .journey-row {
-        padding: 2.5rem 1.75rem;
-      }
-      .legacy-banner {
-        padding: 3rem 1.75rem;
-      }
-      .legacy-actions {
-        flex-direction: column;
-        width: 100%;
-      }
-      .legacy-actions a {
-        width: 100%;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1231,91 +749,143 @@
 
 
 <!-- ── HERO SECTION ── -->
-<header class="vv-hero-section">
+<header class="prog-hero">
   <div class="container">
-    
-    <nav class="vv-breadcrumb" aria-label="Breadcrumb">
+    <nav class="prog-breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">Home</a>
       <span class="sep">/</span>
       <a href="programs.html">Programs</a>
       <span class="sep">/</span>
-      <span class="active-hindi">Vedic Village</span>
+      <span class="active-crumb">Vedic Village</span>
     </nav>
 
-    <div class="vv-tagline">
+    <div class="prog-tagline">
+      <span class="tag-pipe">|</span>
+      <span class="tag-hindi">वैदिक ग्राम</span>
+      <span class="tag-dot">•</span>
       <span>WISDOM, WELLNESS, SEVA</span>
     </div>
 
-    <h1 class="vv-main-title">Vedic Village</h1>
-    <div class="vv-title-line"></div>
-    <p class="vv-subtitle">Your national destination for a spiritual journey into Vedic living.</p>
+    <h1 class="prog-main-title">Vedic Village</h1>
+    <div class="prog-title-rule"></div>
+    <p class="prog-subtitle">Your national destination for a spiritual journey into Vedic living.</p>
 
-    <div class="vv-intro-card">
+    <div class="prog-intro-card">
       <p>
         Vedic Village is a proposed national center and retreat campus in Lawrenceville, Georgia, being developed by Arya Pratinidhi Sabha America and the Paropkaar Foundation. It is not yet an operating facility.
       </p>
-      <div class="vv-intro-chips">
-        <span class="vv-intro-chip">Lawrenceville, GA</span>
-        <span class="vv-intro-chip">Groundbreaking: July 17, 2026</span>
-        <span class="vv-intro-chip">In Progress</span>
+      <div class="prog-chips">
+        <span class="prog-chip">Lawrenceville, GA</span>
+        <span class="prog-chip">Groundbreaking: July 17, 2026</span>
+        <span class="prog-chip">In Progress</span>
       </div>
     </div>
-
   </div>
 </header>
 
 <!-- ── MAIN BODY CONTENT ── -->
-<main class="vv-body-section">
-  <div class="container vv-container">
+<main>
 
-    <section class="journey-row" style="grid-template-columns:1fr; margin-bottom:3.5rem;" aria-labelledby="vision-heading">
-      <div class="journey-row__content">
-        <h2 id="vision-heading" class="journey-title">The Vision</h2>
-        <p class="journey-text">
-          As part of APSA's Mission 2050 and Strategy 2040 vision, Vedic Village envisions a national headquarters and retreat center in the Atlanta area, with a heritage museum and a senior living community.
-        </p>
-        <p class="journey-text">
-          On July 17, 2026, APSA and the Paropkaar Foundation held the Bhoomipujan and Groundbreaking ceremony for Vedic Village in Lawrenceville, Georgia, during the 36th Arya Mahasammelan.
-        </p>
-        <p class="journey-text" style="margin-bottom:0;">
-          Detailed architectural plans, timelines, and sponsorship options will be shared as the project progresses.
-        </p>
-      </div>
-    </section>
-
-    <section class="legacy-banner" aria-labelledby="legacy-heading">
-      <div class="legacy-content">
-        <h2 id="legacy-heading" class="legacy-title">Stay Informed About Vedic Village</h2>
-        <p class="legacy-desc">
-          Email info@aryasamaj.com or call (347) 770-2792 for project updates and sponsorship enquiries.
-        </p>
-
-        <div class="legacy-pillars-grid">
-          <div class="legacy-pillar-item">
-            <div class="legacy-pillar-icon" aria-hidden="true">🧱</div>
-            <h3 class="legacy-pillar-title">Sponsor a Brick</h3>
-            <p class="legacy-pillar-desc">Support the building of Vedic Village, brick by brick.</p>
+  <section class="prog-section prog-section--white" aria-labelledby="vision-heading">
+    <div class="container">
+      <div class="ms-split-grid reveal">
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg" style="padding:2.75rem;">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
+            <span class="apsa-card__badge">Mission 2050 &amp; Strategy 2040</span>
           </div>
-          <div class="legacy-pillar-item">
-            <div class="legacy-pillar-icon" aria-hidden="true">🚪</div>
-            <h3 class="legacy-pillar-title">Dedicate a Room</h3>
-            <p class="legacy-pillar-desc">Dedicate a space at Vedic Village in honour of your family.</p>
-          </div>
-          <div class="legacy-pillar-item">
-            <div class="legacy-pillar-icon" aria-hidden="true">📐</div>
-            <h3 class="legacy-pillar-title">Offer Your Skills</h3>
-            <p class="legacy-pillar-desc">Volunteer professional skills in architecture, legal, engineering, or planning.</p>
-          </div>
+          <div class="apsa-card__rule"></div>
+          <h2 id="vision-heading" class="apsa-card__title" style="font-size:2rem;">The Vision</h2>
+          <p class="apsa-card__desc" style="margin-bottom:1rem;">
+            As part of APSA's Mission 2050 and Strategy 2040 vision, Vedic Village envisions a national headquarters and retreat center in the Atlanta area, with a heritage museum and a senior living community.
+          </p>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
+            Detailed architectural plans, timelines, and sponsorship options will be shared as the project progresses.
+          </p>
         </div>
 
-        <div class="legacy-actions">
-          <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn-vv-primary">Donate Online</a>
-          <a href="mailto:info@aryasamaj.com" class="btn-vv-outline">Email info@aryasamaj.com</a>
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg" style="padding:2.75rem;">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
+            <span class="apsa-card__badge">Milestone · July 17, 2026</span>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title" style="font-size:2rem;">Bhoomipujan &amp; Groundbreaking</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
+            On July 17, 2026, APSA and the Paropkaar Foundation held the Bhoomipujan and Groundbreaking ceremony for Vedic Village in Lawrenceville, Georgia, during the 36th Arya Mahasammelan.
+          </p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </div>
+  <section class="prog-section prog-section--waves" aria-labelledby="legacy-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          PARTICIPATE &amp; SUPPORT
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 id="legacy-heading" class="prog-sec-title">Ways to Support the Campus</h2>
+      </div>
+
+      <div class="apsa-grid apsa-grid--3 reveal">
+        <div class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top"><div class="apsa-card__num">01</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Sponsor a Brick</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Support the building of Vedic Village, brick by brick.</p>
+        </div>
+
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">02</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Dedicate a Room</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Dedicate a space at Vedic Village in honour of your family.</p>
+        </div>
+
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">03</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Offer Your Skills</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Volunteer professional skills in architecture, legal, engineering, or planning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vedic-banner" aria-labelledby="stay-informed-heading">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
+    <div class="container">
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">Lawrenceville, Georgia</div>
+          <h2 id="stay-informed-heading" class="vedic-banner__title">Stay Informed About Vedic Village</h2>
+          <p class="vedic-banner__text">
+            Email info@aryasamaj.com or call (347) 770-2792 for project updates and sponsorship enquiries.
+          </p>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Donate Online &rarr;</a>
+            <a href="mailto:info@aryasamaj.com" class="btn btn-white btn-lg">Email info@aryasamaj.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <!-- FOOTER -->

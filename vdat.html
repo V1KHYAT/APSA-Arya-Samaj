@@ -6,727 +6,9 @@
   <title>Vedic Dharma Aptitude Test (VDAT) — APSA</title>
   <meta name="description" content="Vedic Dharma Aptitude Test (VDAT) by APSA — The premier nationwide self-directed study and aptitude evaluation for Vedic Dharma." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── VDAT Custom Styles ── */
-    :root {
-      --vdat-bg: #f9f5ee;
-      --vdat-card-bg: #fdfbf7;
-      --vdat-border: #ebdcd0;
-      --vdat-terracotta: #c45b28;
-      --vdat-gold: #ba6d32;
-      --vdat-navy: #14233c;
-      --vdat-navy-light: #1f3659;
-      --vdat-charcoal: #384252;
-    }
-
-    body {
-      background-color: var(--vdat-bg);
-    }
-
-    /* ── Hero Header ── */
-    .vdat-hero-section {
-      background: #faf6f0;
-      padding: 3.5rem 0 3.5rem;
-      border-bottom: 1px solid var(--vdat-border);
-      position: relative;
-    }
-
-    .vdat-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .vdat-breadcrumb a {
-      color: var(--vdat-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .vdat-breadcrumb a:hover {
-      color: var(--vdat-terracotta);
-    }
-    .vdat-breadcrumb .active-hindi {
-      color: var(--vdat-terracotta);
-      font-weight: 600;
-    }
-    .vdat-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .vdat-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--vdat-terracotta);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .vdat-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .vdat-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .vdat-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .vdat-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.2rem, 4.8vw, 3.5rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--vdat-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-    .vdat-main-title .vdat-sub-abbr {
-      font-size: 0.75em;
-      color: var(--vdat-terracotta);
-      font-weight: 400;
-    }
-
-    .vdat-title-line {
-      width: 54px;
-      height: 2px;
-      background: var(--vdat-terracotta);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .vdat-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 400;
-      color: var(--vdat-gold);
-      margin-bottom: 2.5rem;
-      line-height: 1.4;
-      text-wrap: balance;
-    }
-
-    .vdat-hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: center;
-      max-width: 1140px;
-    }
-
-    .vdat-hero-text-card {
-      background: #fdfaf6;
-      border: 1px solid var(--vdat-border);
-      border-radius: 18px;
-      padding: 2.25rem 2.5rem;
-      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .vdat-hero-text-card h3 {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0;
-    }
-    .vdat-hero-text-card p {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    .vdat-video-card {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-      display: flex;
-      flex-direction: column;
-    }
-    .vdat-video-wrapper {
-      position: relative;
-      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
-      height: 0;
-      background: #0f172a;
-      overflow: hidden;
-    }
-    .vdat-video-wrapper iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-    .vdat-video-caption {
-      padding: 1.25rem 1.5rem;
-      background: #ffffff;
-      border-top: 1px solid var(--vdat-border);
-    }
-    .vdat-video-caption__title {
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0 0 0.25rem;
-    }
-    .vdat-video-caption__sub {
-      font-size: 0.85rem;
-      color: #718096;
-      margin: 0;
-    }
-
-    /* ── Content Sections Layout ── */
-    .vdat-body-section {
-      padding: 4.5rem 0 6rem;
-      background: var(--vdat-bg);
-    }
-    .vdat-container {
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .section-header-block {
-      margin-bottom: 2.5rem;
-    }
-    .section-header-block__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--vdat-terracotta);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-    .section-header-block__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3.5vw, 2.3rem);
-      font-weight: 500;
-      color: var(--vdat-navy);
-      line-height: 1.25;
-      margin: 0 0 0.5rem;
-      text-wrap: balance;
-    }
-    .section-header-block__desc {
-      color: #64748b;
-      font-size: 1.02rem;
-      max-width: 720px;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── Section: Intro with Certificate Badge Graphic ── */
-    .intro-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 2.5rem;
-      align-items: center;
-      margin-bottom: 5.5rem;
-    }
-    .intro-text-box {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .intro-text-box p {
-      font-size: 1.05rem;
-      line-height: 1.8;
-      color: #384252;
-      margin: 0;
-      text-wrap: pretty;
-    }
-    .intro-text-box strong {
-      color: var(--vdat-navy);
-      font-weight: 600;
-    }
-
-    .cert-showcase-card {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 20px;
-      padding: 2.5rem 2rem;
-      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.04);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .cert-showcase-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--vdat-terracotta) 0%, var(--vdat-gold) 100%);
-    }
-    .cert-seal-badge {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      background: #faf3e8;
-      border: 2px solid rgba(196, 91, 40, 0.3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      margin-bottom: 1.25rem;
-      color: var(--vdat-terracotta);
-      box-shadow: 0 4px 12px rgba(196, 91, 40, 0.15);
-    }
-    .cert-showcase-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0 0 0.5rem;
-    }
-    .cert-showcase-card__tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--vdat-terracotta);
-      background: rgba(196, 91, 40, 0.1);
-      padding: 0.3rem 0.8rem;
-      border-radius: 999px;
-      margin-bottom: 1rem;
-    }
-    .cert-showcase-card__desc {
-      font-size: 0.95rem;
-      line-height: 1.65;
-      color: #64748b;
-      margin: 0 0 1.5rem;
-    }
-    .cert-features-row {
-      display: flex;
-      justify-content: center;
-      gap: 1rem;
-      width: 100%;
-      border-top: 1px dashed var(--vdat-border);
-      padding-top: 1.25rem;
-    }
-    .cert-feature-item {
-      font-size: 0.82rem;
-      color: var(--vdat-navy);
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-
-    /* ── Section: Why VDAT? 3-Column Icon Grid ── */
-    .why-vdat-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-      margin-bottom: 5.5rem;
-    }
-    .why-vdat-card {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 18px;
-      padding: 2.25rem 2rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .why-vdat-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
-      border-color: rgba(196, 91, 40, 0.4);
-    }
-    .why-vdat-card__icon-wrap {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.6rem;
-      margin-bottom: 1.25rem;
-    }
-    .why-vdat-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0 0 0.75rem;
-      line-height: 1.3;
-    }
-    .why-vdat-card__desc {
-      font-size: 0.98rem;
-      line-height: 1.7;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── Section: How the Test Works (Numbered Steps + Grading Table) ── */
-    .how-works-box {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 22px;
-      padding: 3rem 2.75rem;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
-      margin-bottom: 5.5rem;
-    }
-    .how-works-lead {
-      font-size: 1.08rem;
-      line-height: 1.8;
-      color: #384252;
-      margin-bottom: 2.5rem;
-      text-wrap: pretty;
-    }
-    .steps-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.75rem;
-      margin-bottom: 3.5rem;
-    }
-    .step-item-card {
-      background: #faf6f0;
-      border: 1px solid var(--vdat-border);
-      border-radius: 14px;
-      padding: 1.75rem 1.5rem;
-      position: relative;
-    }
-    .step-number-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: var(--vdat-terracotta);
-      color: #ffffff;
-      font-family: var(--ff-heading);
-      font-size: 0.95rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-    }
-    .step-item-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0 0 0.5rem;
-    }
-    .step-item-card__desc {
-      font-size: 0.92rem;
-      line-height: 1.65;
-      color: #64748b;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── Grading Table ── */
-    .table-container-card {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 16px;
-      overflow: hidden;
-      margin-bottom: 2rem;
-    }
-    .vdat-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-    }
-    .vdat-table th {
-      background: #faf3e8;
-      color: var(--vdat-navy);
-      font-family: var(--ff-heading);
-      font-size: 1rem;
-      font-weight: 600;
-      padding: 1rem 1.5rem;
-      border-bottom: 1px solid var(--vdat-border);
-      letter-spacing: 0.02em;
-    }
-    .vdat-table td {
-      padding: 1.25rem 1.5rem;
-      border-bottom: 1px solid var(--vdat-border);
-      font-size: 0.95rem;
-      color: #4a5568;
-      line-height: 1.6;
-    }
-    .vdat-table tr:last-child td {
-      border-bottom: none;
-    }
-    .vdat-table tr:hover td {
-      background: #fdfaf6;
-    }
-
-    .score-badge {
-      display: inline-block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      font-family: var(--ff-heading);
-    }
-    .score-badge--pass {
-      background: rgba(34, 139, 34, 0.12);
-      color: #1e783c;
-      border: 1px solid rgba(34, 139, 34, 0.25);
-    }
-    .score-badge--review {
-      background: rgba(186, 109, 50, 0.12);
-      color: var(--vdat-gold);
-      border: 1px solid rgba(186, 109, 50, 0.25);
-    }
-    .score-badge--study {
-      background: rgba(196, 91, 40, 0.12);
-      color: var(--vdat-terracotta);
-      border: 1px solid rgba(196, 91, 40, 0.25);
-    }
-
-    .envoy-callout-box {
-      background: linear-gradient(135deg, #14233c 0%, #1f3659 100%);
-      border-radius: 14px;
-      padding: 1.75rem 2rem;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-    }
-    .envoy-callout-box__icon {
-      font-size: 2.2rem;
-      flex-shrink: 0;
-    }
-    .envoy-callout-box__text {
-      font-size: 0.98rem;
-      line-height: 1.7;
-      color: rgba(255, 255, 255, 0.9);
-      margin: 0;
-    }
-    .envoy-callout-box__text strong {
-      color: #f7a97b;
-    }
-
-    /* ── Section: VDAT Curriculum Levels (Timeline Progression) ── */
-    .levels-progression-track {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-      margin-bottom: 5.5rem;
-      position: relative;
-    }
-    .level-track-card {
-      background: #ffffff;
-      border: 1px solid var(--vdat-border);
-      border-radius: 16px;
-      padding: 1.75rem 2rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
-      display: grid;
-      grid-template-columns: 80px 1.5fr 2fr auto;
-      gap: 1.5rem;
-      align-items: center;
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-    .level-track-card:hover {
-      transform: translateX(4px);
-      border-color: rgba(196, 91, 40, 0.4);
-    }
-    .level-track-card--upcoming {
-      background: #faf6f0;
-      opacity: 0.92;
-    }
-    .level-number-tag {
-      font-family: var(--ff-heading);
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--vdat-terracotta);
-      background: rgba(196, 91, 40, 0.1);
-      width: 64px;
-      height: 64px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .level-name-col h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.3rem;
-      font-weight: 500;
-      color: var(--vdat-navy);
-      margin: 0 0 0.25rem;
-    }
-    .level-age-tag {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--vdat-gold);
-    }
-    .level-desc-col p {
-      font-size: 0.95rem;
-      line-height: 1.6;
-      color: #64748b;
-      margin: 0;
-    }
-    .level-status-tag {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-    }
-    .level-status-tag--active {
-      background: rgba(34, 139, 34, 0.12);
-      color: #1e783c;
-    }
-    .level-status-tag--upcoming {
-      background: rgba(113, 128, 150, 0.15);
-      color: #4a5568;
-    }
-
-    /* ── Section: Action CTA Buttons Bottom ── */
-    .vdat-cta-banner {
-      background: linear-gradient(145deg, #14233c 0%, #1e3557 100%);
-      border-radius: 22px;
-      padding: 4rem 3rem;
-      text-align: center;
-      color: #ffffff;
-      box-shadow: 0 16px 40px rgba(20, 35, 60, 0.2);
-      position: relative;
-      overflow: hidden;
-    }
-    .vdat-cta-banner::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 85% 20%, rgba(224, 109, 59, 0.2), transparent 45%),
-                  radial-gradient(circle at 15% 80%, rgba(186, 109, 50, 0.16), transparent 40%);
-      pointer-events: none;
-    }
-    .vdat-cta-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.9rem, 4vw, 2.5rem);
-      font-weight: 400;
-      color: #ffffff;
-      margin: 0 0 1rem;
-      text-wrap: balance;
-    }
-    .vdat-cta-desc {
-      font-size: 1.05rem;
-      line-height: 1.75;
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 640px;
-      margin: 0 auto 2.5rem;
-      text-wrap: pretty;
-    }
-    .vdat-btn-group {
-      display: flex;
-      justify-content: center;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-      position: relative;
-      z-index: 2;
-    }
-    .btn-vdat-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: var(--vdat-terracotta);
-      color: #ffffff;
-      padding: 0.95rem 2.25rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 4px 14px rgba(196, 91, 40, 0.35);
-    }
-    .btn-vdat-primary:hover {
-      background: #a94b1f;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(196, 91, 40, 0.45);
-    }
-    .btn-vdat-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: transparent;
-      color: #ffffff;
-      border: 1.5px solid rgba(255, 255, 255, 0.4);
-      padding: 0.95rem 2.25rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.05rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-    }
-    .btn-vdat-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    @media (max-width: 992px) {
-      .vdat-hero-grid {
-        grid-template-columns: 1fr;
-      }
-      .intro-grid {
-        grid-template-columns: 1fr;
-      }
-      .why-vdat-grid {
-        grid-template-columns: 1fr;
-      }
-      .steps-row {
-        grid-template-columns: 1fr;
-      }
-      .level-track-card {
-        grid-template-columns: 60px 1fr;
-        gap: 1rem;
-      }
-      .level-desc-col, .level-status-tag {
-        grid-column: 2 / -1;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .how-works-box {
-        padding: 2rem 1.5rem;
-      }
-      .vdat-cta-banner {
-        padding: 3rem 1.5rem;
-      }
-      .envoy-callout-box {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1467,158 +749,150 @@
 
 
 <!-- ── HERO SECTION ── -->
-<header class="vdat-hero-section">
+<header class="prog-hero">
   <div class="container">
-    
-    <nav class="vdat-breadcrumb" aria-label="Breadcrumb">
+    <nav class="prog-breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">Home</a>
       <span class="sep">/</span>
       <a href="programs.html">Programs</a>
       <span class="sep">/</span>
-      <span class="active-hindi">Vedic Dharma Aptitude Test</span>
+      <span class="active-crumb">Vedic Dharma Aptitude Test</span>
     </nav>
 
-    <div class="vdat-tagline">
+    <div class="prog-tagline">
       <span class="tag-pipe">|</span>
       <span class="tag-hindi">वैदिक धर्म परीक्षा</span>
       <span class="tag-dot">•</span>
       <span>EDUCATION &amp; YOUTH</span>
     </div>
 
-    <h1 class="vdat-main-title">
-      Vedic Dharma Aptitude Test <span class="vdat-sub-abbr">(VDAT)</span>
+    <h1 class="prog-main-title">
+      Vedic Dharma Aptitude Test <span class="prog-main-abbr">(VDAT)</span>
     </h1>
-    <div class="vdat-title-line"></div>
-    <p class="vdat-subtitle">Online self-study test of Vedic Dharma concepts.</p>
+    <div class="prog-title-rule"></div>
+    <p class="prog-subtitle">Online self-study test of Vedic Dharma concepts.</p>
 
-    <div class="vdat-hero-text-card" style="max-width: 820px;">
+    <div class="prog-intro-card">
       <h3>About VDAT</h3>
       <p>
         <strong>VDAT</strong> is APSA’s online, self-paced self-study test of Vedic Dharma concepts. The curriculum is developed by Arya Samaj experts and assessed through online multiple-choice questions (MCQs), with e-certificates awarded as learners pass each level.
       </p>
-      <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin:0.75rem 0 1.25rem;">
-        <span style="background:#ffffff; border:1px solid var(--vdat-border); border-radius:999px; padding:0.35rem 0.9rem; font-size:0.82rem; font-weight:600; color:var(--vdat-navy);">Online &amp; Self-Paced</span>
-        <span style="background:#ffffff; border:1px solid var(--vdat-border); border-radius:999px; padding:0.35rem 0.9rem; font-size:0.82rem; font-weight:600; color:var(--vdat-navy);">MCQ Format</span>
-        <span style="background:#ffffff; border:1px solid var(--vdat-border); border-radius:999px; padding:0.35rem 0.9rem; font-size:0.82rem; font-weight:600; color:var(--vdat-navy);">e-Certificates</span>
+      <div class="prog-chips">
+        <span class="prog-chip">Online &amp; Self-Paced</span>
+        <span class="prog-chip">MCQ Format</span>
+        <span class="prog-chip">e-Certificates</span>
       </div>
-      <div class="vdat-btn-group" style="justify-content:flex-start;">
-        <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" class="btn-vdat-primary">
-          Visit Official Site: aryasamaj.com/vdat
-          <span aria-hidden="true">↗</span>
+      <div class="prog-hero__actions">
+        <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Visit Official Site: aryasamaj.com/vdat <span aria-hidden="true">↗</span>
         </a>
-        <a href="https://tinyurl.com/vdat-reg" target="_blank" rel="noopener noreferrer" class="btn-vdat-outline">
-          Register
-          <span aria-hidden="true">→</span>
+        <a href="https://tinyurl.com/vdat-reg" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Register <span aria-hidden="true">→</span>
         </a>
       </div>
     </div>
-
   </div>
 </header>
 
 <!-- ── MAIN BODY CONTENT ── -->
-<main class="vdat-body-section">
-  <div class="container vdat-container">
+<main>
 
-    <!-- ── SECTION 2: LEVELS (PRE-VDAT TO VDAT-4) ── -->
-    <section class="section-block" aria-labelledby="levels-heading">
-      
-      <div class="section-header-block">
-        <div class="section-header-block__tag">
-          <span>| स्तर</span>
-          <span>•</span>
-          <span>LEVELS</span>
+  <!-- ── SECTION 2: LEVELS (PRE-VDAT TO VDAT-4) ── -->
+  <section class="prog-section prog-section--white" aria-labelledby="levels-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          स्तर • LEVELS
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
-        <h2 id="levels-heading" class="section-header-block__title">VDAT Levels</h2>
-        <p class="section-header-block__desc">
-          Pre-VDAT plus four progressive levels. Passing all 4 levels awards the title of <strong>Vedic Dharma Envoy</strong>. Full study guides are on <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" style="color:var(--vdat-terracotta); font-weight:600">aryasamaj.com/vdat</a>.
+        <h2 id="levels-heading" class="prog-sec-title">VDAT Levels</h2>
+        <p class="prog-sec-desc">
+          Pre-VDAT plus four progressive levels. Passing all 4 levels awards the title of <strong>Vedic Dharma Envoy</strong>. Full study guides are on <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" style="color:var(--prog-terracotta); font-weight:600;">aryasamaj.com/vdat</a>.
         </p>
       </div>
 
-      <div class="levels-progression-track">
-        
-        <article class="level-track-card">
-          <div class="level-number-tag">Pre</div>
-          <div class="level-name-col">
+      <div class="levels-track reveal">
+        <article class="level-row">
+          <div class="level-num-pill">Pre</div>
+          <div class="level-name">
             <h4>Pre-VDAT</h4>
-            <div class="level-age-tag">Ages 6+ &middot; Optional</div>
+            <div class="level-age">Ages 6+ &middot; Optional</div>
           </div>
-          <div class="level-desc-col">
+          <div class="level-desc">
             <p>110 Q&amp;As covering basic facts of Vedic culture. Optional before VDAT-1.</p>
           </div>
-          <span class="level-status-tag level-status-tag--active">Optional</span>
+          <span class="level-status">Optional</span>
         </article>
 
-        <article class="level-track-card">
-          <div class="level-number-tag">01</div>
-          <div class="level-name-col">
+        <article class="level-row">
+          <div class="level-num-pill">01</div>
+          <div class="level-name">
             <h4>VDAT-1</h4>
-            <div class="level-age-tag">Ages 11+</div>
+            <div class="level-age">Ages 11+</div>
           </div>
-          <div class="level-desc-col">
+          <div class="level-desc">
             <p>10 topics: Intro to Dharm, Origins of Hindu Religion and Hindu Society, God and His attributes, Three Eternal Entities, Prayer, Main principles, Yog and Meditation, Yajnya, Sixteen Sanskaars, and Virtues (Morals &amp; Ethics).</p>
           </div>
-          <span class="level-status-tag level-status-tag--active">10 Topics</span>
+          <span class="level-status">10 Topics</span>
         </article>
 
-        <article class="level-track-card">
-          <div class="level-number-tag">02</div>
-          <div class="level-name-col">
+        <article class="level-row">
+          <div class="level-num-pill">02</div>
+          <div class="level-name">
             <h4>VDAT-2</h4>
-            <div class="level-age-tag">Prerequisite: VDAT-1 passed</div>
+            <div class="level-age">Prerequisite: VDAT-1 passed</div>
           </div>
-          <div class="level-desc-col">
+          <div class="level-desc">
             <p>13 topics: Four Objectives of Life, Three Obligations, Four Ashrams, Varna Vyavastha, Dharm Shastras, Law of Karm and Punarjanm, Virtuous Values, Agnihotra/Yajnya, Brahm Yajnya (Sandhyaa), Maharshi Dayanand Saraswati, Arya Samaj, Satyarth Prakash introduction, and Festivals and Rituals.</p>
           </div>
-          <span class="level-status-tag level-status-tag--active">VDAT-1 Req.</span>
+          <span class="level-status">VDAT-1 Req.</span>
         </article>
 
-        <article class="level-track-card level-track-card--upcoming">
-          <div class="level-number-tag" style="background:rgba(113,128,150,0.12); color:#4a5568;">03</div>
-          <div class="level-name-col">
+        <article class="level-row level-row--upcoming">
+          <div class="level-num-pill">03</div>
+          <div class="level-name">
             <h4>VDAT-3</h4>
-            <div class="level-age-tag">Prerequisite: VDAT-2 passed</div>
+            <div class="level-age">Prerequisite: VDAT-2 passed</div>
           </div>
-          <div class="level-desc-col">
+          <div class="level-desc">
             <p>No syllabus published yet.</p>
           </div>
-          <span class="level-status-tag level-status-tag--upcoming">Coming Soon</span>
+          <span class="level-status level-status--upcoming">Coming Soon</span>
         </article>
 
-        <article class="level-track-card level-track-card--upcoming">
-          <div class="level-number-tag" style="background:rgba(113,128,150,0.12); color:#4a5568;">04</div>
-          <div class="level-name-col">
+        <article class="level-row level-row--upcoming">
+          <div class="level-num-pill">04</div>
+          <div class="level-name">
             <h4>VDAT-4</h4>
-            <div class="level-age-tag">Prerequisite: VDAT-3 passed</div>
+            <div class="level-age">Prerequisite: VDAT-3 passed</div>
           </div>
-          <div class="level-desc-col">
+          <div class="level-desc">
             <p>No syllabus published yet. Includes a 3-day Vedic Learning Camp.</p>
           </div>
-          <span class="level-status-tag level-status-tag--upcoming">Coming Soon</span>
+          <span class="level-status level-status--upcoming">Coming Soon</span>
         </article>
-
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 3: HOW SCORING WORKS ── -->
-    <section class="how-works-box" aria-labelledby="how-works-heading">
-      
-      <div class="section-header-block">
-        <div class="section-header-block__tag">
-          <span>| HOW IT WORKS</span>
-          <span>•</span>
-          <span>SCORING</span>
+  <!-- ── SECTION 3: HOW SCORING WORKS ── -->
+  <section class="prog-section prog-section--waves" aria-labelledby="how-works-heading">
+    <div class="container">
+      <div class="prog-sec-header prog-sec-header--left reveal" style="margin-bottom:1.5rem;">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          HOW IT WORKS • SCORING
         </div>
-        <h2 id="how-works-heading" class="section-header-block__title">How Scoring Works</h2>
+        <h2 id="how-works-heading" class="prog-sec-title">How Scoring Works</h2>
+        <p class="prog-sec-desc">
+          Tests are multiple-choice (MCQ) and taken online (or administered locally by an affiliated Samaj under a designated authority).
+        </p>
       </div>
 
-      <p class="how-works-lead">
-        Tests are multiple-choice (MCQ) and taken online (or administered locally by an affiliated Samaj under a designated authority).
-      </p>
-
-      <div class="table-container-card">
-        <table class="vdat-table">
+      <div class="prog-table-card reveal">
+        <table class="prog-table">
           <thead>
             <tr>
               <th style="width: 25%;">Score</th>
@@ -1628,17 +902,17 @@
           </thead>
           <tbody>
             <tr>
-              <td><span class="score-badge score-badge--pass">70% or above</span></td>
+              <td><span class="score-pill score-pill--pass">70% or above</span></td>
               <td><strong>Pass</strong></td>
               <td>Earn the level e-certificate and qualify for the next level.</td>
             </tr>
             <tr>
-              <td><span class="score-badge score-badge--review">50% – 69%</span></td>
+              <td><span class="score-pill score-pill--review">50% – 69%</span></td>
               <td><strong>Reappear</strong></td>
               <td>May reappear for the test.</td>
             </tr>
             <tr>
-              <td><span class="score-badge score-badge--study">49% or below</span></td>
+              <td><span class="score-pill score-pill--study">49% or below</span></td>
               <td><strong>Review &amp; Retry</strong></td>
               <td>Review the study material and retry in the next session.</td>
             </tr>
@@ -1646,53 +920,56 @@
         </table>
       </div>
 
-      <div class="envoy-callout-box">
-        <div class="envoy-callout-box__icon" aria-hidden="true">📜</div>
-        <p class="envoy-callout-box__text">
-          Passing all 4 levels earns the designation of <strong>Vedic Dharma Envoy</strong>.
-        </p>
+      <div class="prog-callout reveal">
+        <div class="prog-callout__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+        </div>
+        <p>Passing all 4 levels earns the designation of <strong>Vedic Dharma Envoy</strong>.</p>
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 4: REGISTER CTA + INTRO VIDEO ── -->
-    <section class="vdat-cta-banner" aria-labelledby="cta-heading">
-      <div class="vdat-hero-grid" style="align-items:center; text-align:left;">
+  <!-- ── SECTION 4: REGISTER CTA + INTRO VIDEO ── -->
+  <section class="vedic-banner" aria-labelledby="cta-heading">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
+    <div class="container">
+      <div class="vedic-banner__split reveal">
         <div>
-          <h2 id="cta-heading" class="vdat-cta-title" style="text-align:left;">Register for VDAT</h2>
-          <p class="vdat-cta-desc" style="margin-left:0; text-align:left;">
+          <div class="vedic-banner__eyebrow">Self-Paced Registration</div>
+          <h2 id="cta-heading" class="vedic-banner__title">Register for VDAT</h2>
+          <p class="vedic-banner__text">
             Use the official registration link below.
           </p>
-          <div class="vdat-btn-group" style="justify-content:flex-start;">
-            <a href="https://tinyurl.com/vdat-reg" target="_blank" rel="noopener noreferrer" class="btn-vdat-primary">
-              Register (tinyurl.com/vdat-reg)
-              <span aria-hidden="true">↗</span>
+          <div class="vedic-banner__actions">
+            <a href="https://tinyurl.com/vdat-reg" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Register (tinyurl.com/vdat-reg) <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" class="btn-vdat-outline">
-              Visit aryasamaj.com/vdat
-              <span aria-hidden="true">↗</span>
+            <a href="https://aryasamaj.com/vdat" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">
+              Visit aryasamaj.com/vdat <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
 
-        <div class="vdat-video-card">
-          <div class="vdat-video-wrapper">
-            <iframe 
-              src="https://www.youtube.com/embed/fweN73jpjms?controls=1&rel=0" 
-              title="VDAT - Vedic Dharma Aptitude Test Introduction" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-              allowfullscreen>
-            </iframe>
-          </div>
-          <div class="vdat-video-caption">
-            <div class="vdat-video-caption__title">VDAT Introduction Video</div>
-            <p class="vdat-video-caption__sub">Official overview from Arya Pratinidhi Sabha America</p>
+        <div class="vedic-banner__gold-block">
+          <div class="prog-video-card">
+            <div class="prog-video-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/fweN73jpjms?controls=1&rel=0" 
+                title="VDAT - Vedic Dharma Aptitude Test Introduction" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="prog-video-caption">
+              <div class="prog-video-caption__title">VDAT Introduction Video</div>
+              <p class="prog-video-caption__sub">Official overview from Arya Pratinidhi Sabha America</p>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </div>
 </main>
 
 <!-- FOOTER -->

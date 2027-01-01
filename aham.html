@@ -6,870 +6,9 @@
   <title>Project AHAM — Mental Health Awareness &amp; Support — APSA &amp; MSU</title>
   <meta name="description" content="Project AHAM promotes awareness, education, advocacy, and inclusivity surrounding mental health and substance use in the Hindu American community, based on the principles of Arya Samaj." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Project AHAM Empathetic & Calming Theme ── */
-    :root {
-      --aham-bg: #f8fafc;
-      --aham-surface: #ffffff;
-      --aham-card-bg: #fdfdfd;
-      --aham-border: #e2e8f0;
-      --aham-border-subtle: #cbd5e1;
-      
-      /* Calming Clinical & Compassionate Palette */
-      --aham-primary: #335985;
-      --aham-primary-dark: #223c5b;
-      --aham-primary-light: #4872a3;
-      --aham-lavender: #6366f1;
-      --aham-lavender-soft: #818cf8;
-      --aham-lavender-tint: #eef2ff;
-      --aham-blue-tint: #f0f6fc;
-      --aham-sage: #4f8a85;
-      
-      /* APSA Warm Accents */
-      --aham-terracotta: #c45b28;
-      --aham-gold: #b36e2f;
-      
-      /* Neutrals */
-      --aham-navy: #0f172a;
-      --aham-charcoal: #334155;
-      --aham-slate: #475569;
-      --aham-muted: #64748b;
-      --aham-light: #94a3b8;
-    }
-
-    body {
-      background-color: var(--aham-bg);
-      color: var(--aham-charcoal);
-    }
-
-    /* ── Hero Section ── */
-    .aham-hero {
-      background: linear-gradient(180deg, #f1f5fa 0%, #f8fafc 100%);
-      padding: 3.5rem 0 4rem;
-      border-bottom: 1px solid var(--aham-border);
-      position: relative;
-    }
-
-    .aham-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: var(--aham-muted);
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .aham-breadcrumb a {
-      color: var(--aham-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .aham-breadcrumb a:hover {
-      color: var(--aham-primary);
-    }
-    .aham-breadcrumb .active-link {
-      color: var(--aham-primary);
-      font-weight: 600;
-    }
-    .aham-breadcrumb .sep {
-      color: var(--aham-light);
-    }
-
-    .aham-hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .aham-tagline {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      color: var(--aham-primary);
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .aham-tagline .tag-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: var(--aham-lavender-tint);
-      color: var(--aham-lavender);
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      border: 1px solid rgba(99, 102, 241, 0.2);
-    }
-    .aham-tagline .tag-pipe {
-      color: var(--aham-light);
-    }
-    .aham-tagline .tag-sanskrit {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.04em;
-      font-size: 0.98rem;
-      color: var(--aham-terracotta);
-      text-transform: none;
-    }
-
-    .aham-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--aham-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .aham-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--aham-primary);
-      margin-bottom: 1.25rem;
-    }
-
-    .aham-subtitle {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--aham-primary);
-      margin-bottom: 1.5rem;
-      line-height: 1.4;
-    }
-
-    .aham-intro-lead {
-      font-size: 1.08rem;
-      line-height: 1.7;
-      color: var(--aham-charcoal);
-      margin-bottom: 1.25rem;
-      text-wrap: pretty;
-    }
-
-    .aham-intro-secondary {
-      font-size: 0.98rem;
-      line-height: 1.65;
-      color: var(--aham-slate);
-      margin-bottom: 2rem;
-    }
-
-    /* Trust Pill Badges */
-    .aham-trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1.5rem;
-    }
-    .trust-badge-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      padding: 0.55rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--aham-border);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--aham-navy);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
-    }
-    .trust-badge-item svg {
-      color: var(--aham-sage);
-      flex-shrink: 0;
-    }
-
-    /* Hero Media Visual */
-    .aham-hero-media-wrap {
-      position: relative;
-    }
-    .aham-hero-card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid rgba(203, 213, 225, 0.7);
-      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.1), 0 8px 16px -6px rgba(15, 23, 42, 0.04);
-      position: relative;
-    }
-    .aham-hero-img {
-      width: 100%;
-      height: 340px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .aham-collab-badge {
-      margin-top: 0.85rem;
-      padding: 0.9rem 1.15rem;
-      background: linear-gradient(135deg, #f8fafc 0%, #edf2f9 100%);
-      border-radius: 12px;
-      border: 1px solid #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .collab-left {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .collab-logo-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: var(--aham-primary);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--ff-heading);
-      font-weight: 700;
-      font-size: 1.1rem;
-      letter-spacing: 0.02em;
-      box-shadow: 0 4px 10px rgba(51, 89, 133, 0.25);
-    }
-    .collab-title {
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--aham-navy);
-      line-height: 1.25;
-    }
-    .collab-desc {
-      font-size: 0.76rem;
-      color: var(--aham-muted);
-      line-height: 1.2;
-    }
-    .collab-msu-tag {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #18453b;
-      background: #e8f3ef;
-      border: 1px solid #c2e0d6;
-      padding: 0.3rem 0.65rem;
-      border-radius: 6px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      white-space: nowrap;
-    }
-
-    /* ── Content Sections Layout ── */
-    .aham-section {
-      padding: 5rem 0;
-    }
-    .aham-section--alt {
-      background: #f1f5fa;
-      border-top: 1px solid var(--aham-border);
-      border-bottom: 1px solid var(--aham-border);
-    }
-    .aham-section--white {
-      background: #ffffff;
-      border-top: 1px solid var(--aham-border);
-      border-bottom: 1px solid var(--aham-border);
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 780px;
-      margin: 0 auto 3.5rem;
-    }
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--aham-primary);
-      margin-bottom: 0.75rem;
-    }
-    .section-heading-h2 {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--aham-navy);
-      margin: 0 0 1rem;
-      line-height: 1.2;
-      text-wrap: balance;
-    }
-    .section-header-line {
-      width: 48px;
-      height: 2px;
-      background: var(--aham-primary);
-      margin: 0 auto 1.25rem;
-    }
-    .section-header-desc {
-      font-size: 1.05rem;
-      color: var(--aham-slate);
-      line-height: 1.65;
-      text-wrap: pretty;
-    }
-
-    /* ── Community Survey Callout Box ── */
-    .survey-callout-wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-    .survey-callout-card {
-      background: linear-gradient(135deg, #f0f5fc 0%, #e9f0fc 60%, #eef2ff 100%);
-      border: 1px solid #cbdbee;
-      border-radius: 20px;
-      padding: 3rem 3.5rem;
-      box-shadow: 0 15px 35px -10px rgba(51, 89, 133, 0.12), 0 5px 15px rgba(0, 0, 0, 0.03);
-      position: relative;
-      overflow: hidden;
-    }
-    .survey-callout-card::before {
-      content: "";
-      position: absolute;
-      top: -60px;
-      right: -60px;
-      width: 220px;
-      height: 220px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, rgba(99, 102, 241, 0) 70%);
-      pointer-events: none;
-    }
-    .survey-card-inner {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 3rem;
-      align-items: center;
-      position: relative;
-      z-index: 2;
-    }
-    .survey-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      color: var(--aham-terracotta);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.9rem;
-      border-radius: 9999px;
-      border: 1px solid rgba(196, 91, 40, 0.2);
-      margin-bottom: 1rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-    }
-    .survey-badge .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--aham-terracotta);
-      animation: surveyPulse 2s infinite ease-in-out;
-    }
-    @keyframes surveyPulse {
-      0% { transform: scale(0.9); opacity: 0.8; }
-      50% { transform: scale(1.3); opacity: 1; }
-      100% { transform: scale(0.9); opacity: 0.8; }
-    }
-
-    .survey-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 2.8vw, 2.35rem);
-      font-weight: 400;
-      color: var(--aham-navy);
-      line-height: 1.25;
-      margin: 0 0 1rem;
-    }
-    .survey-text {
-      font-size: 1.02rem;
-      line-height: 1.65;
-      color: var(--aham-charcoal);
-      margin-bottom: 1.25rem;
-    }
-    .survey-highlights {
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-      margin-bottom: 1.75rem;
-    }
-    .survey-highlight-point {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--aham-navy);
-    }
-    .survey-highlight-point svg {
-      color: var(--aham-sage);
-      flex-shrink: 0;
-    }
-
-    .survey-cta-side {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      background: #ffffff;
-      padding: 2.25rem 2rem;
-      border-radius: 16px;
-      border: 1px solid #d5e2f1;
-      box-shadow: 0 10px 25px -8px rgba(30, 41, 59, 0.06);
-    }
-    .survey-cta-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, #eef4ff 0%, #e0ecfd 100%);
-      color: var(--aham-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.25rem;
-    }
-    .survey-cta-heading {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--aham-navy);
-      margin-bottom: 0.5rem;
-    }
-    .survey-cta-sub {
-      font-size: 0.88rem;
-      color: var(--aham-muted);
-      margin-bottom: 1.5rem;
-      line-height: 1.45;
-    }
-
-    .btn-aham-survey {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: var(--aham-primary);
-      color: #ffffff;
-      padding: 0.95rem 1.85rem;
-      border-radius: 10px;
-      font-size: 0.98rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px rgba(51, 89, 133, 0.35);
-      width: 100%;
-    }
-    .btn-aham-survey:hover {
-      background: var(--aham-primary-dark);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(51, 89, 133, 0.45);
-      color: #ffffff;
-    }
-    .btn-aham-survey:active {
-      transform: scale(0.96);
-    }
-
-    .survey-alt-link {
-      margin-top: 0.85rem;
-      font-size: 0.82rem;
-      color: var(--aham-muted);
-    }
-    .survey-alt-link a {
-      color: var(--aham-primary);
-      text-decoration: underline;
-      font-weight: 500;
-    }
-
-    /* ── Action Plan & Deliverables Grid ── */
-    .deliverables-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.75rem;
-    }
-
-    .deliverable-card {
-      background: var(--aham-surface);
-      border-radius: 16px;
-      border: 1px solid var(--aham-border);
-      padding: 2.25rem 2rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
-    }
-    .deliverable-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 30px -10px rgba(51, 89, 133, 0.12);
-      border-color: #cbd5e1;
-    }
-
-    .card-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1.25rem;
-    }
-    .card-icon-box {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: var(--aham-blue-tint);
-      color: var(--aham-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid #dce8f5;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-    .deliverable-card:hover .card-icon-box {
-      background: var(--aham-primary);
-      color: #ffffff;
-      border-color: var(--aham-primary);
-    }
-    .card-icon-box svg {
-      width: 26px;
-      height: 26px;
-      stroke-width: 1.75;
-    }
-
-    .card-metric-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.35rem 0.8rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      background: #f1f5f9;
-      color: var(--aham-navy);
-      border: 1px solid #e2e8f0;
-    }
-    .card-metric-badge.badge-primary {
-      background: #eef4fc;
-      color: var(--aham-primary);
-      border-color: #cbdcf2;
-    }
-
-    .deliverable-title {
-      font-family: var(--ff-heading);
-      font-size: 1.32rem;
-      font-weight: 400;
-      color: var(--aham-navy);
-      margin: 0 0 0.75rem;
-      line-height: 1.3;
-    }
-    .deliverable-desc {
-      font-size: 0.95rem;
-      color: var(--aham-slate);
-      line-height: 1.6;
-      margin-bottom: 1.5rem;
-      flex-grow: 1;
-    }
-
-    .deliverable-meta-tag {
-      padding-top: 1rem;
-      border-top: 1px solid #f1f5f9;
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.84rem;
-      font-weight: 500;
-      color: var(--aham-muted);
-    }
-    .deliverable-meta-tag svg {
-      color: var(--aham-sage);
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-    }
-
-    /* ── Four Core Pillars ── */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.5rem;
-    }
-    .pillar-card {
-      background: #ffffff;
-      border-radius: 14px;
-      border: 1px solid var(--aham-border);
-      padding: 2rem 1.75rem;
-      text-align: center;
-      position: relative;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-    }
-    .pillar-num {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--aham-lavender-tint);
-      color: var(--aham-lavender);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin: 0 auto 1.25rem;
-    }
-    .pillar-title {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 400;
-      color: var(--aham-navy);
-      margin: 0 0 0.6rem;
-    }
-    .pillar-desc {
-      font-size: 0.9rem;
-      color: var(--aham-slate);
-      line-height: 1.55;
-      margin: 0;
-    }
-
-    /* ── Partnership Callout ── */
-    .partnership-box {
-      background: linear-gradient(135deg, #14233c 0%, #1f3659 100%);
-      color: #ffffff;
-      border-radius: 20px;
-      padding: 3.5rem 4rem;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 3.5rem;
-      align-items: center;
-      box-shadow: 0 20px 45px -15px rgba(20, 35, 60, 0.35);
-    }
-    .partnership-tag {
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #93c5fd;
-      margin-bottom: 0.75rem;
-    }
-    .partnership-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.85rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: #ffffff;
-      margin: 0 0 1.25rem;
-      line-height: 1.2;
-    }
-    .partnership-text {
-      font-size: 1rem;
-      line-height: 1.65;
-      color: rgba(255, 255, 255, 0.85);
-      margin-bottom: 1.5rem;
-    }
-    .partnership-badges-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .collab-pill-white {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.45rem 0.9rem;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 9999px;
-      font-size: 0.82rem;
-      color: #ffffff;
-      backdrop-filter: blur(4px);
-    }
-
-    .partnership-quote-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 16px;
-      padding: 2.25rem 2rem;
-      backdrop-filter: blur(8px);
-    }
-    .partnership-quote-sanskrit {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      color: #fde047;
-      margin-bottom: 0.75rem;
-      line-height: 1.35;
-    }
-    .partnership-quote-text {
-      font-size: 0.94rem;
-      font-style: italic;
-      color: rgba(255, 255, 255, 0.9);
-      line-height: 1.6;
-      margin: 0 0 1rem;
-    }
-    .partnership-quote-author {
-      font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.65);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin: 0;
-    }
-
-    /* ── Crisis Harbor / Helpline Banner ── */
-    .crisis-notice-bar {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid var(--aham-primary);
-      border-radius: 12px;
-      padding: 1.25rem 1.75rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      margin: 3.5rem auto 0;
-      max-width: 1040px;
-    }
-    .crisis-notice-content {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-    .crisis-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: #eef4fc;
-      color: var(--aham-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .crisis-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--aham-navy);
-      margin: 0 0 0.2rem;
-    }
-    .crisis-desc {
-      font-size: 0.85rem;
-      color: var(--aham-slate);
-      margin: 0;
-    }
-    .crisis-action-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.6rem 1.15rem;
-      background: #ffffff;
-      color: var(--aham-primary);
-      border: 1px solid var(--aham-primary);
-      border-radius: 8px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: all 0.2s ease;
-    }
-    .crisis-action-btn:hover {
-      background: var(--aham-primary);
-      color: #ffffff;
-    }
-
-    /* ── Project Privacy & Medical Disclaimer Card ── */
-    .aham-disclaimer-wrap {
-      max-width: 1040px;
-      margin: 4rem auto 0;
-    }
-    .aham-disclaimer-card {
-      background: #ffffff;
-      border: 1px solid var(--aham-border);
-      border-radius: 14px;
-      padding: 2rem 2.25rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
-    }
-    .disclaimer-head {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--aham-navy);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 1rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid #f1f5f9;
-    }
-    .disclaimer-head svg {
-      color: var(--aham-primary);
-      width: 20px;
-      height: 20px;
-    }
-    .disclaimer-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-    }
-    .disclaimer-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.65rem;
-      font-size: 0.88rem;
-      line-height: 1.55;
-      color: var(--aham-slate);
-    }
-    .disclaimer-list li svg {
-      color: var(--aham-sage);
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-      margin-top: 3px;
-    }
-    .medical-notice-text {
-      font-size: 0.84rem;
-      color: var(--aham-muted);
-      line-height: 1.5;
-      margin: 0;
-      padding-top: 0.75rem;
-      border-top: 1px solid #f8fafc;
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 992px) {
-      .aham-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
-      .survey-card-inner {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-      .pillars-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .partnership-box {
-        grid-template-columns: 1fr;
-        padding: 2.5rem 2rem;
-        gap: 2rem;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .survey-callout-card {
-        padding: 2rem 1.5rem;
-      }
-      .pillars-grid {
-        grid-template-columns: 1fr;
-      }
-      .crisis-notice-bar {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .crisis-action-btn {
-        width: 100%;
-        justify-content: center;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1613,175 +752,202 @@
   <!-- ═══════════════════════════════════════════════════════════
        HERO SECTION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="aham-hero">
+  <section class="prog-hero">
     <div class="container">
-      
-      <!-- Breadcrumb -->
-      <nav class="aham-breadcrumb" aria-label="Breadcrumb">
+      <nav class="prog-breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
         <a href="programs.html">Programs</a>
         <span class="sep">/</span>
-        <span class="active-link" aria-current="page">Project AHAM</span>
+        <span class="active-crumb" aria-current="page">Project AHAM</span>
       </nav>
 
-      <div class="aham-hero-grid">
-        <div class="aham-hero-content">
-          <div class="aham-tagline">
-            <span class="tag-pill">MENTAL HEALTH AWARENESS</span>
+      <div class="prog-hero__grid">
+        <div>
+          <div class="prog-tagline">
+            <span class="tag-pipe">|</span>
+            <span class="tag-hindi">मानसिक स्वास्थ्य जागरूकता</span>
+            <span class="tag-dot">•</span>
+            <span>MENTAL HEALTH AWARENESS</span>
           </div>
 
-          <h1 class="aham-main-title">Project AHAM</h1>
-          <div class="aham-title-line"></div>
-          <div class="aham-subtitle">Arya Hindus for Awareness of Mental Health</div>
+          <h1 class="prog-main-title">Project AHAM</h1>
+          <div class="prog-title-rule"></div>
+          <div class="prog-subtitle">Arya Hindus for Awareness of Mental Health</div>
 
-          <p class="aham-intro-lead">
+          <p class="prog-intro-lead">
             Project AHAM promotes awareness, education, advocacy, and inclusivity surrounding mental health and substance use in the Hindu American community, based on the principles of Arya Samaj.
           </p>
 
-          <!-- Chips -->
-          <div class="aham-trust-badges">
-            <div class="trust-badge-item"><span>APSA and Michigan State University</span></div>
-            <div class="trust-badge-item"><span>Department of Psychiatry</span></div>
-            <div class="trust-badge-item"><span>Survey Open</span></div>
+          <div class="prog-chips">
+            <span class="prog-chip">APSA and Michigan State University</span>
+            <span class="prog-chip">Department of Psychiatry</span>
+            <span class="prog-chip">Survey Open</span>
           </div>
 
-          <!-- Hero Buttons -->
-          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; margin-top:1.75rem;">
-            <a href="https://tinyurl.com/AHAMSurvey" target="_blank" rel="noopener noreferrer" class="btn-aham-survey" style="width:auto;">Take the AHAM Survey</a>
-            <a href="https://aryasamaj.com/?page_id=1598" target="_blank" rel="noopener noreferrer" class="crisis-action-btn" style="padding:0.95rem 1.85rem; border-radius:10px; font-size:0.98rem;">Visit the Project Page</a>
+          <div class="prog-hero__actions">
+            <a href="https://tinyurl.com/AHAMSurvey" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Take the AHAM Survey &rarr;</a>
+            <a href="https://aryasamaj.com/?page_id=1598" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit the Project Page</a>
           </div>
         </div>
 
-        <!-- Hero Card with Community Image -->
-        <div class="aham-hero-media-wrap">
-          <div class="aham-hero-card">
-            <img src="images/aham_community.jpg" alt="Community members sitting together in a supportive wellness circle" class="aham-hero-img" width="1024" height="576" />
-          </div>
+        <div class="prog-hero__media">
+          <img src="images/aham_community.jpg" alt="Community members sitting together in a supportive wellness circle" width="1024" height="576" />
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION: FOUR COMMITMENTS
        ═══════════════════════════════════════════════════════════ -->
-  <section class="aham-section aham-section--alt">
+  <section class="prog-section prog-section--waves">
     <div class="container">
-      
-      <div class="section-header-centered">
-        <div class="section-eyebrow">FOUR COMMITMENTS</div>
-        <h2 class="section-heading-h2">Awareness, Education, Advocacy, Inclusivity</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          FOUR COMMITMENTS
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">Awareness, Education, Advocacy, Inclusivity</h2>
       </div>
 
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-num">01</div>
-          <h3 class="pillar-title">Awareness</h3>
-          <p class="pillar-desc">
+      <div class="apsa-grid apsa-grid--4 reveal">
+        <div class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Awareness</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Open community conversation about mental health and substance use, reducing silence and stigma.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-num">02</div>
-          <h3 class="pillar-title">Education</h3>
-          <p class="pillar-desc">
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Education</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Culturally sensitive mental health education materials for the Hindu American community.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-num">03</div>
-          <h3 class="pillar-title">Advocacy</h3>
-          <p class="pillar-desc">
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">03</div>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Advocacy</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Representation of Hindu American mental health needs with healthcare and academic partners.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-num">04</div>
-          <h3 class="pillar-title">Inclusivity</h3>
-          <p class="pillar-desc">
+        <div class="apsa-card apsa-card--lightblue apsa-card--flourish">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">04</div>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Inclusivity</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Welcoming support for individuals of every age and background, grounded in Arya Samaj principles.
           </p>
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION: THE PROJECT
        ═══════════════════════════════════════════════════════════ -->
-  <section class="aham-section aham-section--white">
+  <section class="prog-section prog-section--white">
     <div class="container">
-      
-      <div class="partnership-box">
-        <div>
-          <div class="partnership-tag">THE PROJECT</div>
-          <h2 class="partnership-title">APSA &amp; Michigan State University</h2>
-          <p class="partnership-text">
+      <div class="ms-split-grid reveal">
+        <div class="ms-panel ms-panel--light">
+          <div class="ms-panel__tag">The Project</div>
+          <h2 class="ms-panel__title">APSA &amp; Michigan State University</h2>
+          <div class="ms-panel__bar"></div>
+          <p class="ms-panel__text">
             Project AHAM was initiated by Arya Pratinidhi Sabha America in collaboration with the Michigan State University Department of Psychiatry. A Memorandum of Understanding was signed between both organizations.
           </p>
-          <p class="partnership-text">
+          <p class="ms-panel__text">
             The project committee comprised Project Lead Dr. Shuchi Khosla, MD, two faculty representatives from Michigan State University, and two volunteer representatives from APSA, Smt. Sunita Bagga and Sh. Rajesh Khosla.
           </p>
-          <p class="partnership-text" style="margin-bottom:0;">
+          <p class="ms-panel__text" style="margin-bottom:0;">
             The initial project term ran from October 1, 2021 to September 30, 2022.
           </p>
         </div>
 
-        <div class="partnership-quote-card" style="text-align:left;">
-          <h3 style="font-family:var(--ff-heading); font-size:1.4rem; font-weight:400; color:#ffffff; margin:0 0 1.25rem;">Planned Deliverables</h3>
-          <ul style="list-style:disc; padding-left:1.25rem; margin:0; display:flex; flex-direction:column; gap:0.75rem; color:rgba(255,255,255,0.92); font-size:0.98rem; line-height:1.55;">
-            <li>6 educational webinars for the Hindu American community</li>
-            <li>6 focused group discussions for Arya Samaj Acharyas</li>
-            <li>4 focused group discussions for physicians of Hindu American origin</li>
-            <li>6 culturally sensitive education flyers</li>
-            <li>4 survey-based data collections</li>
+        <div class="ms-panel ms-panel--saffron">
+          <div class="ms-panel__tag">Scope &amp; Research</div>
+          <h3 class="ms-panel__title">Planned Deliverables</h3>
+          <div class="ms-panel__bar"></div>
+          <div class="ms-panel__divider"><div class="ms-panel__divider-dot"></div></div>
+          <ul class="ms-panel__info-list" style="margin-bottom:0;">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>6 educational webinars for the Hindu American community</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>6 focused group discussions for Arya Samaj Acharyas</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>4 focused group discussions for physicians of Hindu American origin</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>6 culturally sensitive education flyers</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>4 survey-based data collections</span>
+            </li>
           </ul>
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION: PRIVACY & SUPPORT
        ═══════════════════════════════════════════════════════════ -->
-  <section class="aham-section">
+  <section class="prog-section prog-section--cream">
     <div class="container">
-      <div class="section-header-centered" style="margin-bottom:2rem;">
-        <div class="section-eyebrow">PRIVACY &amp; SUPPORT</div>
-        <h2 class="section-heading-h2">Privacy Statement</h2>
-        <div class="section-header-line"></div>
-      </div>
-
-      <div class="aham-disclaimer-wrap" style="margin-top:0;">
-        <div class="aham-disclaimer-card">
-          <p style="font-size:0.98rem; line-height:1.7; color:var(--aham-charcoal); margin:0 0 1rem;">
-            No personally identifiable information is collected or distributed through AHAM surveys. Any data collected is used and retained only by the APSA Project Team for project delivery.
-          </p>
-          <p style="font-size:0.98rem; line-height:1.7; color:var(--aham-charcoal); margin:0;">
-            Project AHAM does not provide medical advice.
-          </p>
+      <div class="prog-sec-header reveal" style="margin-bottom:2rem;">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          PRIVACY &amp; SUPPORT
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
+        <h2 class="prog-sec-title">Privacy Statement</h2>
       </div>
 
-      <div class="crisis-notice-bar">
-        <div class="crisis-notice-content">
-          <div class="crisis-icon" aria-hidden="true">
+      <div class="prog-editorial-panel reveal">
+        <p style="margin-bottom:0.85rem;">
+          No personally identifiable information is collected or distributed through AHAM surveys. Any data collected is used and retained only by the APSA Project Team for project delivery.
+        </p>
+        <p style="margin-bottom:0;">
+          Project AHAM does not provide medical advice.
+        </p>
+      </div>
+
+      <div class="prog-notice-bar reveal">
+        <div class="prog-notice-bar__left">
+          <div class="prog-notice-bar__icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           </div>
           <div>
-            <div class="crisis-title">In Need of Immediate Support?</div>
-            <p class="crisis-desc">Free, confidential support is available 24/7. In the US and Canada, call or text 988. In an emergency, call 911 or go to the nearest hospital emergency room.</p>
+            <div class="prog-notice-bar__title">In Need of Immediate Support?</div>
+            <p class="prog-notice-bar__desc">Free, confidential support is available 24/7. In the US and Canada, call or text 988. In an emergency, call 911 or go to the nearest hospital emergency room.</p>
           </div>
         </div>
-        <a href="https://tinyurl.com/AHAMSurvey" target="_blank" rel="noopener noreferrer" class="btn-aham-survey" style="width:auto; white-space:nowrap;">Take the AHAM Survey</a>
+        <a href="https://tinyurl.com/AHAMSurvey" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" style="white-space:nowrap;">Take the AHAM Survey &rarr;</a>
       </div>
     </div>
   </section>

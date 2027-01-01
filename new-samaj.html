@@ -6,640 +6,9 @@
   <title>Establishing a New Samaj — Guidance for Starting an Arya Samaj — APSA</title>
   <meta name="description" content="Through its Prachar Vibhag, APSA helps establish new Arya Samajs across North America, connecting founding families with pracharaks, priests, and volunteers." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Establishing a New Samaj Custom Styles ── */
-    :root {
-      --samaj-bg: #fafbfc;
-      --samaj-surface: #ffffff;
-      --samaj-border: #e2e8f0;
-      --samaj-border-subtle: #cbd5e1;
-      
-      /* Vibrant Warmth & Trust Palette */
-      --samaj-navy: #14233c;
-      --samaj-navy-dark: #0d1728;
-      --samaj-navy-light: #1f3659;
-      --samaj-saffron: #d97706;
-      --samaj-saffron-dark: #b45309;
-      --samaj-saffron-tint: #fffbeb;
-      --samaj-terracotta: #c25e2a;
-      --samaj-gold: #b36e2f;
-      
-      /* Neutrals */
-      --samaj-charcoal: #334155;
-      --samaj-slate: #475569;
-      --samaj-muted: #64748b;
-      --samaj-sage: #0d9488;
-    }
-
-    body {
-      background-color: var(--samaj-bg);
-      color: var(--samaj-charcoal);
-    }
-
-    /* ── Hero Section ── */
-    .samaj-hero {
-      background: linear-gradient(180deg, #f3f6fa 0%, #fafbfc 100%);
-      padding: 3.5rem 0 4.25rem;
-      border-bottom: 1px solid var(--samaj-border);
-      position: relative;
-    }
-
-    .samaj-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: var(--samaj-muted);
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .samaj-breadcrumb a {
-      color: var(--samaj-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .samaj-breadcrumb a:hover {
-      color: var(--samaj-terracotta);
-    }
-    .samaj-breadcrumb .active-link {
-      color: var(--samaj-terracotta);
-      font-weight: 600;
-    }
-    .samaj-breadcrumb .sep {
-      color: var(--samaj-border-subtle);
-    }
-
-    .samaj-hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .samaj-tagline {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      color: var(--samaj-terracotta);
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .samaj-tagline .tag-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: var(--samaj-saffron-tint);
-      color: var(--samaj-saffron-dark);
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      border: 1px solid rgba(217, 119, 6, 0.25);
-    }
-    .samaj-tagline .tag-pipe {
-      color: var(--samaj-border-subtle);
-    }
-    .samaj-tagline .tag-sanskrit {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.04em;
-      font-size: 0.98rem;
-      color: var(--samaj-terracotta);
-      text-transform: none;
-    }
-
-    .samaj-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--samaj-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .samaj-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--samaj-terracotta);
-      margin-bottom: 1.25rem;
-    }
-
-    .samaj-subtitle {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--samaj-saffron-dark);
-      margin-bottom: 1.75rem;
-      line-height: 1.4;
-    }
-
-    .samaj-intro-lead {
-      font-size: 1.12rem;
-      line-height: 1.65;
-      color: var(--samaj-navy);
-      font-weight: 500;
-      margin-bottom: 1rem;
-      text-wrap: pretty;
-    }
-
-    .samaj-intro-body {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: var(--samaj-slate);
-      margin-bottom: 2rem;
-      text-wrap: pretty;
-    }
-
-    /* Trust Badges */
-    .samaj-trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .samaj-trust-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      padding: 0.55rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--samaj-border);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--samaj-navy);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
-    }
-    .samaj-trust-item svg {
-      color: var(--samaj-terracotta);
-      flex-shrink: 0;
-    }
-
-    /* Hero Media Visual */
-    .samaj-hero-media-wrap {
-      position: relative;
-    }
-    .samaj-hero-card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid rgba(203, 213, 225, 0.8);
-      box-shadow: 0 20px 45px -15px rgba(20, 35, 60, 0.12), 0 8px 16px -6px rgba(20, 35, 60, 0.04);
-      position: relative;
-    }
-    .samaj-hero-img {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .samaj-hero-badge {
-      margin-top: 0.85rem;
-      padding: 0.95rem 1.25rem;
-      background: linear-gradient(135deg, #14233c 0%, #1f3659 100%);
-      color: #ffffff;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .hero-badge-left {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .hero-badge-mark {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--samaj-terracotta);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      box-shadow: 0 4px 10px rgba(194, 94, 42, 0.35);
-    }
-    .hero-badge-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-    }
-    .hero-badge-desc {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      line-height: 1.2;
-    }
-    .hero-badge-pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 0.35rem 0.75rem;
-      border-radius: 9999px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      white-space: nowrap;
-    }
-
-    /* ── Content Sections Layout ── */
-    .samaj-section {
-      padding: 5.5rem 0;
-    }
-    .samaj-section--white {
-      background: #ffffff;
-      border-top: 1px solid var(--samaj-border);
-      border-bottom: 1px solid var(--samaj-border);
-    }
-    .samaj-section--alt {
-      background: #f8fafc;
-      border-top: 1px solid var(--samaj-border);
-      border-bottom: 1px solid var(--samaj-border);
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 780px;
-      margin: 0 auto 3.75rem;
-    }
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--samaj-terracotta);
-      margin-bottom: 0.75rem;
-    }
-    .section-heading-h2 {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--samaj-navy);
-      margin: 0 0 1rem;
-      line-height: 1.2;
-      text-wrap: balance;
-    }
-    .section-header-line {
-      width: 48px;
-      height: 2px;
-      background: var(--samaj-terracotta);
-      margin: 0 auto 1.25rem;
-    }
-    .section-header-desc {
-      font-size: 1.05rem;
-      color: var(--samaj-slate);
-      line-height: 1.65;
-      text-wrap: pretty;
-    }
-
-    /* ── 4-Column Support Grid ── */
-    .support-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.75rem;
-    }
-
-    .support-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid var(--samaj-border);
-      padding: 2.25rem 1.75rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
-    }
-    .support-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 32px -8px rgba(20, 35, 60, 0.1);
-      border-color: rgba(194, 94, 42, 0.35);
-    }
-
-    .support-icon-box {
-      width: 54px;
-      height: 54px;
-      border-radius: 12px;
-      background: var(--samaj-saffron-tint);
-      color: var(--samaj-terracotta);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.35rem;
-      border: 1px solid rgba(217, 119, 6, 0.2);
-      transition: all 0.2s ease;
-    }
-    .support-card:hover .support-icon-box {
-      background: var(--samaj-terracotta);
-      color: #ffffff;
-      border-color: var(--samaj-terracotta);
-    }
-    .support-icon-box svg {
-      width: 26px;
-      height: 26px;
-      stroke-width: 1.8;
-    }
-
-    .support-title {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: var(--samaj-navy);
-      margin: 0 0 0.85rem;
-      line-height: 1.3;
-    }
-    .support-desc {
-      font-size: 0.94rem;
-      color: var(--samaj-slate);
-      line-height: 1.65;
-      margin: 0;
-      flex-grow: 1;
-    }
-
-    /* ── The 4 Steps to Affiliation (Roadmap / Numbered Path) ── */
-    .steps-roadmap-wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      position: relative;
-    }
-
-    .steps-timeline {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-      position: relative;
-    }
-    .steps-timeline::before {
-      content: "";
-      position: absolute;
-      top: 30px;
-      bottom: 30px;
-      left: 35px;
-      width: 2px;
-      background: #e2e8f0;
-      z-index: 1;
-    }
-
-    .step-item-card {
-      display: grid;
-      grid-template-columns: 70px 1fr;
-      gap: 1.75rem;
-      background: #ffffff;
-      border: 1px solid var(--samaj-border);
-      border-radius: 16px;
-      padding: 1.85rem 2rem;
-      position: relative;
-      z-index: 2;
-      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.02);
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .step-item-card:hover {
-      transform: translateX(4px);
-      border-color: var(--samaj-terracotta);
-    }
-
-    .step-badge-circle {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      background: var(--samaj-saffron-tint);
-      color: var(--samaj-terracotta);
-      border: 2px solid #ffffff;
-      box-shadow: 0 0 0 2px var(--samaj-terracotta);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--ff-heading);
-      font-weight: 700;
-      font-size: 1.15rem;
-      flex-shrink: 0;
-      align-self: flex-start;
-    }
-
-    .step-content-box h3 {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 600;
-      color: var(--samaj-navy);
-      margin: 0 0 0.5rem;
-      line-height: 1.3;
-    }
-    .step-content-box p {
-      font-size: 0.98rem;
-      color: var(--samaj-slate);
-      line-height: 1.65;
-      margin: 0;
-    }
-
-    /* ── Take the First Step (Embedded Inquiry Form) ── */
-    .inquiry-section-wrap {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    .inquiry-form-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 24px;
-      padding: 3.5rem 4rem;
-      box-shadow: 0 20px 45px -15px rgba(20, 35, 60, 0.08), 0 6px 18px rgba(0, 0, 0, 0.02);
-      position: relative;
-    }
-
-    .inquiry-head-block {
-      text-align: center;
-      margin-bottom: 2.5rem;
-    }
-    .inquiry-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--samaj-saffron-tint);
-      color: var(--samaj-saffron-dark);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.95rem;
-      border-radius: 9999px;
-      border: 1px solid rgba(217, 119, 6, 0.25);
-      margin-bottom: 1rem;
-    }
-    .inquiry-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.85rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: var(--samaj-navy);
-      margin: 0 0 0.75rem;
-    }
-    .inquiry-lead {
-      font-size: 1.02rem;
-      color: var(--samaj-slate);
-      line-height: 1.6;
-      margin: 0 auto;
-      max-width: 650px;
-    }
-
-    /* Form Fields Styling */
-    .inquiry-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .form-row-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .form-field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .form-label {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--samaj-navy);
-    }
-    .form-label .req {
-      color: var(--samaj-terracotta);
-    }
-
-    .form-input, .form-textarea {
-      font-family: inherit;
-      font-size: 0.98rem;
-      color: var(--samaj-charcoal);
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 0.85rem 1.15rem;
-      transition: all 0.2s ease;
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .form-input:focus, .form-textarea:focus {
-      outline: none;
-      background: #ffffff;
-      border-color: var(--samaj-terracotta);
-      box-shadow: 0 0 0 3px rgba(194, 94, 42, 0.15);
-    }
-
-    .form-textarea {
-      resize: vertical;
-      min-height: 120px;
-      line-height: 1.55;
-    }
-
-    .btn-submit-inquiry {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #d97706 0%, #c25e2a 100%);
-      color: #ffffff;
-      padding: 1.05rem 2.25rem;
-      border-radius: 12px;
-      font-size: 1.05rem;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 20px rgba(194, 94, 42, 0.35);
-      margin-top: 0.5rem;
-      width: 100%;
-    }
-    .btn-submit-inquiry:hover {
-      background: linear-gradient(135deg, #b45309 0%, #a14518 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(194, 94, 42, 0.45);
-    }
-    .btn-submit-inquiry:active {
-      transform: scale(0.96);
-    }
-
-    .form-privacy-note {
-      font-size: 0.84rem;
-      color: var(--samaj-muted);
-      text-align: center;
-      margin-top: 1rem;
-      line-height: 1.45;
-    }
-
-    .form-success-message {
-      display: none;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      border-radius: 12px;
-      padding: 1.75rem 2rem;
-      text-align: center;
-      color: #065f46;
-      margin-top: 1.5rem;
-    }
-    .form-success-message h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      margin: 0 0 0.5rem;
-      color: #047857;
-    }
-    .form-success-message p {
-      margin: 0;
-      font-size: 0.95rem;
-      line-height: 1.55;
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 992px) {
-      .samaj-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 2.75rem;
-      }
-      .support-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .inquiry-form-card {
-        padding: 2.5rem 2rem;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .support-grid {
-        grid-template-columns: 1fr;
-      }
-      .form-row-grid {
-        grid-template-columns: 1fr;
-      }
-      .step-item-card {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-      }
-      .steps-timeline::before {
-        display: none;
-      }
-      .samaj-hero-badge {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .hero-badge-pill {
-        align-self: flex-start;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1383,149 +752,154 @@
   <!-- ═══════════════════════════════════════════════════════════
        HERO SECTION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="samaj-hero">
+  <section class="prog-hero">
     <div class="container">
-      
-      <!-- Breadcrumb -->
-      <nav class="samaj-breadcrumb" aria-label="Breadcrumb">
+      <nav class="prog-breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
         <a href="programs.html">Programs</a>
         <span class="sep">/</span>
-        <span class="active-link" aria-current="page">Establishing a New Samaj</span>
+        <span class="active-crumb" aria-current="page">Establishing a New Samaj</span>
       </nav>
 
-      <div class="samaj-hero-grid">
-        <div class="samaj-hero-content">
-          <div class="samaj-tagline">
-            <span class="tag-pill">PRACHAR VIBHAG</span>
+      <div class="prog-hero__grid">
+        <div>
+          <div class="prog-tagline">
+            <span class="tag-pipe">|</span>
+            <span class="tag-hindi">प्रचार विभाग</span>
+            <span class="tag-dot">•</span>
+            <span>PRACHAR VIBHAG</span>
           </div>
 
-          <h1 class="samaj-main-title">Establishing a New Arya Samaj</h1>
-          <div class="samaj-title-line"></div>
-          <div class="samaj-subtitle">Start an Arya Samaj in your community.</div>
+          <h1 class="prog-main-title">Establishing a New Arya Samaj</h1>
+          <div class="prog-title-rule"></div>
+          <div class="prog-subtitle">Start an Arya Samaj in your community.</div>
 
-          <p class="samaj-intro-body">
+          <p class="prog-intro-lead">
             Through its Prachar Vibhag, APSA helps establish new Arya Samajs across North America, connecting founding families with pracharaks, priests, and volunteers.
           </p>
 
-          <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.75rem;">
-            <a href="mailto:info@aryasamaj.com" class="btn-submit-inquiry" style="text-decoration:none;">Email info@aryasamaj.com</a>
+          <div class="prog-hero__actions">
+            <a href="mailto:info@aryasamaj.com" class="btn btn-primary">Email info@aryasamaj.com &rarr;</a>
             <a href="directory.html" class="btn btn-outline">View Existing Chapters</a>
           </div>
         </div>
 
-        <!-- Hero Photo -->
-        <div class="samaj-hero-media-wrap">
-          <div class="samaj-hero-card">
-            <img src="images/new_samaj_gathering.jpg" alt="A multi-generational community gathering participating in a Vedic Havan ceremony" class="samaj-hero-img" width="1024" height="576" />
-          </div>
+        <div class="prog-hero__media">
+          <img src="images/new_samaj_gathering.jpg" alt="A multi-generational community gathering participating in a Vedic Havan ceremony" width="1024" height="576" />
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 1: HOW APSA SUPPORTS YOU
        ═══════════════════════════════════════════════════════════ -->
-  <section class="samaj-section samaj-section--white" id="support">
+  <section class="prog-section prog-section--white" id="support">
     <div class="container">
-      
-      <div class="section-header-centered">
-        <div class="section-eyebrow">HOW APSA SUPPORTS YOU</div>
-        <h2 class="section-heading-h2">Support for a New Samaj</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          HOW APSA SUPPORTS YOU
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">Support for a New Samaj</h2>
       </div>
 
-      <div class="support-grid">
-        
-        <div class="support-card">
-          <div class="support-icon-box" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      <div class="apsa-grid apsa-grid--4 reveal">
+        <div class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top"><div class="apsa-card__num">01</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
           </div>
-          <h3 class="support-title">Pracharaks, Priests &amp; Volunteers</h3>
-          <p class="support-desc">
+          <h3 class="apsa-card__title">Pracharaks, Priests &amp; Volunteers</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Connections with pracharaks, priests, and volunteers to help begin regular gatherings, Havans, and Sanskaars.
           </p>
         </div>
 
-        <div class="support-card">
-          <div class="support-icon-box" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">02</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           </div>
-          <h3 class="support-title">Havan Books &amp; Materials</h3>
-          <p class="support-desc">
+          <h3 class="apsa-card__title">Havan Books &amp; Materials</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Havan books and materials, including Havan Kunds, for weekly family Satsang and daily practice.
           </p>
         </div>
 
-        <div class="support-card">
-          <div class="support-icon-box" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">03</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
           </div>
-          <h3 class="support-title">Training &amp; Guidance</h3>
-          <p class="support-desc">
+          <h3 class="apsa-card__title">Training &amp; Guidance</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Training and guidance on organizational structure for a new affiliated Samaj.
           </p>
         </div>
 
-        <div class="support-card">
-          <div class="support-icon-box" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div class="apsa-card apsa-card--lightblue apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">04</div></div>
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
-          <h3 class="support-title">A National Community</h3>
-          <p class="support-desc">
+          <h3 class="apsa-card__title">A National Community</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Affiliation with Arya Pratinidhi Sabha America, the congress of Arya Samajs in North America, established in 1991.
           </p>
         </div>
-
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 2: GETTING STARTED
        ═══════════════════════════════════════════════════════════ -->
-  <section class="samaj-section samaj-section--alt" id="steps">
+  <section class="prog-section prog-section--waves" id="steps">
     <div class="container">
-      <div class="section-header-centered">
-        <div class="section-eyebrow">GETTING STARTED</div>
-        <h2 class="section-heading-h2">The 4 Steps to Affiliation</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          GETTING STARTED
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">The 4 Steps to Affiliation</h2>
       </div>
 
-      <div class="steps-roadmap-wrap">
-        <div class="steps-timeline">
-          <div class="step-item-card">
-            <div class="step-badge-circle">01</div>
-            <div class="step-content-box">
-              <h3>Gather a Core Group</h3>
-              <p>Bring together interested local families who share a commitment to the Ten Principles of Arya Samaj.</p>
-            </div>
-          </div>
-          <div class="step-item-card">
-            <div class="step-badge-circle">02</div>
-            <div class="step-content-box">
-              <h3>Contact Prachar Vibhag</h3>
-              <p>Email info@aryasamaj.com to begin a conversation with APSA.</p>
-            </div>
-          </div>
-          <div class="step-item-card">
-            <div class="step-badge-circle">03</div>
-            <div class="step-content-box">
-              <h3>Establish Local Operations</h3>
-              <p>Begin regular gatherings with support from Prachar Vibhag, including pracharaks, priests, Havan materials, and organizational guidance.</p>
-            </div>
-          </div>
-          <div class="step-item-card">
-            <div class="step-badge-circle">04</div>
-            <div class="step-content-box">
-              <h3>Apply for Affiliation</h3>
-              <p>Complete affiliation with APSA in accordance with its constitution and bylaws.</p>
-            </div>
-          </div>
+      <div class="steps-grid reveal">
+        <div class="apsa-card apsa-card--white apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">01</div><span class="apsa-card__badge">Step 1</span></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Gather a Core Group</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Bring together interested local families who share a commitment to the Ten Principles of Arya Samaj.</p>
+        </div>
+
+        <div class="apsa-card apsa-card--white apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">02</div><span class="apsa-card__badge">Step 2</span></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Contact Prachar Vibhag</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Email info@aryasamaj.com to begin a conversation with APSA.</p>
+        </div>
+
+        <div class="apsa-card apsa-card--white apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">03</div><span class="apsa-card__badge">Step 3</span></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Establish Local Operations</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Begin regular gatherings with support from Prachar Vibhag, including pracharaks, priests, Havan materials, and organizational guidance.</p>
+        </div>
+
+        <div class="apsa-card apsa-card--white apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">04</div><span class="apsa-card__badge">Step 4</span></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Apply for Affiliation</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">Complete affiliation with APSA in accordance with its constitution and bylaws.</p>
         </div>
       </div>
     </div>
@@ -1534,27 +908,24 @@
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 3: CTA
        ═══════════════════════════════════════════════════════════ -->
-  <section class="samaj-section samaj-section--white" id="inquiry">
+  <section class="vedic-banner" id="inquiry">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
     <div class="container">
-      
-      <div class="inquiry-section-wrap">
-        <div class="inquiry-form-card" style="text-align:center">
-          
-          <div class="inquiry-head-block">
-            <h2 class="inquiry-title">Start a Conversation</h2>
-            <p class="inquiry-lead">
-              Email APSA directly to learn about starting an Arya Samaj in your community, or find an existing affiliated Samaj near you.
-            </p>
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">Prachar Outreach</div>
+          <h2 class="vedic-banner__title">Start a Conversation</h2>
+          <p class="vedic-banner__text">
+            Email APSA directly to learn about starting an Arya Samaj in your community, or find an existing affiliated Samaj near you.
+          </p>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="mailto:info@aryasamaj.com" class="btn btn-primary btn-lg">Email info@aryasamaj.com &rarr;</a>
+            <a href="directory.html" class="btn btn-white btn-lg">View Existing Chapters</a>
           </div>
-
-          <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem">
-            <a href="mailto:info@aryasamaj.com" class="btn-submit-inquiry" style="text-decoration:none">Email info@aryasamaj.com</a>
-            <a href="directory.html" class="btn btn-outline">View Existing Chapters</a>
-          </div>
-
         </div>
       </div>
-
     </div>
   </section>
 </main>

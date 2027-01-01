@@ -6,789 +6,9 @@
   <title>Vedic Purohit Training — Training the Next Generation of Scholars — APSA</title>
   <meta name="description" content="The APSA Purohit Academy is the certification board for purohits in North America. After successful completion of written and oral examinations, candidates receive a diploma as Sanskaar Shaastri and a certificate of ordination as a Vedic Purohit." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Vedic Purohit Training Scholarly & Sacred Styling ── */
-    :root {
-      --vpt-bg: #fffcf9;
-      --vpt-surface: #ffffff;
-      --vpt-border: #f1e4d8;
-      --vpt-border-subtle: #ebd7c5;
-      
-      /* Clean Whites, Deep Saffron & Maroon Palette */
-      --vpt-maroon: #881337;
-      --vpt-maroon-dark: #4c0519;
-      --vpt-saffron: #d97706;
-      --vpt-saffron-dark: #b45309;
-      --vpt-saffron-light: #fef3c7;
-      --vpt-gold: #c25e2a;
-      
-      /* Authoritative Typography Colors */
-      --vpt-navy: #1e293b;
-      --vpt-charcoal: #334155;
-      --vpt-slate: #475569;
-      --vpt-muted: #64748b;
-    }
-
-    body {
-      background-color: var(--vpt-bg);
-      color: var(--vpt-charcoal);
-    }
-
-    /* ── Hero Section ── */
-    .vpt-hero {
-      background: linear-gradient(180deg, #fff8f0 0%, #fffcf9 100%);
-      padding: 3.5rem 0 4.5rem;
-      border-bottom: 1px solid var(--vpt-border);
-      position: relative;
-    }
-
-    .vpt-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: var(--vpt-muted);
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .vpt-breadcrumb a {
-      color: var(--vpt-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .vpt-breadcrumb a:hover {
-      color: var(--vpt-saffron);
-    }
-    .vpt-breadcrumb .active-link {
-      color: var(--vpt-saffron-dark);
-      font-weight: 600;
-    }
-    .vpt-breadcrumb .sep {
-      color: var(--vpt-border-subtle);
-    }
-
-    .vpt-hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .vpt-tagline {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      color: var(--vpt-maroon);
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .vpt-tagline .tag-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: #ffe4e6;
-      color: var(--vpt-maroon);
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      border: 1px solid rgba(136, 19, 55, 0.2);
-    }
-    .vpt-tagline .tag-pipe {
-      color: var(--vpt-border-subtle);
-    }
-    .vpt-tagline .tag-sanskrit {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.04em;
-      font-size: 0.98rem;
-      color: var(--vpt-saffron-dark);
-      text-transform: none;
-    }
-
-    .vpt-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--vpt-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .vpt-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--vpt-maroon);
-      margin-bottom: 1.25rem;
-    }
-
-    .vpt-subtitle {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--vpt-saffron-dark);
-      margin-bottom: 1.75rem;
-      line-height: 1.4;
-    }
-
-    .vpt-intro-lead {
-      font-size: 1.15rem;
-      line-height: 1.6;
-      color: var(--vpt-navy);
-      font-weight: 600;
-      margin-bottom: 1rem;
-      border-left: 3.5px solid var(--vpt-maroon);
-      padding-left: 1.25rem;
-    }
-
-    .vpt-intro-body {
-      font-size: 1.04rem;
-      line-height: 1.75;
-      color: var(--vpt-charcoal);
-      margin-bottom: 2rem;
-      text-wrap: pretty;
-    }
-
-    /* Trust & Qualification Badges */
-    .vpt-trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .vpt-trust-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      padding: 0.55rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--vpt-border);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--vpt-navy);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
-    }
-    .vpt-trust-item svg {
-      color: var(--vpt-maroon);
-      flex-shrink: 0;
-    }
-
-    /* Hero Media Visual */
-    .vpt-hero-media-wrap {
-      position: relative;
-    }
-    .vpt-hero-card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid rgba(241, 228, 216, 0.9);
-      box-shadow: 0 20px 45px -15px rgba(136, 19, 55, 0.12), 0 8px 16px -6px rgba(136, 19, 55, 0.04);
-      position: relative;
-    }
-    .vpt-hero-img {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .vpt-hero-badge {
-      margin-top: 0.85rem;
-      padding: 0.95rem 1.25rem;
-      background: linear-gradient(135deg, #1e293b 0%, #4c0519 100%);
-      color: #ffffff;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .hero-badge-left {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .hero-badge-mark {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #d97706 0%, #881337 100%);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      box-shadow: 0 4px 10px rgba(136, 19, 55, 0.35);
-    }
-    .hero-badge-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-    }
-    .hero-badge-desc {
-      font-size: 0.78rem;
-      color: #e2e8f0;
-      line-height: 1.2;
-    }
-    .hero-badge-pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 0.35rem 0.75rem;
-      border-radius: 9999px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      white-space: nowrap;
-    }
-
-    /* ── Content Sections Layout ── */
-    .vpt-section {
-      padding: 5.5rem 0;
-    }
-    .vpt-section--white {
-      background: #ffffff;
-      border-top: 1px solid var(--vpt-border);
-      border-bottom: 1px solid var(--vpt-border);
-    }
-    .vpt-section--alt {
-      background: #fff9f4;
-      border-top: 1px solid var(--vpt-border);
-      border-bottom: 1px solid var(--vpt-border);
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 820px;
-      margin: 0 auto 3.75rem;
-    }
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--vpt-maroon);
-      margin-bottom: 0.75rem;
-    }
-    .section-heading-h2 {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--vpt-navy);
-      margin: 0 0 1rem;
-      line-height: 1.2;
-      text-wrap: balance;
-    }
-    .section-header-line {
-      width: 48px;
-      height: 2px;
-      background: var(--vpt-maroon);
-      margin: 0 auto 1.25rem;
-    }
-    .section-header-desc {
-      font-size: 1.05rem;
-      color: var(--vpt-slate);
-      line-height: 1.65;
-      text-wrap: pretty;
-    }
-
-    /* ── 4-Grid Syllabus Layout ── */
-    .syllabus-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2rem;
-    }
-
-    .syllabus-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid var(--vpt-border);
-      padding: 2.5rem 2.25rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
-    }
-    .syllabus-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 32px -8px rgba(136, 19, 55, 0.1);
-      border-color: var(--vpt-maroon);
-    }
-
-    .syllabus-icon-box {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.5rem;
-      transition: all 0.2s ease;
-    }
-    .icon-box--fire {
-      background: #fff7ed;
-      color: #ea580c;
-      border: 1px solid #ffedd5;
-    }
-    .icon-box--phonetics {
-      background: #fdf2f4;
-      color: var(--vpt-maroon);
-      border: 1px solid #fce7eb;
-    }
-    .icon-box--theology {
-      background: #fefce8;
-      color: #ca8a04;
-      border: 1px solid #fef08a;
-    }
-    .icon-box--leadership {
-      background: #f0fdf4;
-      color: #16a34a;
-      border: 1px solid #dcfce7;
-    }
-    .syllabus-icon-box svg {
-      width: 28px;
-      height: 28px;
-      stroke-width: 1.8;
-    }
-
-    .syllabus-badge-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.75rem;
-    }
-    .syllabus-num {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--vpt-muted);
-    }
-    .syllabus-term {
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: #f8fafc;
-      color: var(--vpt-slate);
-      padding: 0.2rem 0.55rem;
-      border-radius: 6px;
-      border: 1px solid #e2e8f0;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .syllabus-title {
-      font-family: var(--ff-heading);
-      font-size: 1.38rem;
-      font-weight: 600;
-      color: var(--vpt-navy);
-      margin: 0 0 1rem;
-      line-height: 1.3;
-    }
-    .syllabus-desc {
-      font-size: 0.98rem;
-      color: var(--vpt-slate);
-      line-height: 1.7;
-      margin-bottom: 1.75rem;
-      flex-grow: 1;
-    }
-
-    .syllabus-modules {
-      list-style: none;
-      padding: 1.25rem 0 0;
-      margin: 0;
-      border-top: 1px solid #f8fafc;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
-    .syllabus-module-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.5rem;
-      font-size: 0.88rem;
-      color: var(--vpt-charcoal);
-      line-height: 1.45;
-    }
-    .syllabus-module-item svg {
-      color: var(--vpt-saffron-dark);
-      margin-top: 0.2rem;
-      flex-shrink: 0;
-    }
-
-    /* ── Who Should Apply? Highlight Box ── */
-    .highlight-box-wrap {
-      max-width: 880px;
-      margin: 0 auto;
-    }
-    .highlight-card {
-      background: linear-gradient(135deg, #ffffff 0%, #fffbf8 100%);
-      border: 1.5px solid var(--vpt-border);
-      border-radius: 24px;
-      padding: 3.75rem 4rem;
-      box-shadow: 0 20px 50px -15px rgba(136, 19, 55, 0.08), 0 8px 20px rgba(0, 0, 0, 0.02);
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .highlight-card::before {
-      content: "";
-      position: absolute;
-      top: -70px;
-      left: -70px;
-      width: 220px;
-      height: 220px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(136, 19, 55, 0.06) 0%, rgba(136, 19, 55, 0) 70%);
-      pointer-events: none;
-    }
-
-    .highlight-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      color: var(--vpt-maroon);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.45rem 1rem;
-      border-radius: 9999px;
-      border: 1px solid var(--vpt-border);
-      margin-bottom: 1.5rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
-    }
-
-    .highlight-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--vpt-navy);
-      line-height: 1.2;
-      margin: 0 0 1.25rem;
-    }
-    .highlight-lead {
-      font-size: 1.15rem;
-      line-height: 1.65;
-      color: var(--vpt-charcoal);
-      margin: 0 auto 1.25rem;
-      max-width: 720px;
-      font-weight: 500;
-    }
-    .highlight-body {
-      font-size: 1.02rem;
-      color: var(--vpt-slate);
-      line-height: 1.7;
-      margin: 0 auto 2.5rem;
-      max-width: 680px;
-    }
-
-    .highlight-actions-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 1.25rem;
-    }
-
-    .btn-vpt-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #d97706 0%, #881337 100%);
-      color: #ffffff;
-      padding: 1.05rem 2.25rem;
-      border-radius: 12px;
-      font-size: 1.02rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 20px rgba(136, 19, 55, 0.35);
-    }
-    .btn-vpt-primary:hover {
-      background: linear-gradient(135deg, #b45309 0%, #700f2d 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(136, 19, 55, 0.45);
-      color: #ffffff;
-    }
-    .btn-vpt-primary:active {
-      transform: scale(0.96);
-    }
-
-    .btn-vpt-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: #ffffff;
-      color: var(--vpt-navy);
-      border: 1.5px solid var(--vpt-navy);
-      padding: 1.05rem 2.25rem;
-      border-radius: 12px;
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .btn-vpt-outline:hover {
-      background: var(--vpt-navy);
-      color: #ffffff;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(30, 41, 59, 0.2);
-    }
-    .btn-vpt-outline:active {
-      transform: scale(0.96);
-    }
-
-    /* ── Application Intake Form (#apply) ── */
-    .apply-form-wrap {
-      max-width: 860px;
-      margin: 4.5rem auto 0;
-      text-align: left;
-    }
-    .apply-form-card {
-      background: #ffffff;
-      border: 1px solid var(--vpt-border);
-      border-radius: 24px;
-      padding: 3.5rem 4rem;
-      box-shadow: 0 20px 45px -15px rgba(136, 19, 55, 0.08), 0 6px 18px rgba(0, 0, 0, 0.02);
-      position: relative;
-    }
-
-    .form-head-block {
-      text-align: center;
-      margin-bottom: 2.5rem;
-    }
-    .form-head-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffe4e6;
-      color: var(--vpt-maroon);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.95rem;
-      border-radius: 9999px;
-      border: 1px solid rgba(136, 19, 55, 0.2);
-      margin-bottom: 1rem;
-    }
-    .form-head-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.85rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: var(--vpt-navy);
-      margin: 0 0 0.75rem;
-    }
-    .form-head-lead {
-      font-size: 1.02rem;
-      color: var(--vpt-slate);
-      line-height: 1.6;
-      margin: 0 auto;
-      max-width: 650px;
-    }
-
-    .vpt-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .form-row-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .form-field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .form-label {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--vpt-navy);
-    }
-    .form-label .req {
-      color: var(--vpt-maroon);
-    }
-
-    .form-input, .form-select, .form-textarea {
-      font-family: inherit;
-      font-size: 0.98rem;
-      color: var(--vpt-charcoal);
-      background: #fffcf9;
-      border: 1px solid var(--vpt-border-subtle);
-      border-radius: 10px;
-      padding: 0.85rem 1.15rem;
-      transition: all 0.2s ease;
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .form-input:focus, .form-select:focus, .form-textarea:focus {
-      outline: none;
-      background: #ffffff;
-      border-color: var(--vpt-maroon);
-      box-shadow: 0 0 0 3px rgba(136, 19, 55, 0.15);
-    }
-
-    .form-textarea {
-      resize: vertical;
-      min-height: 110px;
-      line-height: 1.55;
-    }
-
-    .btn-submit-apply {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #d97706 0%, #881337 100%);
-      color: #ffffff;
-      padding: 1.05rem 2.25rem;
-      border-radius: 12px;
-      font-size: 1.05rem;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 20px rgba(136, 19, 55, 0.35);
-      margin-top: 0.5rem;
-      width: 100%;
-    }
-    .btn-submit-apply:hover {
-      background: linear-gradient(135deg, #b45309 0%, #700f2d 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(136, 19, 55, 0.45);
-    }
-    .btn-submit-apply:active {
-      transform: scale(0.96);
-    }
-
-    .form-success-message {
-      display: none;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      border-radius: 12px;
-      padding: 1.75rem 2rem;
-      text-align: center;
-      color: #065f46;
-      margin-top: 1.5rem;
-    }
-    .form-success-message h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      margin: 0 0 0.5rem;
-      color: #047857;
-    }
-    .form-success-message p {
-      margin: 0;
-      font-size: 0.95rem;
-      line-height: 1.55;
-    }
-
-    /* ── Syllabus Preview Modal ── */
-    .syllabus-modal-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(15, 23, 42, 0.6);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 9999;
-      padding: 1.5rem;
-    }
-    .syllabus-modal-overlay.open {
-      display: flex;
-    }
-    .syllabus-modal-box {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 2.75rem 2.5rem;
-      max-width: 680px;
-      width: 100%;
-      max-height: 85vh;
-      overflow-y: auto;
-      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.3);
-      position: relative;
-    }
-    .modal-close-btn {
-      position: absolute;
-      top: 1.25rem;
-      right: 1.25rem;
-      background: transparent;
-      border: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-      color: var(--vpt-muted);
-      line-height: 1;
-    }
-    .modal-close-btn:hover {
-      color: var(--vpt-navy);
-    }
-
-    /* Responsive */
-    @media (max-width: 992px) {
-      .vpt-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 2.75rem;
-      }
-      .syllabus-grid {
-        grid-template-columns: 1fr;
-        gap: 1.75rem;
-      }
-      .highlight-card {
-        padding: 2.75rem 2rem;
-      }
-      .apply-form-card {
-        padding: 2.5rem 2rem;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .form-row-grid {
-        grid-template-columns: 1fr;
-      }
-      .highlight-actions-row {
-        flex-direction: column;
-        width: 100%;
-      }
-      .btn-vpt-primary, .btn-vpt-outline {
-        width: 100%;
-        text-align: center;
-      }
-      .vpt-hero-badge {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .hero-badge-pill {
-        align-self: flex-start;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1532,70 +752,72 @@
   <!-- ═══════════════════════════════════════════════════════════
        HERO SECTION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="vpt-hero">
+  <section class="prog-hero">
     <div class="container">
-      
-      <!-- Breadcrumb -->
-      <nav class="vpt-breadcrumb" aria-label="Breadcrumb">
+      <nav class="prog-breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
         <a href="programs.html">Programs</a>
         <span class="sep">/</span>
-        <span class="active-link" aria-current="page">Vedic Purohit Training</span>
+        <span class="active-crumb" aria-current="page">Vedic Purohit Training</span>
       </nav>
 
-      <div class="vpt-hero-grid">
-        <div class="vpt-hero-content">
-          <div class="vpt-tagline">
-            <span class="tag-pill">PUROHIT ACADEMY</span>
+      <div class="prog-hero__grid">
+        <div>
+          <div class="prog-tagline">
+            <span class="tag-pipe">|</span>
+            <span class="tag-hindi">पुरोहित प्रशिक्षण</span>
+            <span class="tag-dot">•</span>
+            <span>PUROHIT ACADEMY</span>
           </div>
 
-          <h1 class="vpt-main-title">Vedic Purohit Training</h1>
-          <div class="vpt-title-line"></div>
-          <div class="vpt-subtitle">Certification for purohits in North America.</div>
+          <h1 class="prog-main-title">Vedic Purohit Training</h1>
+          <div class="prog-title-rule"></div>
+          <div class="prog-subtitle">Certification for purohits in North America.</div>
 
-          <p class="vpt-intro-body">
+          <p class="prog-intro-lead">
             The APSA Purohit Academy is the certification board for purohits in North America. After successful completion of written and oral examinations, candidates receive a diploma as Sanskaar Shaastri and a certificate of ordination as a Vedic Purohit.
           </p>
 
-          <!-- Chips -->
-          <div class="vpt-trust-badges">
-            <div class="vpt-trust-item"><span>Sanskaar Shaastri Diploma</span></div>
-            <div class="vpt-trust-item"><span>Ordination Certificate</span></div>
-            <div class="vpt-trust-item"><span>Certification Fee: $175</span></div>
+          <div class="prog-chips">
+            <span class="prog-chip">Sanskaar Shaastri Diploma</span>
+            <span class="prog-chip">Ordination Certificate</span>
+            <span class="prog-chip">Certification Fee: $175</span>
           </div>
 
-          <!-- Hero Buttons -->
-          <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.75rem;">
-            <a href="https://aryasamaj.com/?page_id=142" target="_blank" rel="noopener noreferrer" class="btn-vpt-primary">Visit the Purohit Academy Page</a>
-            <a href="mailto:info@aryasamaj.com" class="btn-vpt-outline">Email info@aryasamaj.com</a>
+          <div class="prog-hero__actions">
+            <a href="https://aryasamaj.com/?page_id=142" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit the Purohit Academy Page &rarr;</a>
+            <a href="mailto:info@aryasamaj.com" class="btn btn-outline">Email info@aryasamaj.com</a>
           </div>
         </div>
 
-        <!-- Hero Photo -->
-        <div class="vpt-hero-media-wrap">
-          <div class="vpt-hero-card">
-            <img src="images/vpt_hero.jpg" alt="A Vedic Purohit conducting an Agnihotra Havan ceremony" class="vpt-hero-img" width="1024" height="576" />
-          </div>
+        <div class="prog-hero__media">
+          <img src="images/vpt_hero.jpg" alt="A Vedic Purohit conducting an Agnihotra Havan ceremony" width="1024" height="576" />
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 1: CERTIFICATION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="vpt-section vpt-section--white" id="certification">
+  <section class="prog-section prog-section--white" id="certification">
     <div class="container">
-      <div class="section-header-centered" style="margin-bottom:0;">
-        <div class="section-eyebrow">CERTIFICATION</div>
-        <h2 class="section-heading-h2">What Certification Means</h2>
-        <div class="section-header-line"></div>
-        <p class="section-header-desc" style="margin-bottom:1.25rem;">
+      <div class="prog-sec-header reveal" style="margin-bottom:2rem;">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          CERTIFICATION
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">What Certification Means</h2>
+      </div>
+
+      <div class="prog-editorial-panel reveal">
+        <p style="margin-bottom:1rem;">
           Certification commissions the individual to perform marriages and other Sanskaars in accordance with Federal and State laws in North America.
         </p>
-        <p class="section-header-desc">
+        <p style="margin-bottom:0;">
           Candidates are tested on knowledge of basic Sanskaar philosophy, correct pronunciation of the mantras, and the ability to perform Havan with proficiency. Help is available on request in preparing and studying to become a Sanskaar Shaastri.
         </p>
       </div>
@@ -1605,91 +827,100 @@
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 2: CURRICULUM OF STUDIES
        ═══════════════════════════════════════════════════════════ -->
-  <section class="vpt-section vpt-section--alt" id="curriculum">
+  <section class="prog-section prog-section--waves" id="curriculum">
     <div class="container">
-      
-      <div class="section-header-centered">
-        <div class="section-eyebrow">CURRICULUM OF STUDIES</div>
-        <h2 class="section-heading-h2">Sanskaar Shaastri, Parts 1 &amp; 2</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          CURRICULUM OF STUDIES
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">Sanskaar Shaastri, Parts 1 &amp; 2</h2>
       </div>
 
-      <div class="syllabus-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-        
-        <!-- Card 1: Part 1 -->
-        <div class="syllabus-card">
-          <h3 class="syllabus-title">Part 1</h3>
-          <ul class="syllabus-modules">
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      <div class="apsa-grid apsa-grid--2 reveal">
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
+            <span class="apsa-card__badge">Foundational</span>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Part 1</h3>
+          <ul class="apsa-card__list" style="margin-bottom:0;">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>The basic theory of Sanskaar</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>A brief introduction to Sanskaar literature (Grihya Sutras)</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Sanskaar Vidhi of Swami Dayanand Saraswati</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Sandhya</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Havan</span>
             </li>
           </ul>
         </div>
 
-        <!-- Card 2: Part 2 -->
-        <div class="syllabus-card">
-          <h3 class="syllabus-title">Part 2</h3>
-          <ul class="syllabus-modules">
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
+            <span class="apsa-card__badge">Advanced</span>
+          </div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Part 2</h3>
+          <ul class="apsa-card__list" style="margin-bottom:0;">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>The advanced theories of Sanskaar</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>A complete introduction to Sanskaar literature (Grihya Sutras)</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Sanskaar Vidhi of Swami Dayanand Saraswati, history of both editions</span>
             </li>
-            <li class="syllabus-module-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
               <span>The Sixteen Sanskaars, from Garbhaddhan to Antyeshti</span>
             </li>
           </ul>
         </div>
-
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 3: CTA
        ═══════════════════════════════════════════════════════════ -->
-  <section class="vpt-section vpt-section--white" id="apply-section">
+  <section class="vedic-banner" id="apply-section">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
     <div class="container">
-      
-      <div class="highlight-box-wrap">
-        <div class="highlight-card">
-          <h2 class="highlight-title">Apply for Certification</h2>
-          <p class="highlight-body">
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">Ordination &amp; Examination</div>
+          <h2 class="vedic-banner__title">Apply for Certification</h2>
+          <p class="vedic-banner__text">
             The certification fee for Sanskaar Shaastri is $175. Visit the official Purohit Academy page for the application form, or email APSA for guidance.
           </p>
-          <div class="highlight-actions-row">
-            <a href="https://aryasamaj.com/?page_id=142" target="_blank" rel="noopener noreferrer" class="btn-vpt-primary">Visit the Purohit Academy Page</a>
-            <a href="mailto:info@aryasamaj.com" class="btn-vpt-outline">Email info@aryasamaj.com</a>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="https://aryasamaj.com/?page_id=142" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Visit the Purohit Academy Page &rarr;</a>
+            <a href="mailto:info@aryasamaj.com" class="btn btn-white btn-lg">Email info@aryasamaj.com</a>
           </div>
         </div>
       </div>
-
     </div>
   </section>
 </main>

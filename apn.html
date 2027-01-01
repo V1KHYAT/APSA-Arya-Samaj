@@ -6,809 +6,9 @@
   <title>Arya Professional Network (APN) — Empowering Entrepreneurs &amp; Professionals — APSA</title>
   <meta name="description" content="The Arya Professional Network brings together Hindu American professionals, entrepreneurs, and industry leaders across North America who share the values of Arya Samaj." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── APN Corporate & Sleek Styling ── */
-    :root {
-      --apn-bg: #f8fafc;
-      --apn-surface: #ffffff;
-      --apn-border: #e2e8f0;
-      --apn-border-subtle: #cbd5e1;
-      
-      /* Executive Navy & Gold/Saffron Palette */
-      --apn-navy: #0f172a;
-      --apn-navy-dark: #090d16;
-      --apn-navy-light: #1e293b;
-      --apn-navy-accent: #334155;
-      
-      --apn-saffron: #d97706;
-      --apn-saffron-dark: #b45309;
-      --apn-saffron-tint: #fffbeb;
-      --apn-gold: #b36e2f;
-      --apn-terracotta: #c25e2a;
-      
-      /* Neutrals */
-      --apn-charcoal: #334155;
-      --apn-slate: #475569;
-      --apn-muted: #64748b;
-      --apn-cyan: #0284c7;
-    }
-
-    body {
-      background-color: var(--apn-bg);
-      color: var(--apn-charcoal);
-    }
-
-    /* ── Hero Section ── */
-    .apn-hero {
-      background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 100%);
-      padding: 3.5rem 0 4.5rem;
-      border-bottom: 1px solid var(--apn-border);
-      position: relative;
-    }
-
-    .apn-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: var(--apn-muted);
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .apn-breadcrumb a {
-      color: var(--apn-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .apn-breadcrumb a:hover {
-      color: var(--apn-saffron);
-    }
-    .apn-breadcrumb .active-link {
-      color: var(--apn-saffron-dark);
-      font-weight: 600;
-    }
-    .apn-breadcrumb .sep {
-      color: var(--apn-border-subtle);
-    }
-
-    .apn-hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .apn-tagline {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      color: var(--apn-navy);
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .apn-tagline .tag-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: var(--apn-saffron-tint);
-      color: var(--apn-saffron-dark);
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      border: 1px solid rgba(217, 119, 6, 0.25);
-    }
-    .apn-tagline .tag-pipe {
-      color: var(--apn-border-subtle);
-    }
-    .apn-tagline .tag-sanskrit {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.04em;
-      font-size: 0.98rem;
-      color: var(--apn-terracotta);
-      text-transform: none;
-    }
-
-    .apn-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--apn-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .apn-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--apn-saffron);
-      margin-bottom: 1.25rem;
-    }
-
-    .apn-subtitle {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--apn-saffron-dark);
-      margin-bottom: 1.75rem;
-      line-height: 1.4;
-    }
-
-    .apn-intro-lead {
-      font-size: 1.15rem;
-      line-height: 1.6;
-      color: var(--apn-navy);
-      font-weight: 600;
-      margin-bottom: 1rem;
-      border-left: 3.5px solid var(--apn-saffron);
-      padding-left: 1.25rem;
-    }
-
-    .apn-intro-body {
-      font-size: 1.04rem;
-      line-height: 1.75;
-      color: var(--apn-charcoal);
-      margin-bottom: 2rem;
-      text-wrap: pretty;
-    }
-
-    /* Trust Badges */
-    .apn-trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .apn-trust-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      padding: 0.55rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--apn-border);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--apn-navy);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
-    }
-    .apn-trust-item svg {
-      color: var(--apn-saffron);
-      flex-shrink: 0;
-    }
-
-    /* Hero Media Visual */
-    .apn-hero-media-wrap {
-      position: relative;
-    }
-    .apn-hero-card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid rgba(203, 213, 225, 0.8);
-      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.14), 0 8px 16px -6px rgba(15, 23, 42, 0.04);
-      position: relative;
-    }
-    .apn-hero-img {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .apn-hero-badge {
-      margin-top: 0.85rem;
-      padding: 0.95rem 1.25rem;
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .hero-badge-left {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .hero-badge-mark {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--apn-saffron);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      box-shadow: 0 4px 10px rgba(217, 119, 6, 0.35);
-    }
-    .hero-badge-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-    }
-    .hero-badge-desc {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      line-height: 1.2;
-    }
-    .hero-badge-pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 0.35rem 0.75rem;
-      border-radius: 9999px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      white-space: nowrap;
-    }
-
-    /* ── Content Sections Layout ── */
-    .apn-section {
-      padding: 5.5rem 0;
-    }
-    .apn-section--white {
-      background: #ffffff;
-      border-top: 1px solid var(--apn-border);
-      border-bottom: 1px solid var(--apn-border);
-    }
-    .apn-section--alt {
-      background: #f8fafc;
-      border-top: 1px solid var(--apn-border);
-      border-bottom: 1px solid var(--apn-border);
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 780px;
-      margin: 0 auto 3.75rem;
-    }
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--apn-saffron-dark);
-      margin-bottom: 0.75rem;
-    }
-    .section-heading-h2 {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--apn-navy);
-      margin: 0 0 1rem;
-      line-height: 1.2;
-      text-wrap: balance;
-    }
-    .section-header-line {
-      width: 48px;
-      height: 2px;
-      background: var(--apn-saffron);
-      margin: 0 auto 1.25rem;
-    }
-    .section-header-desc {
-      font-size: 1.05rem;
-      color: var(--apn-slate);
-      line-height: 1.65;
-      text-wrap: pretty;
-    }
-
-    /* ── 3-Column Pillars of Support ── */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-    }
-
-    .pillar-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid var(--apn-border);
-      padding: 2.5rem 2.25rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
-    }
-    .pillar-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.1);
-      border-color: rgba(217, 119, 6, 0.35);
-    }
-
-    .pillar-icon-box {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.5rem;
-      transition: all 0.2s ease;
-    }
-    .icon-box--network {
-      background: #eff6ff;
-      color: #2563eb;
-      border: 1px solid #bfdbfe;
-    }
-    .icon-box--innovation {
-      background: var(--apn-saffron-tint);
-      color: var(--apn-saffron-dark);
-      border: 1px solid rgba(217, 119, 6, 0.25);
-    }
-    .icon-box--mentorship {
-      background: #f0fdf4;
-      color: #16a34a;
-      border: 1px solid #bbf7d0;
-    }
-    .pillar-icon-box svg {
-      width: 28px;
-      height: 28px;
-      stroke-width: 1.8;
-    }
-
-    .pillar-num {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--apn-muted);
-      margin-bottom: 0.5rem;
-    }
-    .pillar-title {
-      font-family: var(--ff-heading);
-      font-size: 1.38rem;
-      font-weight: 600;
-      color: var(--apn-navy);
-      margin: 0 0 1rem;
-      line-height: 1.3;
-    }
-    .pillar-desc {
-      font-size: 0.98rem;
-      color: var(--apn-slate);
-      line-height: 1.7;
-      margin-bottom: 1.75rem;
-      flex-grow: 1;
-    }
-
-    .pillar-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid #f1f5f9;
-    }
-    .pillar-tag-pill {
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      background: #f8fafc;
-      color: var(--apn-charcoal);
-      border: 1px solid #e2e8f0;
-    }
-
-    /* ── Split Screen: Directory & Community ── */
-    .split-directory-wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-    .split-directory-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 24px;
-      padding: 3.5rem 3.75rem;
-      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.08), 0 6px 18px rgba(0, 0, 0, 0.02);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    /* Left Side Mockup: Directory Interface */
-    .dir-mockup-frame {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 1.5rem;
-      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .dir-mockup-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 0.75rem;
-    }
-    .dir-header-title {
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--apn-navy);
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-    .dir-header-status {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: #047857;
-      background: #ecfdf5;
-      padding: 0.2rem 0.55rem;
-      border-radius: 9999px;
-      border: 1px solid #a7f3d0;
-    }
-
-    .dir-profile-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 1rem 1.15rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .dir-profile-card:hover {
-      transform: translateX(3px);
-      border-color: var(--apn-saffron);
-    }
-    .dir-profile-left {
-      display: flex;
-      align-items: center;
-      gap: 0.85rem;
-    }
-    .dir-avatar {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: #e2e8f0;
-      color: var(--apn-navy);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.95rem;
-      flex-shrink: 0;
-    }
-    .avatar--tech { background: #e0f2fe; color: #0284c7; }
-    .avatar--med { background: #fdf2f8; color: #db2777; }
-    .avatar--law { background: #fef3c7; color: #b45309; }
-
-    .dir-prof-name {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--apn-navy);
-      line-height: 1.25;
-    }
-    .dir-prof-role {
-      font-size: 0.78rem;
-      color: var(--apn-slate);
-      line-height: 1.2;
-    }
-    .dir-prof-tag {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--apn-muted);
-      background: #f1f5f9;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
-
-    /* Right Side Content */
-    .split-content-block {
-      display: flex;
-      flex-direction: column;
-    }
-    .split-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--apn-saffron-tint);
-      color: var(--apn-saffron-dark);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.95rem;
-      border-radius: 9999px;
-      border: 1px solid rgba(217, 119, 6, 0.25);
-      margin-bottom: 1.25rem;
-      align-self: flex-start;
-    }
-    .split-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.85rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: var(--apn-navy);
-      line-height: 1.2;
-      margin: 0 0 1.25rem;
-    }
-    .split-lead {
-      font-size: 1.12rem;
-      line-height: 1.6;
-      color: var(--apn-navy);
-      font-weight: 500;
-      margin-bottom: 0.85rem;
-    }
-    .split-text {
-      font-size: 1rem;
-      line-height: 1.7;
-      color: var(--apn-slate);
-      margin-bottom: 2.25rem;
-    }
-
-    /* Action Buttons (Side-by-Side) */
-    .apn-actions-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1.15rem;
-    }
-
-    .btn-apn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
-      color: #ffffff;
-      padding: 0.95rem 1.85rem;
-      border-radius: 12px;
-      font-size: 0.98rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 18px rgba(217, 119, 6, 0.3);
-    }
-    .btn-apn-primary:hover {
-      background: linear-gradient(135deg, #b45309 0%, #92400e 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(217, 119, 6, 0.4);
-      color: #ffffff;
-    }
-    .btn-apn-primary:active {
-      transform: scale(0.96);
-    }
-
-    .btn-apn-linkedin {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: #ffffff;
-      color: #0a66c2;
-      border: 1.5px solid #0a66c2;
-      padding: 0.95rem 1.85rem;
-      border-radius: 12px;
-      font-size: 0.98rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .btn-apn-linkedin:hover {
-      background: #0a66c2;
-      color: #ffffff;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(10, 102, 194, 0.25);
-    }
-    .btn-apn-linkedin:active {
-      transform: scale(0.96);
-    }
-
-    /* ── Directory Registration Form (#register) ── */
-    .register-card-wrap {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    .register-form-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 24px;
-      padding: 3.5rem 4rem;
-      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.08), 0 6px 18px rgba(0, 0, 0, 0.02);
-      position: relative;
-    }
-
-    .reg-head-block {
-      text-align: center;
-      margin-bottom: 2.5rem;
-    }
-    .reg-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #f1f5f9;
-      color: var(--apn-navy);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.95rem;
-      border-radius: 9999px;
-      border: 1px solid #cbd5e1;
-      margin-bottom: 1rem;
-    }
-    .reg-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.85rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: var(--apn-navy);
-      margin: 0 0 0.75rem;
-    }
-    .reg-lead {
-      font-size: 1.02rem;
-      color: var(--apn-slate);
-      line-height: 1.6;
-      margin: 0 auto;
-      max-width: 650px;
-    }
-
-    .reg-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .form-row-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .form-field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .form-label {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--apn-navy);
-    }
-    .form-label .req {
-      color: var(--apn-saffron-dark);
-    }
-
-    .form-input, .form-select, .form-textarea {
-      font-family: inherit;
-      font-size: 0.98rem;
-      color: var(--apn-charcoal);
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 0.85rem 1.15rem;
-      transition: all 0.2s ease;
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .form-input:focus, .form-select:focus, .form-textarea:focus {
-      outline: none;
-      background: #ffffff;
-      border-color: var(--apn-saffron);
-      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
-    }
-
-    .btn-submit-reg {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      padding: 1.05rem 2.25rem;
-      border-radius: 12px;
-      font-size: 1.05rem;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
-      margin-top: 0.5rem;
-      width: 100%;
-    }
-    .btn-submit-reg:hover {
-      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.35);
-    }
-    .btn-submit-reg:active {
-      transform: scale(0.96);
-    }
-
-    .form-privacy-note {
-      font-size: 0.84rem;
-      color: var(--apn-muted);
-      text-align: center;
-      margin-top: 1rem;
-      line-height: 1.45;
-    }
-
-    .form-success-message {
-      display: none;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      border-radius: 12px;
-      padding: 1.75rem 2rem;
-      text-align: center;
-      color: #065f46;
-      margin-top: 1.5rem;
-    }
-    .form-success-message h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      margin: 0 0 0.5rem;
-      color: #047857;
-    }
-    .form-success-message p {
-      margin: 0;
-      font-size: 0.95rem;
-      line-height: 1.55;
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 992px) {
-      .apn-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 2.75rem;
-      }
-      .pillars-grid {
-        grid-template-columns: 1fr;
-        gap: 1.75rem;
-      }
-      .split-directory-card {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-        padding: 2.5rem 2rem;
-      }
-      .register-form-card {
-        padding: 2.5rem 2rem;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .form-row-grid {
-        grid-template-columns: 1fr;
-      }
-      .apn-actions-row {
-        flex-direction: column;
-        width: 100%;
-      }
-      .btn-apn-primary, .btn-apn-linkedin {
-        width: 100%;
-        text-align: center;
-      }
-      .apn-hero-badge {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .hero-badge-pill {
-        align-self: flex-start;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1552,87 +752,100 @@
   <!-- ═══════════════════════════════════════════════════════════
        HERO SECTION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="apn-hero">
+  <section class="prog-hero">
     <div class="container">
-      
-      <!-- Breadcrumb -->
-      <nav class="apn-breadcrumb" aria-label="Breadcrumb">
+      <nav class="prog-breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
         <a href="programs.html">Programs</a>
         <span class="sep">/</span>
-        <span class="active-link" aria-current="page">Arya Professional Network</span>
+        <span class="active-crumb" aria-current="page">Arya Professional Network</span>
       </nav>
 
-      <div class="apn-hero-grid">
-        <div class="apn-hero-content">
-          <div class="apn-tagline">
-            <span class="tag-pill">APSA PROFESSIONAL WING</span>
+      <div class="prog-hero__grid">
+        <div>
+          <div class="prog-tagline">
+            <span class="tag-pipe">|</span>
+            <span class="tag-hindi">व्यवसायिक मंच</span>
+            <span class="tag-dot">•</span>
+            <span>APSA PROFESSIONAL WING</span>
           </div>
 
-          <h1 class="apn-main-title">Arya Professional Network (APN)</h1>
-          <div class="apn-title-line"></div>
-          <div class="apn-subtitle">Professional success and ethical living, hand in hand.</div>
+          <h1 class="prog-main-title">Arya Professional Network (APN)</h1>
+          <div class="prog-title-rule"></div>
+          <div class="prog-subtitle">Professional success and ethical living, hand in hand.</div>
 
-          <p class="apn-intro-body">
+          <p class="prog-intro-lead">
             The Arya Professional Network brings together Hindu American professionals, entrepreneurs, and industry leaders across North America who share the values of Arya Samaj.
           </p>
 
-          <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.75rem;">
-            <a href="mailto:info@aryasamaj.com" class="btn-apn-primary">Express Interest</a>
+          <div class="prog-hero__actions">
+            <a href="mailto:info@aryasamaj.com" class="btn btn-primary">Express Interest &rarr;</a>
             <a href="events.html" class="btn btn-outline">View Events &amp; Mahasammelan</a>
           </div>
         </div>
 
-        <!-- Hero Photo -->
-        <div class="apn-hero-media-wrap">
-          <div class="apn-hero-card">
-            <img src="images/apn_hero.jpg" alt="Professionals and entrepreneurs gathered at a conference" class="apn-hero-img" width="1024" height="576" />
-          </div>
+        <div class="prog-hero__media">
+          <img src="images/apn_hero.jpg" alt="Professionals and entrepreneurs gathered at a conference" width="1024" height="576" />
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 1: WHY APN
        ═══════════════════════════════════════════════════════════ -->
-  <section class="apn-section apn-section--white" id="why-join">
+  <section class="prog-section prog-section--white" id="why-join">
     <div class="container">
-      <div class="section-header-centered">
-        <div class="section-eyebrow">WHY APN</div>
-        <h2 class="section-heading-h2">Connect, Learn, Give Back</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          WHY APN
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">Connect, Learn, Give Back</h2>
       </div>
 
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon-box icon-box--network" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+      <div class="apsa-grid apsa-grid--3 reveal">
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
           </div>
-          <h3 class="pillar-title">Networking</h3>
-          <p class="pillar-desc">
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Networking</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Meet professionals and entrepreneurs from Arya Samaj communities across North America. A Professional Forum session was held at the 35th Arya Mahasammelan in 2025.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-icon-box icon-box--innovation" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
           </div>
-          <h3 class="pillar-title">Entrepreneurship</h3>
-          <p class="pillar-desc">
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Entrepreneurship</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Conversations around building businesses and careers guided by Dharma, honesty, and service.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-icon-box icon-box--mentorship" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        <div class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">03</div>
           </div>
-          <h3 class="pillar-title">Mentorship &amp; Giving Back</h3>
-          <p class="pillar-desc">
+          <div class="apsa-card__rule"></div>
+          <div class="apsa-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3 class="apsa-card__title">Mentorship &amp; Giving Back</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Experienced professionals sharing guidance with students and early-career members of the community.
           </p>
         </div>
@@ -1643,19 +856,21 @@
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 2: CTA
        ═══════════════════════════════════════════════════════════ -->
-  <section class="apn-section apn-section--alt" id="register">
+  <section class="vedic-banner" id="register">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
     <div class="container">
-      <div class="register-card-wrap">
-        <div class="register-form-card" style="text-align:center">
-          <div class="reg-head-block">
-            <h2 class="reg-title">Join the Conversation</h2>
-            <p class="reg-lead">
-              To express interest in the Arya Professional Network or learn about future Professional Forum sessions, email APSA directly.
-            </p>
-          </div>
-          <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem">
-            <a href="mailto:info@aryasamaj.com" class="btn-apn-primary">Email info@aryasamaj.com</a>
-            <a href="events.html" class="btn btn-outline">View Events &amp; Mahasammelan</a>
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">Professional Forum</div>
+          <h2 class="vedic-banner__title">Join the Conversation</h2>
+          <p class="vedic-banner__text">
+            To express interest in the Arya Professional Network or learn about future Professional Forum sessions, email APSA directly.
+          </p>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="mailto:info@aryasamaj.com" class="btn btn-primary btn-lg">Email info@aryasamaj.com &rarr;</a>
+            <a href="events.html" class="btn btn-white btn-lg">View Events &amp; Mahasammelan</a>
           </div>
         </div>
       </div>

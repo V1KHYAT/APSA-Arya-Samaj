@@ -6,699 +6,9 @@
   <title>Vedic Sanskriti Schools (VSS &amp; VSS Global) — APSA</title>
   <meta name="description" content="Vedic Sanskriti Schools (VSS & VSS Global) by APSA — Nurturing K-12 children to be proud, confident ambassadors of Vedic Dharma." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── VSS Custom Styles ── */
-    :root {
-      --vss-bg: #f9f5ee;
-      --vss-card-bg: #fdfbf7;
-      --vss-border: #ebdcd0;
-      --vss-terracotta: #c45b28;
-      --vss-gold: #ba6d32;
-      --vss-navy: #14233c;
-      --vss-navy-light: #1f3659;
-      --vss-charcoal: #384252;
-    }
-
-    body {
-      background-color: var(--vss-bg);
-    }
-
-    /* ── Hero Header ── */
-    .vss-hero-section {
-      background: #faf6f0;
-      padding: 3.5rem 0 3.5rem;
-      border-bottom: 1px solid var(--vss-border);
-      position: relative;
-    }
-
-    .vss-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: #717d8e;
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .vss-breadcrumb a {
-      color: var(--vss-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .vss-breadcrumb a:hover {
-      color: var(--vss-terracotta);
-    }
-    .vss-breadcrumb .active-hindi {
-      color: var(--vss-terracotta);
-      font-weight: 600;
-    }
-    .vss-breadcrumb .sep {
-      color: #a0aec0;
-    }
-
-    .vss-tagline {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--vss-terracotta);
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .vss-tagline .tag-pipe {
-      font-size: 1.15rem;
-      font-weight: 400;
-      opacity: 0.85;
-    }
-    .vss-tagline .tag-hindi {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.05em;
-      font-size: 1.05rem;
-    }
-    .vss-tagline .tag-dot {
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-
-    .vss-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.3rem, 5vw, 3.6rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--vss-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-    .vss-main-title .vss-sub-abbr {
-      font-size: 0.75em;
-      color: var(--vss-terracotta);
-      font-weight: 400;
-    }
-
-    .vss-title-line {
-      width: 54px;
-      height: 2px;
-      background: var(--vss-terracotta);
-      margin-bottom: 1.25rem;
-      border-radius: 2px;
-    }
-
-    .vss-subtitle {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 400;
-      color: var(--vss-gold);
-      margin-bottom: 2.25rem;
-      line-height: 1.4;
-      text-wrap: balance;
-    }
-
-    .vss-hero-card {
-      background: #fdfaf6;
-      border: 1px solid var(--vss-border);
-      border-radius: 18px;
-      padding: 2.25rem 2.5rem;
-      max-width: 860px;
-      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-      position: relative;
-    }
-
-    .vss-quote-box {
-      background: #faf3e8;
-      border-left: 4px solid var(--vss-terracotta);
-      border-radius: 0 10px 10px 0;
-      padding: 1.25rem 1.5rem;
-    }
-    .vss-quote-box__label {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--vss-terracotta);
-      margin-bottom: 0.4rem;
-    }
-    .vss-quote-box__text {
-      font-family: var(--ff-heading);
-      font-size: 1.12rem;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.55;
-      margin: 0;
-      text-wrap: pretty;
-      font-style: italic;
-    }
-
-    .vss-mission-block h3 {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 500;
-      color: var(--vss-navy);
-      margin: 0 0 0.6rem;
-    }
-    .vss-mission-block p {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: #4a5568;
-      margin: 0 0 0.85rem;
-      text-wrap: pretty;
-    }
-    .vss-mission-block p:last-child {
-      margin-bottom: 0;
-    }
-
-    .vss-badges-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 0.5rem;
-    }
-    .vss-badge-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: #ffffff;
-      border: 1px solid var(--vss-border);
-      border-radius: 999px;
-      padding: 0.4rem 1rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--vss-navy);
-    }
-
-    /* ── Content Sections Layout ── */
-    .vss-body-section {
-      padding: 4.5rem 0 6rem;
-      background: var(--vss-bg);
-    }
-    .vss-container {
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .section-header-block {
-      margin-bottom: 2.5rem;
-    }
-    .section-header-block__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--vss-terracotta);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-    .section-header-block__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.8rem, 3.5vw, 2.3rem);
-      font-weight: 500;
-      color: var(--vss-navy);
-      line-height: 1.25;
-      margin: 0 0 0.5rem;
-      text-wrap: balance;
-    }
-    .section-header-block__desc {
-      color: #64748b;
-      font-size: 1.02rem;
-      max-width: 720px;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── 1. Objectives & Curriculum (2-Column Grid) ── */
-    .obj-curr-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.35fr;
-      gap: 2.25rem;
-      margin-bottom: 5.5rem;
-      align-items: stretch;
-    }
-
-    .obj-card {
-      background: #ffffff;
-      border: 1px solid var(--vss-border);
-      border-radius: 20px;
-      padding: 2.5rem 2.25rem;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-    }
-    .obj-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--vss-terracotta) 0%, var(--vss-gold) 100%);
-    }
-
-    .obj-card__tag {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--vss-terracotta);
-      margin-bottom: 0.5rem;
-    }
-    .obj-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.6rem;
-      font-weight: 500;
-      color: var(--vss-navy);
-      margin: 0 0 1rem;
-      line-height: 1.25;
-    }
-    .obj-card__lead {
-      font-size: 1.05rem;
-      line-height: 1.75;
-      color: #384252;
-      margin-bottom: 1.75rem;
-      text-wrap: pretty;
-    }
-    .obj-features-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-    .obj-features-list li {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-size: 0.95rem;
-      color: #4a5568;
-    }
-    .obj-features-list li svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--vss-terracotta);
-      fill: none;
-      stroke-width: 2.2;
-      flex-shrink: 0;
-    }
-
-    .curr-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .curr-card {
-      background: var(--vss-card-bg);
-      border: 1px solid var(--vss-border);
-      border-radius: 16px;
-      padding: 1.5rem 1.75rem;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
-      display: flex;
-      align-items: flex-start;
-      gap: 1.25rem;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .curr-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
-      border-color: rgba(196, 91, 40, 0.4);
-    }
-    .curr-card__icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: #faf3e8;
-      border: 1px solid rgba(196, 91, 40, 0.2);
-      font-size: 1.4rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .curr-card__content h4 {
-      font-family: var(--ff-heading);
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: var(--vss-navy);
-      margin: 0 0 0.35rem;
-    }
-    .curr-card__content p {
-      font-size: 0.95rem;
-      line-height: 1.6;
-      color: #64748b;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── 2. Why VSS? (5 Pillars of Growth) ── */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 1.5rem;
-      margin-bottom: 5.5rem;
-    }
-    .pillar-box {
-      background: #ffffff;
-      border: 1px solid var(--vss-border);
-      border-radius: 18px;
-      padding: 2rem 1.75rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      position: relative;
-    }
-    .pillar-box:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
-      border-color: rgba(196, 91, 40, 0.4);
-    }
-
-    /* Row 1: 3 cards (2 cols each) */
-    .pillar-box:nth-child(1) { grid-column: 1 / 3; }
-    .pillar-box:nth-child(2) { grid-column: 3 / 5; }
-    .pillar-box:nth-child(3) { grid-column: 5 / 7; }
-
-    /* Row 2: 2 cards centered (2 cols each, offset by 1 col) */
-    .pillar-box:nth-child(4) { grid-column: 2 / 4; }
-    .pillar-box:nth-child(5) { grid-column: 4 / 6; }
-
-    .pillar-box__num {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--vss-terracotta);
-      margin-bottom: 0.5rem;
-    }
-    .pillar-box__icon-wrap {
-      width: 50px;
-      height: 50px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      margin-bottom: 1.25rem;
-    }
-    .pillar-box__title {
-      font-family: var(--ff-heading);
-      font-size: 1.28rem;
-      font-weight: 500;
-      color: var(--vss-navy);
-      margin: 0 0 0.65rem;
-      line-height: 1.3;
-    }
-    .pillar-box__desc {
-      font-size: 0.95rem;
-      line-height: 1.65;
-      color: #4a5568;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    /* ── 3. VSS Global & Local Chapters Dual CTA ── */
-    .global-cta-section {
-      background: linear-gradient(145deg, #14233c 0%, #1e3557 100%);
-      border-radius: 24px;
-      padding: 4rem 3.5rem;
-      color: #ffffff;
-      margin-bottom: 5.5rem;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 16px 40px rgba(20, 35, 60, 0.2);
-    }
-    .global-cta-section::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 85% 15%, rgba(224, 109, 59, 0.22), transparent 45%),
-                  radial-gradient(circle at 15% 85%, rgba(186, 109, 50, 0.16), transparent 40%);
-      pointer-events: none;
-    }
-
-    .global-cta-header {
-      text-align: center;
-      max-width: 740px;
-      margin: 0 auto 3rem;
-      position: relative;
-      z-index: 2;
-    }
-    .global-cta-header__tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(224, 109, 59, 0.2);
-      border: 1px solid rgba(224, 109, 59, 0.45);
-      color: #f7a97b;
-      padding: 0.35rem 1rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-    .global-cta-header__title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 4.5vw, 2.7rem);
-      font-weight: 400;
-      color: #ffffff;
-      margin-bottom: 1rem;
-      letter-spacing: -0.01em;
-      text-wrap: balance;
-    }
-    .global-cta-header__desc {
-      font-size: 1.05rem;
-      color: rgba(255, 255, 255, 0.88);
-      line-height: 1.75;
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    .dual-cta-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      position: relative;
-      z-index: 2;
-    }
-    .dual-cta-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 18px;
-      padding: 2.5rem 2.25rem;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
-    }
-    .dual-cta-card:hover {
-      transform: translateY(-3px);
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(247, 169, 123, 0.5);
-    }
-    .dual-cta-card__top {
-      margin-bottom: 2rem;
-    }
-    .dual-cta-card__tag {
-      font-size: 0.78rem;
-      color: #f7a97b;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 0.5rem;
-    }
-    .dual-cta-card__title {
-      font-family: var(--ff-heading);
-      font-size: 1.55rem;
-      font-weight: 500;
-      color: #ffffff;
-      margin: 0 0 1rem;
-      line-height: 1.25;
-    }
-    .dual-cta-card__desc {
-      font-size: 1rem;
-      line-height: 1.7;
-      color: rgba(255, 255, 255, 0.88);
-      margin: 0;
-      text-wrap: pretty;
-    }
-
-    .btn-vss-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: var(--vss-terracotta);
-      color: #ffffff;
-      padding: 0.95rem 1.75rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 4px 14px rgba(196, 91, 40, 0.3);
-      text-align: center;
-      width: 100%;
-    }
-    .btn-vss-primary:hover {
-      background: #a94b1f;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(196, 91, 40, 0.4);
-    }
-    .btn-vss-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: transparent;
-      color: #ffffff;
-      border: 1.5px solid rgba(255, 255, 255, 0.4);
-      padding: 0.95rem 1.75rem;
-      min-height: 52px;
-      border-radius: 10px;
-      font-family: var(--ff-heading);
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-      text-align: center;
-      width: 100%;
-    }
-    .btn-vss-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    /* ── 4. Contact Our VSS Directors Grid ── */
-    .directors-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.75rem;
-      margin-bottom: 2rem;
-    }
-    .director-card {
-      background: #ffffff;
-      border: 1px solid var(--vss-border);
-      border-radius: 18px;
-      padding: 2rem 1.75rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
-      display: flex;
-      align-items: flex-start;
-      gap: 1.25rem;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .director-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.05);
-      border-color: rgba(196, 91, 40, 0.4);
-    }
-    .director-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      background: #faf3e8;
-      border: 1px solid rgba(196, 91, 40, 0.25);
-      color: var(--vss-terracotta);
-      font-family: var(--ff-heading);
-      font-size: 1.2rem;
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .director-info {
-      flex-grow: 1;
-    }
-    .director-info__title {
-      font-family: var(--ff-heading);
-      font-size: 1.25rem;
-      font-weight: 500;
-      color: var(--vss-navy);
-      margin: 0 0 0.25rem;
-    }
-    .director-info__role {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--vss-terracotta);
-      margin-bottom: 0.75rem;
-    }
-    .director-contact-links {
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-      font-size: 0.9rem;
-    }
-    .director-contact-links a {
-      color: #4a5568;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      transition: color 0.2s ease;
-      word-break: break-all;
-    }
-    .director-contact-links a:hover {
-      color: var(--vss-terracotta);
-    }
-    .director-contact-links svg {
-      width: 15px;
-      height: 15px;
-      stroke: var(--vss-terracotta);
-      fill: none;
-      stroke-width: 2;
-      flex-shrink: 0;
-    }
-
-    @media (max-width: 992px) {
-      .obj-curr-grid {
-        grid-template-columns: 1fr;
-      }
-      .pillars-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .pillar-box:nth-child(1) { grid-column: auto; }
-      .pillar-box:nth-child(2) { grid-column: auto; }
-      .pillar-box:nth-child(3) { grid-column: auto; }
-      .pillar-box:nth-child(4) { grid-column: auto; }
-      .pillar-box:nth-child(5) { grid-column: 1 / -1; }
-      .dual-cta-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .pillars-grid {
-        grid-template-columns: 1fr;
-      }
-      .pillar-box:nth-child(5) { grid-column: auto; }
-      .global-cta-section {
-        padding: 3rem 1.75rem;
-      }
-      .vss-hero-card {
-        padding: 2rem 1.5rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1439,233 +749,242 @@
 
 
 <!-- ── HERO SECTION ── -->
-<header class="vss-hero-section">
+<header class="prog-hero">
   <div class="container">
-    
-    <nav class="vss-breadcrumb" aria-label="Breadcrumb">
+    <nav class="prog-breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">Home</a>
       <span class="sep">/</span>
       <a href="programs.html">Programs</a>
       <span class="sep">/</span>
-      <span class="active-hindi">Vedic Sanskriti Schools</span>
+      <span class="active-crumb">Vedic Sanskriti Schools</span>
     </nav>
 
-    <div class="vss-tagline">
+    <div class="prog-tagline">
       <span class="tag-pipe">|</span>
       <span class="tag-hindi">वैदिक संस्कृति स्कूल</span>
       <span class="tag-dot">•</span>
       <span>EDUCATION &amp; YOUTH</span>
     </div>
 
-    <h1 class="vss-main-title">
-      Vedic Sanskriti Schools <span class="vss-sub-abbr">(VSS &amp; VSS Global)</span>
+    <h1 class="prog-main-title">
+      Vedic Sanskriti Schools <span class="prog-main-abbr">(VSS &amp; VSS Global)</span>
     </h1>
-    <div class="vss-title-line"></div>
-    <p class="vss-subtitle">Sunday school education in Vedic Dharma for children and youth, ages 4 to 18.</p>
+    <div class="prog-title-rule"></div>
+    <p class="prog-subtitle">Sunday school education in Vedic Dharma for children and youth, ages 4 to 18.</p>
 
-    <div class="vss-hero-card">
-      <div class="vss-mission-block">
-        <h3>About VSS</h3>
-        <p>
-          <strong>Vedic Sanskriti School (VSS)</strong> is the Sunday school programme run by member Arya Samajs. It teaches Vedic Dharma, Sanskrit, Hindi, moral values, and the Ten Principles of Arya Samaj to children and youth aged <strong>4 to 18</strong>, in person at local Samajs and online.
-        </p>
-        <p>
-          <strong>Houston model:</strong> Arya Samaj Greater Houston’s VSS was recognised as the model Sunday school, with 26+ years running by 2019 and 8 volumes of <em>Naitik Shiksha</em> books produced with Arya Samaj Chennai.
-        </p>
-        <p>
-          <strong>Known locations:</strong> Houston, Atlanta, Chicago, New Jersey, Seattle, and online through VSS Global.
-        </p>
-      </div>
+    <div class="prog-intro-card">
+      <h3>About VSS</h3>
+      <p>
+        <strong>Vedic Sanskriti School (VSS)</strong> is the Sunday school programme run by member Arya Samajs. It teaches Vedic Dharma, Sanskrit, Hindi, moral values, and the Ten Principles of Arya Samaj to children and youth aged <strong>4 to 18</strong>, in person at local Samajs and online.
+      </p>
+      <p>
+        <strong>Houston model:</strong> Arya Samaj Greater Houston’s VSS was recognised as the model Sunday school, with 26+ years running by 2019 and 8 volumes of <em>Naitik Shiksha</em> books produced with Arya Samaj Chennai.
+      </p>
+      <p>
+        <strong>Known locations:</strong> Houston, Atlanta, Chicago, New Jersey, Seattle, and online through VSS Global.
+      </p>
 
-      <div class="vss-badges-row">
-        <span class="vss-badge-chip">Ages 4 to 18</span>
-        <span class="vss-badge-chip">In-Person &amp; Online</span>
-        <span class="vss-badge-chip">150 Years of Arya Samaj (est. 1875)</span>
+      <div class="prog-chips">
+        <span class="prog-chip">Ages 4 to 18</span>
+        <span class="prog-chip">In-Person &amp; Online</span>
+        <span class="prog-chip">150 Years of Arya Samaj (est. 1875)</span>
       </div>
     </div>
-
   </div>
 </header>
 
 <!-- ── MAIN BODY CONTENT ── -->
-<main class="vss-body-section">
-  <div class="container vss-container">
+<main>
 
-    <!-- ── SECTION 2: WHAT CHILDREN LEARN ── -->
-    <section class="section-block" aria-labelledby="pillars-heading">
-      
-      <div class="section-header-block" style="text-align: center; max-width: 680px; margin: 0 auto 3.5rem;">
-        <div class="section-header-block__tag">
-          <span>| पाठ्यक्रम</span>
-          <span>•</span>
-          <span>CURRICULUM</span>
+  <!-- ── SECTION 2: WHAT CHILDREN LEARN ── -->
+  <section class="prog-section prog-section--white" aria-labelledby="pillars-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          पाठ्यक्रम • CURRICULUM
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
-        <h2 id="pillars-heading" class="section-header-block__title">What Children Learn</h2>
-        <p class="section-header-block__desc">
+        <h2 id="pillars-heading" class="prog-sec-title">What Children Learn</h2>
+        <p class="prog-sec-desc">
           Core subjects taught across participating VSS Sunday schools (exact schedules and curricula vary by chapter).
         </p>
       </div>
 
-      <div class="pillars-grid">
-        
-        <article class="pillar-box">
-          <div class="pillar-box__num">01</div>
-          <div class="pillar-box__icon-wrap" style="background: rgba(196, 91, 40, 0.12); color: var(--vss-terracotta);">
-            ओ३म्
+      <div class="apsa-grid apsa-grid--5 reveal">
+        <article class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
+            <span class="apsa-card__badge">ओ३म्</span>
           </div>
-          <h3 class="pillar-box__title">Vedic Dharma</h3>
-          <p class="pillar-box__desc">
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Vedic Dharma</h3>
+          <p class="apsa-card__desc">
             Foundational teachings of Vedic Dharma, simple mantras, and basic Yajnya / Havan practice.
           </p>
         </article>
 
-        <article class="pillar-box">
-          <div class="pillar-box__num">02</div>
-          <div class="pillar-box__icon-wrap" style="background: rgba(186, 109, 50, 0.12); color: var(--vss-gold);">
-            अ
+        <article class="apsa-card apsa-card--offwhite apsa-card--flourish">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
+            <span class="apsa-card__badge">अ · संस्कृत</span>
           </div>
-          <h3 class="pillar-box__title">Sanskrit &amp; Hindi</h3>
-          <p class="pillar-box__desc">
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Sanskrit &amp; Hindi</h3>
+          <p class="apsa-card__desc">
             Conversational Hindi and introductory Sanskrit to help students read and recite mantras.
           </p>
         </article>
 
-        <article class="pillar-box">
-          <div class="pillar-box__num">03</div>
-          <div class="pillar-box__icon-wrap" style="background: rgba(20, 35, 60, 0.1); color: var(--vss-navy);">
-            📖
+        <article class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">03</div>
+            <span class="apsa-card__badge">Ethics</span>
           </div>
-          <h3 class="pillar-box__title">Naitik Shiksha</h3>
-          <p class="pillar-box__desc">
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Naitik Shiksha</h3>
+          <p class="apsa-card__desc">
             Moral and ethical education, drawing on the 8-volume <em>Naitik Shiksha</em> series produced by Arya Samaj Greater Houston and Arya Samaj Chennai.
           </p>
         </article>
 
-        <article class="pillar-box">
-          <div class="pillar-box__num">04</div>
-          <div class="pillar-box__icon-wrap" style="background: rgba(196, 91, 40, 0.12); color: var(--vss-terracotta);">
-            १०
+        <article class="apsa-card apsa-card--lightblue apsa-card--flourish">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">04</div>
+            <span class="apsa-card__badge">१० नियम</span>
           </div>
-          <h3 class="pillar-box__title">Ten Principles</h3>
-          <p class="pillar-box__desc">
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Ten Principles</h3>
+          <p class="apsa-card__desc">
             The Ten Niyams of Arya Samaj and how they apply to everyday decisions.
           </p>
         </article>
 
-        <article class="pillar-box">
-          <div class="pillar-box__num">05</div>
-          <div class="pillar-box__icon-wrap" style="background: rgba(186, 109, 50, 0.12); color: var(--vss-gold);">
-            ⚖️
+        <article class="apsa-card apsa-card--beige apsa-card--flourish">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">05</div>
+            <span class="apsa-card__badge">Sanskaar</span>
           </div>
-          <h3 class="pillar-box__title">Character</h3>
-          <p class="pillar-box__desc">
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Character</h3>
+          <p class="apsa-card__desc">
             Honesty, self-discipline, respect, and practical habits for daily life.
           </p>
         </article>
-
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 3: VSS GLOBAL ONLINE ── -->
-    <section class="global-cta-section" aria-labelledby="global-heading">
-      
-      <div class="global-cta-header">
-        <div class="global-cta-header__tag">
-          <span>| वैश्विक शिक्षा</span>
-          <span>•</span>
-          <span>ONLINE OPEN SCHOOLING</span>
+  <!-- ── SECTION 3: VSS GLOBAL ONLINE ── -->
+  <section class="prog-section prog-section--waves" aria-labelledby="global-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          वैश्विक शिक्षा • ONLINE OPEN SCHOOLING
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
-        <h2 id="global-heading" class="global-cta-header__title">VSS Global (Online)</h2>
-        <p class="global-cta-header__desc">
+        <h2 id="global-heading" class="prog-sec-title">VSS Global (Online)</h2>
+        <p class="prog-sec-desc">
           Run by DAV Chennai, with APSA as a supporting institution. Open to learners online where a local Sunday school may not be available.
         </p>
       </div>
 
-      <div class="dual-cta-grid">
-        <div class="dual-cta-card">
-          <div class="dual-cta-card__top">
-            <div class="dual-cta-card__tag">Programme Structure</div>
-            <h3 class="dual-cta-card__title">Subjects, Format &amp; Certification</h3>
-            <p class="dual-cta-card__desc">
-              <strong>6 subjects</strong> at <strong>2 levels</strong> (Level I and Level II). Each subject runs for <strong>6–8 one-hour sessions</strong>. Students receive subject certificates after an exam held at a local Arya Samaj centre.
-            </p>
+      <div class="ms-split-grid reveal">
+        <div class="ms-panel ms-panel--light">
+          <div class="ms-panel__tag">Programme Structure</div>
+          <h3 class="ms-panel__title">Subjects, Format &amp; Certification</h3>
+          <div class="ms-panel__bar"></div>
+          <p class="ms-panel__text">
+            <strong>6 subjects</strong> at <strong>2 levels</strong> (Level I and Level II). Each subject runs for <strong>6–8 one-hour sessions</strong>. Students receive subject certificates after an exam held at a local Arya Samaj centre.
+          </p>
+          <div class="ms-panel__actions">
+            <a href="https://vss.davchennai.org/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Visit vss.davchennai.org <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <a href="https://vss.davchennai.org/" target="_blank" rel="noopener noreferrer" class="btn-vss-primary">
-            Visit vss.davchennai.org
-            <span aria-hidden="true">↗</span>
-          </a>
         </div>
 
-        <div class="dual-cta-card">
-          <div class="dual-cta-card__top">
-            <div class="dual-cta-card__tag">Fee &amp; Contact (External)</div>
-            <h3 class="dual-cta-card__title">Enrolment Details</h3>
-            <p class="dual-cta-card__desc">
-              <strong>Fee:</strong> Rs. 100 per subject.<br />
-              <strong>External programme contact:</strong> <a href="mailto:vss@davchennai.org" style="color:var(--vss-terracotta); font-weight:600">vss@davchennai.org</a><br />
-              Visit the official VSS Global site for current intake dates and syllabus details.
-            </p>
+        <div class="ms-panel ms-panel--saffron">
+          <div class="ms-panel__tag">Fee &amp; Contact (External)</div>
+          <h3 class="ms-panel__title">Enrolment Details</h3>
+          <div class="ms-panel__bar"></div>
+          <p class="ms-panel__text">
+            Visit the official VSS Global site for current intake dates and syllabus details.
+          </p>
+          <div class="ms-panel__divider"><div class="ms-panel__divider-dot"></div></div>
+          <ul class="ms-panel__info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+              <span><strong>Fee:</strong> Rs. 100 per subject</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span><strong>External programme contact:</strong> <a href="mailto:vss@davchennai.org" style="color:#ffffff; text-decoration:underline;">vss@davchennai.org</a></span>
+            </li>
+          </ul>
+          <div class="ms-panel__actions">
+            <a href="https://vss.davchennai.org/" target="_blank" rel="noopener noreferrer" class="btn btn-white" style="color:var(--prog-saffron);">
+              External Site: DAV Chennai VSS <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <a href="https://vss.davchennai.org/" target="_blank" rel="noopener noreferrer" class="btn-vss-outline">
-            External Site: DAV Chennai VSS
-            <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </div>
+    </div>
+  </section>
 
-    </section>
-
-    <!-- ── SECTION 4: JOIN / FIND A CHAPTER CTA ── -->
-    <section class="section-block" id="vss-contact-section" aria-labelledby="join-heading">
-      
-      <div class="section-header-block">
-        <div class="section-header-block__tag">
-          <span>| जुड़ें</span>
-          <span>•</span>
-          <span>GET STARTED</span>
+  <!-- ── SECTION 4: JOIN / FIND A CHAPTER CTA ── -->
+  <section class="prog-section prog-section--white" id="vss-contact-section" aria-labelledby="join-heading">
+    <div class="container">
+      <div class="prog-sec-header reveal">
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          जुड़ें • GET STARTED
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
         </div>
-        <h2 id="join-heading" class="section-header-block__title">Find a Chapter or Ask APSA</h2>
-        <p class="section-header-block__desc">
+        <h2 id="join-heading" class="prog-sec-title">Find a Chapter or Ask APSA</h2>
+        <p class="prog-sec-desc">
           Class schedules, local fees, and enrolment are handled by each member Arya Samaj.
         </p>
       </div>
 
-      <div class="dual-cta-grid">
-        <div class="dual-cta-card">
-          <div class="dual-cta-card__top">
-            <div class="dual-cta-card__tag">In-Person Classes</div>
-            <h3 class="dual-cta-card__title">Find a Chapter</h3>
-            <p class="dual-cta-card__desc">
-              VSS is known to run in <strong>Houston, Atlanta, Chicago, New Jersey, and Seattle</strong>, as well as online. Browse the affiliated directory to contact a Samaj near you.
-            </p>
+      <div class="apsa-grid apsa-grid--2 reveal">
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">01</div>
+            <span class="apsa-card__badge">In-Person Classes</span>
           </div>
-          <a href="directory.html" class="btn-vss-primary">
-            Find a Chapter
-            <span aria-hidden="true">→</span>
-          </a>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Find a Chapter</h3>
+          <p class="apsa-card__desc">
+            VSS is known to run in <strong>Houston, Atlanta, Chicago, New Jersey, and Seattle</strong>, as well as online. Browse the affiliated directory to contact a Samaj near you.
+          </p>
+          <div class="apsa-card__footer">
+            <a href="directory.html" class="btn btn-white" style="color:var(--prog-terracotta);">Find a Chapter &rarr;</a>
+          </div>
         </div>
 
-        <div class="dual-cta-card">
-          <div class="dual-cta-card__top">
-            <div class="dual-cta-card__tag">Questions &amp; Guidance</div>
-            <h3 class="dual-cta-card__title">Ask APSA</h3>
-            <p class="dual-cta-card__desc">
-              Have questions about VSS or starting a Sunday school at your local Samaj? Reach APSA directly:<br />
-              <strong>Email:</strong> <a href="mailto:info@aryasamaj.com" style="color:var(--vss-terracotta); font-weight:600">info@aryasamaj.com</a><br />
-              <strong>Phone:</strong> <a href="tel:+13477702792" style="color:var(--vss-terracotta); font-weight:600">(347) 770-2792</a>
-            </p>
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top">
+            <div class="apsa-card__num">02</div>
+            <span class="apsa-card__badge">Questions &amp; Guidance</span>
           </div>
-          <a href="mailto:info@aryasamaj.com?subject=VSS%20Inquiry" class="btn-vss-outline">
-            Email info@aryasamaj.com
-            <span aria-hidden="true">→</span>
-          </a>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Ask APSA</h3>
+          <p class="apsa-card__desc">
+            Have questions about VSS or starting a Sunday school at your local Samaj? Reach APSA directly:<br />
+            <strong>Email:</strong> <a href="mailto:info@aryasamaj.com" style="color:var(--prog-terracotta); font-weight:600;">info@aryasamaj.com</a><br />
+            <strong>Phone:</strong> <a href="tel:+13477702792" style="color:var(--prog-terracotta); font-weight:600;">(347) 770-2792</a>
+          </p>
+          <div class="apsa-card__footer">
+            <a href="mailto:info@aryasamaj.com?subject=VSS%20Inquiry" class="btn btn-primary">Email info@aryasamaj.com &rarr;</a>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-    </section>
-
-  </div>
 </main>
 
 <!-- FOOTER -->

@@ -6,922 +6,9 @@
   <title>Natural Disaster Relief — Seva &amp; Aid for Communities in Need — APSA</title>
   <meta name="description" content="United with the greater Arya Samaj community in North America, APSA has answered the call of service when most needed, supporting relief efforts in India, the United States, and beyond." />
   <link rel="stylesheet" href="css/style.css?v=8" />
-  <style>
-    /* ── Disaster Relief & Seva Custom Palette & Architecture ── */
-    :root {
-      --relief-bg: #fbfbfd;
-      --relief-surface: #ffffff;
-      --relief-card-bg: #ffffff;
-      --relief-border: #e6ecf2;
-      --relief-border-subtle: #cbd5e1;
-      
-      /* Warm Saffron & Terracotta Accents */
-      --relief-saffron: #d97706;
-      --relief-saffron-dark: #b45309;
-      --relief-saffron-light: #fef3c7;
-      --relief-saffron-tint: #fffbeb;
-      --relief-terracotta: #c25e2a;
-      --relief-terracotta-dark: #a14518;
-      
-      /* Compassionate & Trust Neutrals */
-      --relief-navy: #14233c;
-      --relief-navy-dark: #0c1626;
-      --relief-navy-light: #1f3659;
-      --relief-charcoal: #334155;
-      --relief-slate: #475569;
-      --relief-muted: #64748b;
-      --relief-sage: #0d9488;
-    }
-
-    body {
-      background-color: var(--relief-bg);
-      color: var(--relief-charcoal);
-    }
-
-    /* ── Hero Section ── */
-    .relief-hero {
-      background: linear-gradient(180deg, #fdf8f4 0%, #fbfbfd 100%);
-      padding: 3.5rem 0 4.25rem;
-      border-bottom: 1px solid var(--relief-border);
-      position: relative;
-    }
-
-    .relief-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.92rem;
-      color: var(--relief-muted);
-      margin-bottom: 2rem;
-      font-weight: 500;
-    }
-    .relief-breadcrumb a {
-      color: var(--relief-navy);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .relief-breadcrumb a:hover {
-      color: var(--relief-saffron);
-    }
-    .relief-breadcrumb .active-link {
-      color: var(--relief-terracotta);
-      font-weight: 600;
-    }
-    .relief-breadcrumb .sep {
-      color: var(--relief-border-subtle);
-    }
-
-    .relief-hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .relief-tagline {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      color: var(--relief-terracotta);
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .relief-tagline .tag-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      background: var(--relief-saffron-tint);
-      color: var(--relief-saffron-dark);
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      border: 1px solid rgba(217, 119, 6, 0.25);
-    }
-    .relief-tagline .tag-pipe {
-      color: var(--relief-border-subtle);
-    }
-    .relief-tagline .tag-sanskrit {
-      font-family: var(--ff-heading);
-      letter-spacing: 0.04em;
-      font-size: 0.98rem;
-      color: var(--relief-terracotta);
-      text-transform: none;
-    }
-
-    .relief-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--relief-navy);
-      margin: 0 0 1rem;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
-    }
-
-    .relief-title-line {
-      width: 56px;
-      height: 2px;
-      background: var(--relief-terracotta);
-      margin-bottom: 1.25rem;
-    }
-
-    .relief-subtitle {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--relief-saffron-dark);
-      margin-bottom: 1.75rem;
-      line-height: 1.4;
-    }
-
-    /* 6th Principle Quote Box */
-    .principle-quote-box {
-      background: #ffffff;
-      border-left: 4px solid var(--relief-terracotta);
-      border-radius: 0 12px 12px 0;
-      padding: 1.25rem 1.6rem;
-      margin-bottom: 1.75rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
-      border-top: 1px solid var(--relief-border);
-      border-right: 1px solid var(--relief-border);
-      border-bottom: 1px solid var(--relief-border);
-    }
-    .principle-quote-tag {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--relief-terracotta);
-      margin-bottom: 0.4rem;
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .principle-quote-text {
-      font-family: var(--ff-heading);
-      font-size: 1.12rem;
-      line-height: 1.55;
-      color: var(--relief-navy);
-      margin: 0;
-      font-style: italic;
-    }
-
-    .relief-intro-text {
-      font-size: 1.05rem;
-      line-height: 1.75;
-      color: var(--relief-charcoal);
-      margin-bottom: 2rem;
-      text-wrap: pretty;
-    }
-
-    /* Trust Pill Badges */
-    .relief-trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .trust-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      padding: 0.55rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--relief-border);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--relief-navy);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
-    }
-    .trust-pill svg {
-      color: var(--relief-terracotta);
-      flex-shrink: 0;
-    }
-
-    /* Hero Media Visual */
-    .relief-hero-media-wrap {
-      position: relative;
-    }
-    .relief-hero-card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid rgba(226, 232, 240, 0.9);
-      box-shadow: 0 20px 45px -15px rgba(20, 35, 60, 0.12), 0 8px 16px -6px rgba(20, 35, 60, 0.04);
-      position: relative;
-    }
-    .relief-hero-img {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .relief-hero-caption {
-      margin-top: 0.85rem;
-      padding: 0.9rem 1.15rem;
-      background: linear-gradient(135deg, #fffcf8 0%, #fbf4ea 100%);
-      border-radius: 12px;
-      border: 1px solid #fae8d4;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .hero-caption-left {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .hero-caption-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: var(--relief-terracotta);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 10px rgba(194, 94, 42, 0.3);
-    }
-    .hero-caption-badge svg {
-      width: 22px;
-      height: 22px;
-    }
-    .hero-caption-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--relief-navy);
-      line-height: 1.25;
-    }
-    .hero-caption-sub {
-      font-size: 0.78rem;
-      color: var(--relief-muted);
-      line-height: 1.2;
-    }
-    .hero-caption-status {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--relief-terracotta);
-      background: #ffffff;
-      border: 1px solid rgba(194, 94, 42, 0.25);
-      padding: 0.35rem 0.75rem;
-      border-radius: 9999px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      white-space: nowrap;
-    }
-
-    /* ── Content Sections Layout ── */
-    .relief-section {
-      padding: 5.5rem 0;
-    }
-    .relief-section--alt {
-      background: #f8fafc;
-      border-top: 1px solid var(--relief-border);
-      border-bottom: 1px solid var(--relief-border);
-    }
-    .relief-section--white {
-      background: #ffffff;
-      border-top: 1px solid var(--relief-border);
-      border-bottom: 1px solid var(--relief-border);
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 800px;
-      margin: 0 auto 3.75rem;
-    }
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--relief-terracotta);
-      margin-bottom: 0.75rem;
-    }
-    .section-heading-h2 {
-      font-family: var(--ff-heading);
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
-      font-weight: 400;
-      color: var(--relief-navy);
-      margin: 0 0 1rem;
-      line-height: 1.2;
-      text-wrap: balance;
-    }
-    .section-header-line {
-      width: 48px;
-      height: 2px;
-      background: var(--relief-terracotta);
-      margin: 0 auto 1.25rem;
-    }
-    .section-header-desc {
-      font-size: 1.05rem;
-      color: var(--relief-slate);
-      line-height: 1.65;
-      text-wrap: pretty;
-    }
-
-    /* ── Timeline / Historical Relief Grid ── */
-    .timeline-crises-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 1.75rem;
-    }
-
-    .crisis-card {
-      background: #ffffff;
-      border-radius: 16px;
-      border: 1px solid var(--relief-border);
-      padding: 2.25rem 2rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
-      overflow: hidden;
-    }
-    .crisis-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 32px -8px rgba(20, 35, 60, 0.1);
-      border-color: rgba(217, 119, 6, 0.4);
-    }
-    .crisis-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3.5px;
-      background: linear-gradient(90deg, var(--relief-terracotta) 0%, var(--relief-saffron) 100%);
-    }
-
-    .crisis-card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1.25rem;
-    }
-    .crisis-icon-wrap {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: var(--relief-saffron-tint);
-      color: var(--relief-terracotta);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(217, 119, 6, 0.2);
-      transition: all 0.2s ease;
-    }
-    .crisis-card:hover .crisis-icon-wrap {
-      background: var(--relief-terracotta);
-      color: #ffffff;
-      border-color: var(--relief-terracotta);
-    }
-    .crisis-icon-wrap svg {
-      width: 26px;
-      height: 26px;
-      stroke-width: 1.8;
-    }
-
-    .crisis-type-tag {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 0.35rem 0.8rem;
-      border-radius: 9999px;
-      background: #f1f5f9;
-      color: var(--relief-navy);
-      border: 1px solid #e2e8f0;
-    }
-
-    .crisis-title {
-      font-family: var(--ff-heading);
-      font-size: 1.35rem;
-      font-weight: 400;
-      color: var(--relief-navy);
-      margin: 0 0 0.85rem;
-      line-height: 1.3;
-    }
-
-    .crisis-desc {
-      font-size: 0.95rem;
-      color: var(--relief-slate);
-      line-height: 1.65;
-      margin-bottom: 1.5rem;
-      flex-grow: 1;
-    }
-
-    .crisis-impact-box {
-      background: #f8fafc;
-      border-radius: 8px;
-      padding: 0.85rem 1rem;
-      border-left: 3px solid var(--relief-terracotta);
-      font-size: 0.86rem;
-      color: var(--relief-charcoal);
-      line-height: 1.5;
-    }
-    .crisis-impact-box strong {
-      color: var(--relief-navy);
-    }
-
-    /* ── Jeevan Prabhat Highlight Section ── */
-    .jeevan-spotlight-card {
-      background: linear-gradient(135deg, #ffffff 0%, #fffcf8 60%, #fbf5eb 100%);
-      border: 1px solid #f2e2d0;
-      border-radius: 24px;
-      padding: 3.5rem 3.5rem;
-      box-shadow: 0 20px 50px -15px rgba(194, 94, 42, 0.12), 0 6px 20px rgba(0, 0, 0, 0.03);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .jeevan-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-
-    .jeevan-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      color: var(--relief-terracotta);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.4rem 0.95rem;
-      border-radius: 9999px;
-      border: 1px solid rgba(194, 94, 42, 0.25);
-      margin-bottom: 1.25rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
-    }
-
-    .jeevan-main-title {
-      font-family: var(--ff-heading);
-      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-      font-weight: 400;
-      color: var(--relief-navy);
-      line-height: 1.2;
-      margin: 0 0 1rem;
-      text-wrap: balance;
-    }
-
-    .jeevan-quote {
-      font-family: var(--ff-heading);
-      font-size: 1.18rem;
-      font-weight: 400;
-      color: var(--relief-terracotta);
-      font-style: italic;
-      margin-bottom: 1.25rem;
-      line-height: 1.45;
-    }
-
-    .jeevan-lead-text {
-      font-size: 1.02rem;
-      line-height: 1.7;
-      color: var(--relief-charcoal);
-      margin-bottom: 1.75rem;
-    }
-
-    /* Centers Detail Cards */
-    .jeevan-centers-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-      margin-bottom: 2rem;
-    }
-
-    .jeevan-center-item {
-      background: #ffffff;
-      border-radius: 12px;
-      border: 1px solid #ebdcd0;
-      padding: 1.25rem 1.5rem;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-      transition: border-color 0.2s ease;
-    }
-    .jeevan-center-item:hover {
-      border-color: var(--relief-terracotta);
-    }
-
-    .center-item-head {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      margin-bottom: 0.45rem;
-    }
-    .center-item-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 6px;
-      background: var(--relief-saffron-tint);
-      color: var(--relief-terracotta);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .center-item-icon svg {
-      width: 16px;
-      height: 16px;
-    }
-    .center-item-name {
-      font-family: var(--ff-heading);
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--relief-navy);
-      margin: 0;
-    }
-    .center-item-origin {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--relief-saffron-dark);
-      background: var(--relief-saffron-tint);
-      padding: 0.2rem 0.55rem;
-      border-radius: 4px;
-      margin-left: auto;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    .center-item-desc {
-      font-size: 0.92rem;
-      color: var(--relief-slate);
-      line-height: 1.55;
-      margin: 0;
-      padding-left: 2.4rem;
-    }
-
-    .jeevan-conclusion-text {
-      font-size: 0.96rem;
-      color: var(--relief-charcoal);
-      line-height: 1.65;
-      margin: 0;
-      padding-top: 1rem;
-      border-top: 1px dashed #ebdcd0;
-    }
-
-    /* Jeevan Media Side */
-    .jeevan-media-card {
-      position: relative;
-    }
-    .jeevan-photo-wrap {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 0.85rem;
-      border: 1px solid #ebdcd0;
-      box-shadow: 0 16px 36px -10px rgba(194, 94, 42, 0.15);
-    }
-    .jeevan-img {
-      width: 100%;
-      height: 440px;
-      object-fit: cover;
-      border-radius: 14px;
-      display: block;
-      border: 1px solid rgba(0, 0, 0, 0.05);
-    }
-    .jeevan-media-banner {
-      margin-top: 0.85rem;
-      padding: 0.95rem 1.25rem;
-      background: #ffffff;
-      border-radius: 12px;
-      border: 1px solid #ebdcd0;
-      display: flex;
-      align-items: center;
-      gap: 0.85rem;
-    }
-    .jeevan-banner-icon {
-      color: var(--relief-saffron-dark);
-      font-size: 1.35rem;
-      flex-shrink: 0;
-    }
-    .jeevan-banner-text {
-      font-size: 0.86rem;
-      color: var(--relief-charcoal);
-      line-height: 1.45;
-    }
-    .jeevan-banner-text strong {
-      color: var(--relief-navy);
-    }
-
-    /* ── How You Can Help (3 Actionable Cards) ── */
-    .help-cards-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-      align-items: stretch;
-    }
-
-    .help-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid var(--relief-border);
-      padding: 2.5rem 2.25rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .help-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 18px 38px -10px rgba(20, 35, 60, 0.1);
-    }
-
-    /* Primary Featured Card (Donate to Seva Fund) */
-    .help-card--featured {
-      background: linear-gradient(180deg, #ffffff 0%, #fffcf8 100%);
-      border: 2px solid var(--relief-saffron);
-      box-shadow: 0 12px 32px -8px rgba(217, 119, 6, 0.2);
-    }
-    .featured-tag {
-      position: absolute;
-      top: -14px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--relief-terracotta);
-      color: #ffffff;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.35rem 1rem;
-      border-radius: 9999px;
-      box-shadow: 0 3px 8px rgba(194, 94, 42, 0.3);
-      white-space: nowrap;
-    }
-
-    .help-card-icon-box {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.5rem;
-    }
-    .icon-box--saffron {
-      background: var(--relief-saffron-tint);
-      color: var(--relief-saffron-dark);
-      border: 1px solid rgba(217, 119, 6, 0.25);
-    }
-    .icon-box--terracotta {
-      background: #fdf2ed;
-      color: var(--relief-terracotta);
-      border: 1px solid rgba(194, 94, 42, 0.25);
-    }
-    .icon-box--navy {
-      background: #f1f5f9;
-      color: var(--relief-navy);
-      border: 1px solid #cbd5e1;
-    }
-
-    .help-card-num {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--relief-muted);
-      margin-bottom: 0.5rem;
-    }
-    .help-card-title {
-      font-family: var(--ff-heading);
-      font-size: 1.42rem;
-      font-weight: 400;
-      color: var(--relief-navy);
-      margin: 0 0 1rem;
-      line-height: 1.3;
-    }
-    .help-card-desc {
-      font-size: 0.96rem;
-      color: var(--relief-slate);
-      line-height: 1.65;
-      margin-bottom: 1.75rem;
-      flex-grow: 1;
-    }
-
-    .help-card-perks {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      margin-bottom: 2rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid #f1f5f9;
-    }
-    .help-perk-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.6rem;
-      font-size: 0.86rem;
-      color: var(--relief-charcoal);
-      line-height: 1.45;
-    }
-    .help-perk-item svg {
-      color: var(--relief-sage);
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    /* Action Buttons */
-    .btn-help-donate {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: linear-gradient(135deg, #d97706 0%, #c25e2a 100%);
-      color: #ffffff;
-      padding: 1.05rem 1.85rem;
-      border-radius: 12px;
-      font-size: 1.02rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 18px rgba(217, 119, 6, 0.35);
-      width: 100%;
-      text-align: center;
-    }
-    .btn-help-donate:hover {
-      background: linear-gradient(135deg, #b45309 0%, #a14518 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 22px rgba(194, 94, 42, 0.45);
-      color: #ffffff;
-    }
-    .btn-help-donate:active {
-      transform: scale(0.96);
-    }
-
-    .btn-help-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: #ffffff;
-      color: var(--relief-terracotta);
-      border: 1.5px solid var(--relief-terracotta);
-      padding: 0.95rem 1.75rem;
-      border-radius: 12px;
-      font-size: 0.98rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-      width: 100%;
-      text-align: center;
-    }
-    .btn-help-secondary:hover {
-      background: var(--relief-terracotta);
-      color: #ffffff;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 14px rgba(194, 94, 42, 0.25);
-    }
-    .btn-help-secondary:active {
-      transform: scale(0.96);
-    }
-
-    .btn-help-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: #ffffff;
-      color: var(--relief-navy);
-      border: 1.5px solid #cbd5e1;
-      padding: 0.95rem 1.75rem;
-      border-radius: 12px;
-      font-size: 0.98rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-      width: 100%;
-      text-align: center;
-    }
-    .btn-help-outline:hover {
-      border-color: var(--relief-navy);
-      background: #f8fafc;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-    }
-    .btn-help-outline:active {
-      transform: scale(0.96);
-    }
-
-    /* ── 501(c)(3) Transparency Callout ── */
-    .relief-tax-banner {
-      background: #ffffff;
-      border: 1px solid var(--relief-border);
-      border-radius: 16px;
-      padding: 2.25rem 2.75rem;
-      margin-top: 4rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 2rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
-    }
-    .tax-banner-left {
-      display: flex;
-      align-items: center;
-      gap: 1.25rem;
-    }
-    .tax-icon-box {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #f1f5f9;
-      color: var(--relief-navy);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .tax-icon-box svg {
-      width: 26px;
-      height: 26px;
-    }
-    .tax-heading {
-      font-family: var(--ff-heading);
-      font-size: 1.22rem;
-      font-weight: 600;
-      color: var(--relief-navy);
-      margin: 0 0 0.35rem;
-    }
-    .tax-desc {
-      font-size: 0.92rem;
-      color: var(--relief-slate);
-      line-height: 1.5;
-      margin: 0;
-    }
-    .btn-tax-details {
-      padding: 0.75rem 1.35rem;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--relief-navy);
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: all 0.2s ease;
-    }
-    .btn-tax-details:hover {
-      background: #f8fafc;
-      border-color: var(--relief-navy);
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 992px) {
-      .relief-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 2.75rem;
-      }
-      .jeevan-grid {
-        grid-template-columns: 1fr;
-        gap: 2.75rem;
-      }
-      .help-cards-grid {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-      .relief-tax-banner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .btn-tax-details {
-        width: 100%;
-        text-align: center;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .jeevan-spotlight-card {
-        padding: 2.25rem 1.5rem;
-      }
-      .relief-hero-caption {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .hero-caption-status {
-        align-self: flex-start;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -1665,200 +752,194 @@
   <!-- ═══════════════════════════════════════════════════════════
        HERO SECTION
        ═══════════════════════════════════════════════════════════ -->
-  <section class="relief-hero">
+  <section class="prog-hero">
     <div class="container">
-      
-      <!-- Breadcrumb -->
-      <nav class="relief-breadcrumb" aria-label="Breadcrumb">
+      <nav class="prog-breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
         <a href="programs.html">Programs</a>
         <span class="sep">/</span>
-        <span class="active-link" aria-current="page">Natural Disaster Relief</span>
+        <span class="active-crumb" aria-current="page">Natural Disaster Relief</span>
       </nav>
 
-      <div class="relief-hero-grid">
-        <div class="relief-hero-content">
-          <div class="relief-tagline">
-            <span class="tag-pill">SEVA &amp; RELIEF</span>
+      <div class="prog-hero__grid">
+        <div>
+          <div class="prog-tagline">
+            <span class="tag-pipe">|</span>
+            <span class="tag-hindi">सेवा एवं राहत</span>
+            <span class="tag-dot">•</span>
+            <span>SEVA &amp; RELIEF</span>
           </div>
 
-          <h1 class="relief-main-title">Natural Disaster Relief &amp; Seva</h1>
-          <div class="relief-title-line"></div>
-          <div class="relief-subtitle">Service when it is needed most.</div>
+          <h1 class="prog-main-title">Natural Disaster Relief &amp; Seva</h1>
+          <div class="prog-title-rule"></div>
+          <div class="prog-subtitle">Service when it is needed most.</div>
 
-          <p class="relief-intro-text">
+          <p class="prog-intro-lead">
             United with the greater Arya Samaj community in North America, APSA has answered the call of service when most needed, supporting relief efforts in India, the United States, and beyond.
           </p>
 
-          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; margin-top:1.75rem;">
-            <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn-help-donate" style="width:auto;">Donate Online</a>
-            <a href="mailto:donate@aryasamaj.com" class="btn-help-secondary" style="width:auto;">Email donate@aryasamaj.com</a>
+          <div class="prog-hero__actions">
+            <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Donate Online &rarr;</a>
+            <a href="mailto:donate@aryasamaj.com" class="btn btn-outline">Email donate@aryasamaj.com</a>
           </div>
         </div>
 
-        <!-- Hero Photo -->
-        <div class="relief-hero-media-wrap">
-          <div class="relief-hero-card">
-            <img src="images/disaster_relief.jpg" alt="Volunteers distributing emergency relief supplies" class="relief-hero-img" width="1024" height="576" />
-          </div>
+        <div class="prog-hero__media">
+          <img src="images/disaster_relief.jpg" alt="Volunteers distributing emergency relief supplies" width="1024" height="576" />
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 1: RELIEF EFFORTS
        ═══════════════════════════════════════════════════════════ -->
-  <section class="relief-section relief-section--white" id="history">
+  <section class="prog-section prog-section--white" id="history">
     <div class="container">
-      
-      <div class="section-header-centered">
-        <div class="section-eyebrow">RELIEF EFFORTS</div>
-        <h2 class="section-heading-h2">Where APSA Has Served</h2>
-        <div class="section-header-line"></div>
+      <div class="prog-sec-header reveal">
+        <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+        <div class="prog-sec-eyebrow">
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+          RELIEF EFFORTS
+          <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        </div>
+        <h2 class="prog-sec-title">Where APSA Has Served</h2>
       </div>
 
-      <div class="timeline-crises-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-        
-        <!-- Card 1 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">COVID-19 Relief, India</h3>
-          <p class="crisis-desc">
+      <div class="apsa-grid apsa-grid--3 reveal">
+        <div class="apsa-card apsa-card--navy">
+          <div class="apsa-card__top"><div class="apsa-card__num">01</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">COVID-19 Relief, India</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Relief efforts supporting communities in India during the COVID-19 pandemic.
           </p>
         </div>
 
-        <!-- Card 2 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">Kerala Floods</h3>
-          <p class="crisis-desc">
+        <div class="apsa-card apsa-card--cream apsa-card--vision-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">02</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Kerala Floods</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Flood relief in Kerala, India.
           </p>
         </div>
 
-        <!-- Card 3 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">Gujarat Earthquake, Gandhidham</h3>
-          <p class="crisis-desc">
+        <div class="apsa-card apsa-card--terracotta apsa-card--mission-bg">
+          <div class="apsa-card__top"><div class="apsa-card__num">03</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Gujarat Earthquake, Gandhidham</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Earthquake relief in Gandhidham, Gujarat, and establishment of Jeevan Prabhat Gandhidham.
           </p>
         </div>
 
-        <!-- Card 4 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">Tsunami, Tamil Nadu</h3>
-          <p class="crisis-desc">
+        <div class="apsa-card apsa-card--lightblue apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">04</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Tsunami, Tamil Nadu</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Tsunami relief in Tamil Nadu, and establishment of Jeevan Prabhat Pondicherry.
           </p>
         </div>
 
-        <!-- Card 5 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">Hurricane Harvey, Houston</h3>
-          <p class="crisis-desc">
+        <div class="apsa-card apsa-card--offwhite apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">05</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Hurricane Harvey, Houston</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Community relief support during Hurricane Harvey in Houston, Texas.
           </p>
         </div>
 
-        <!-- Card 6 -->
-        <div class="crisis-card">
-          <h3 class="crisis-title">Haiti Earthquake</h3>
-          <p class="crisis-desc">
+        <div class="apsa-card apsa-card--beige apsa-card--flourish">
+          <div class="apsa-card__top"><div class="apsa-card__num">06</div></div>
+          <div class="apsa-card__rule"></div>
+          <h3 class="apsa-card__title">Haiti Earthquake</h3>
+          <p class="apsa-card__desc" style="margin-bottom:0;">
             Earthquake relief in Haiti, in partnership with Doctors Without Borders.
           </p>
         </div>
-
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 2: JEEVAN PRABHAT
        ═══════════════════════════════════════════════════════════ -->
-  <section class="relief-section relief-section--alt" id="jeevan-prabhat">
+  <section class="prog-section prog-section--waves" id="jeevan-prabhat">
     <div class="container">
-      
-      <div class="jeevan-spotlight-card">
-        <div class="jeevan-grid">
-          
-          <div class="jeevan-content-side">
-            <div class="jeevan-badge">PERMANENT CHILD-CARE HOMES</div>
-            
-            <h2 class="jeevan-main-title">Jeevan Prabhat</h2>
-
-            <p class="jeevan-lead-text">
+      <div class="prog-spotlight-box reveal">
+        <div class="prog-spotlight-grid">
+          <div>
+            <div class="prog-sec-eyebrow" style="margin-bottom:0.75rem;">
+              <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+              PERMANENT CHILD-CARE HOMES
+            </div>
+            <h2 class="prog-sec-title" style="margin-bottom:0.9rem;">Jeevan Prabhat</h2>
+            <p class="prog-intro-lead" style="margin-bottom:1.75rem;">
               Following catastrophic disasters in India, APSA helped establish Jeevan Prabhat, child-care homes for children who lost their families, providing shelter, care, and education.
             </p>
 
-            <!-- 2 Dedicated Centers -->
-            <div class="jeevan-centers-list">
-              
-              <!-- Center 1: Gandhidham -->
-              <div class="jeevan-center-item">
-                <div class="center-item-head">
-                  <div class="center-item-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                  </div>
-                  <h3 class="center-item-name">Jeevan Prabhat Gandhidham</h3>
+            <div class="apsa-grid apsa-grid--2">
+              <div class="apsa-card apsa-card--cream apsa-card--vision-bg" style="padding:1.65rem;">
+                <div class="apsa-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
                 </div>
-                <p class="center-item-desc" style="margin-bottom:0.85rem;">
+                <h3 class="apsa-card__title" style="font-size:1.25rem;">Jeevan Prabhat Gandhidham</h3>
+                <p class="apsa-card__desc" style="margin-bottom:1.1rem; font-size:0.92rem;">
                   Established following the Gujarat earthquake in Gandhidham.
                 </p>
-                <a href="https://www.aryagan.org" target="_blank" rel="noopener noreferrer" class="btn-help-secondary" style="width:auto; padding:0.65rem 1.25rem; font-size:0.9rem;">Visit aryagan.org</a>
+                <div class="apsa-card__footer">
+                  <a href="https://www.aryagan.org" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Visit aryagan.org &rarr;</a>
+                </div>
               </div>
 
-              <!-- Center 2: Pondicherry -->
-              <div class="jeevan-center-item">
-                <div class="center-item-head">
-                  <div class="center-item-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
-                  </div>
-                  <h3 class="center-item-name">Jeevan Prabhat Pondicherry</h3>
+              <div class="apsa-card apsa-card--offwhite apsa-card--flourish" style="padding:1.65rem;">
+                <div class="apsa-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
                 </div>
-                <p class="center-item-desc" style="margin-bottom:0.85rem;">
+                <h3 class="apsa-card__title" style="font-size:1.25rem;">Jeevan Prabhat Pondicherry</h3>
+                <p class="apsa-card__desc" style="margin-bottom:1.1rem; font-size:0.92rem;">
                   Established following the Indian Ocean tsunami in Tamil Nadu.
                 </p>
-                <a href="https://www.aryagan.org/jeevan-prabhat-pondicherry/" target="_blank" rel="noopener noreferrer" class="btn-help-secondary" style="width:auto; padding:0.65rem 1.25rem; font-size:0.9rem;">Visit Jeevan Prabhat Pondicherry</a>
+                <div class="apsa-card__footer">
+                  <a href="https://www.aryagan.org/jeevan-prabhat-pondicherry/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Visit Pondicherry Site &rarr;</a>
+                </div>
               </div>
-
             </div>
           </div>
 
-          <!-- Media Photo -->
-          <div class="jeevan-media-card">
-            <div class="jeevan-photo-wrap">
-              <img src="images/jeevan_prabhat.jpg" alt="Children studying together at Jeevan Prabhat" class="jeevan-img" width="1024" height="576" />
-            </div>
+          <div class="prog-photo-frame">
+            <img src="images/jeevan_prabhat.jpg" alt="Children studying together at Jeevan Prabhat" width="1024" height="576" />
           </div>
-
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════
        SECTION 3: HOW YOU CAN HELP
        ═══════════════════════════════════════════════════════════ -->
-  <section class="relief-section relief-section--white" id="how-to-help">
+  <section class="vedic-banner" id="how-to-help">
+    <div class="vedic-banner__lattice" aria-hidden="true"></div>
     <div class="container">
-      
-      <div class="section-header-centered" style="margin-bottom:2rem;">
-        <h2 class="section-heading-h2">How You Can Help</h2>
-        <div class="section-header-line"></div>
-        <p class="section-header-desc">
-          Support APSA relief work and the children of Jeevan Prabhat. APSA is a registered 501(c)(3) charitable organization, EIN 03-0507314. Zelle: donate@aryasamaj.com.
-        </p>
+      <div class="vedic-banner__split reveal">
+        <div>
+          <div class="vedic-banner__eyebrow">501(c)(3) Relief Fund</div>
+          <h2 class="vedic-banner__title">How You Can Help</h2>
+          <p class="vedic-banner__text">
+            Support APSA relief work and the children of Jeevan Prabhat. APSA is a registered 501(c)(3) charitable organization, EIN 03-0507314. Zelle: donate@aryasamaj.com.
+          </p>
+        </div>
+        <div class="vedic-banner__gold-block">
+          <div class="vedic-banner__actions">
+            <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Donate Online &rarr;</a>
+            <a href="mailto:donate@aryasamaj.com" class="btn btn-white btn-lg">Email donate@aryasamaj.com</a>
+          </div>
+        </div>
       </div>
-
-      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:1rem;">
-        <a href="https://tinyurl.com/DonateToAPSA" target="_blank" rel="noopener noreferrer" class="btn-help-donate" style="width:auto;">Donate Online</a>
-        <a href="mailto:donate@aryasamaj.com" class="btn-help-secondary" style="width:auto;">Email donate@aryasamaj.com</a>
-      </div>
-
     </div>
   </section>
 </main>

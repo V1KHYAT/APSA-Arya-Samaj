@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Programs &amp; Initiatives — APSA</title>
   <meta name="description" content="From youth education to disaster relief, APSA programs serve the whole community, in every season of life." />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=8" />
+  <link rel="stylesheet" href="css/programs.css?v=3" />
 </head>
-<body>
+<body class="programs-theme">
 
 <!-- NAV -->
 <nav class="nav" id="main-nav">
@@ -748,175 +749,370 @@
 
 
 <!-- PAGE HERO -->
-<section class="page-hero">
+<section class="prog-hero-full">
   <div class="container">
-    <p class="page-hero__breadcrumb"><a href="index.html">Home</a> / Programs &amp; Initiatives</p>
-    <h1 class="page-hero__title">Programs &amp; Initiatives</h1>
-    <p class="page-hero__sub">From youth education to disaster relief, APSA programs serve the whole community, in every season of life.</p>
-  </div>
-</section>
-
-<!-- PROGRAMS -->
-<section class="section" style="background:var(--cream)">
-  <div class="container">
-
-    <!-- Category: Flagship Events -->
-    <p class="section-label">Flagship</p>
-    <h2 class="section-title">Community &amp; Convening</h2>
-    <div class="divider"></div>
-    <div class="programs-grid" style="margin-bottom:3.5rem">
-      <div class="prog-card reveal" id="sammelan">
-        <div class="prog-card__icon">🏛️</div>
-        <span class="prog-card__badge prog-card__badge--orange">Annual · Flagship</span>
-        <div class="prog-card__title">Arya Mahasammelan</div>
-        <div class="prog-card__body">The annual gathering of Aryas from North America and across the world, with Havan, Vedic lectures, cultural programs, and community networking.</div>
-        <a href="events.html" class="btn btn-ghost btn-sm">Learn More</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="apsapub">
-        <div class="prog-card__icon">📰</div>
-        <span class="prog-card__badge">Publications</span>
-        <div class="prog-card__title">APSA Publications</div>
-        <div class="prog-card__body">Vedic literature, the Navrang Times periodical, and digital resources for the North American community.</div>
-        <a href="news.html" class="btn btn-ghost btn-sm">Read Publications</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="amf">
-        <div class="prog-card__icon">💍</div>
-        <span class="prog-card__badge prog-card__badge--orange">Community · Matrimony</span>
-        <div class="prog-card__title">Arya Matrimony Forum</div>
-        <div class="prog-card__body">Helping young adults and families connect around shared cultural roots, values, and Vedic Dharma.</div>
-        <a href="amf.html" class="btn btn-ghost btn-sm">Explore Matrimony Forum</a>
-        <div class="prog-card__accent"></div>
-      </div>
-    </div>
-
-    <!-- Category: Education -->
-    <p class="section-label">Education</p>
-    <h2 class="section-title">Vedic Learning &amp; Development</h2>
-    <div class="divider"></div>
-    <div class="programs-grid" style="margin-bottom:3.5rem">
-      <div class="prog-card reveal" id="vss">
-        <div class="prog-card__icon">🏫</div>
-        <span class="prog-card__badge prog-card__badge--orange">Education · Core</span>
-        <div class="prog-card__title">Vedic Sanskriti Schools</div>
-        <div class="prog-card__body">Sunday school education in Vedic values for children ages 4 to 18, at participating Arya Samaj chapters and online through VSS Global.</div>
-        <a href="vss.html" class="btn btn-ghost btn-sm">Explore VSS &amp; Enroll</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="vdat">
-        <div class="prog-card__icon">📝</div>
-        <span class="prog-card__badge">Academic</span>
-        <div class="prog-card__title">Vedic Dharma Aptitude Test</div>
-        <div class="prog-card__body">An online, self-paced aptitude test of Vedic Dharma concepts, with study material, online examinations, and e-certificates.</div>
-        <a href="vdat.html" class="btn btn-ghost btn-sm">Explore VDAT &amp; Register</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="vpt">
-        <div class="prog-card__icon">🔥</div>
-        <span class="prog-card__badge prog-card__badge--orange">Scholarly · Academy</span>
-        <div class="prog-card__title">Vedic Purohit Training</div>
-        <div class="prog-card__body">The APSA Purohit Academy certifies purohits in North America with a Sanskaar Shaastri diploma and ordination certificate.</div>
-        <a href="vpt.html" class="btn btn-ghost btn-sm">Explore Purohit Academy</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="onlineprograms">
-        <a id="balwadi" style="position:relative; top:-80px; display:block; visibility:hidden;"></a>
-        <div class="prog-card__icon">💻</div>
-        <span class="prog-card__badge">Digital</span>
-        <div class="prog-card__title">Online Programs &amp; Balwadi</div>
-        <div class="prog-card__body">The Balwaadi Project brings early-childhood education to underserved communities in India, alongside APSA online satsangs and study programs.</div>
-        <a href="balwadi.html" class="btn btn-ghost btn-sm">Explore Online &amp; Balwadi</a>
-        <div class="prog-card__accent"></div>
-      </div>
-    </div>
-
-    <!-- Category: Youth -->
-    <p class="section-label">Youth &amp; Community</p>
-    <h2 class="section-title">Empowering the Next Generation</h2>
-    <div class="divider"></div>
-    <div class="programs-grid" style="margin-bottom:3.5rem">
-      <div class="prog-card reveal" id="vayu">
-        <div class="prog-card__icon">🌬️</div>
-        <span class="prog-card__badge prog-card__badge--orange">Youth · Active</span>
-        <div class="prog-card__title">VAYU — Vedic Association for Youth Unity</div>
-        <div class="prog-card__body">APSA's youth initiative empowering youth rooted in Dharma, sustainability, strong morals, and Vedic values.</div>
-        <a href="vayu.html" class="btn btn-ghost btn-sm">Explore VAYU &amp; Join</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="mentalhealth">
-        <a id="aham" style="position:relative; top:-80px; display:block; visibility:hidden;"></a>
-        <div class="prog-card__icon">🧠</div>
-        <span class="prog-card__badge prog-card__badge--green">Wellness</span>
-        <div class="prog-card__title">Mental Health Awareness (AHAM)</div>
-        <div class="prog-card__body">Arya Hindus for Awareness of Mental Health, an APSA collaboration with Michigan State University Department of Psychiatry.</div>
-        <a href="aham.html" class="btn btn-ghost btn-sm">Explore Project AHAM</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="apn">
-        <div class="prog-card__icon">🤝</div>
-        <span class="prog-card__badge prog-card__badge--orange">Professional · Network</span>
-        <div class="prog-card__title">Arya Professional Network</div>
-        <div class="prog-card__body">Bringing together Hindu American professionals, entrepreneurs, and industry leaders who share the values of Arya Samaj.</div>
-        <a href="apn.html" class="btn btn-ghost btn-sm">Explore APN Network</a>
-        <div class="prog-card__accent"></div>
-      </div>
-    </div>
-
-    <!-- Category: Service -->
-    <p class="section-label">Service &amp; Outreach</p>
-    <h2 class="section-title">Seva in Action</h2>
-    <div class="divider"></div>
-    <div class="programs-grid">
-      <div class="prog-card reveal" id="paropkaar">
-        <div class="prog-card__icon">❤️</div>
-        <span class="prog-card__badge prog-card__badge--orange">Foundation</span>
-        <div class="prog-card__title">Paropkaar Foundation</div>
-        <div class="prog-card__body">APSA's philanthropic arm for education, mental wellness, humanitarian service, and community development.</div>
-        <a href="paropkaar.html" class="btn btn-ghost btn-sm">Explore Paropkaar Foundation</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="seva">
-        <a id="relief" style="position:relative; top:-80px; display:block; visibility:hidden;"></a>
-        <div class="prog-card__icon">🌊</div>
-        <span class="prog-card__badge prog-card__badge--green">Relief</span>
-        <div class="prog-card__title">Natural Disaster Relief</div>
-        <div class="prog-card__body">Relief and seva when communities are in need, including the Jeevan Prabhat child-care homes in Gandhidham and Pondicherry.</div>
-        <a href="seva.html" class="btn btn-ghost btn-sm">Explore Seva &amp; Aid</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="newaryasamaj">
-        <a id="new-samaj" style="position:relative; top:-80px; display:block; visibility:hidden;"></a>
-        <div class="prog-card__icon">🏛️</div>
-        <span class="prog-card__badge prog-card__badge--orange">Prachar · Outreach</span>
-        <div class="prog-card__title">Establishing a New Samaj</div>
-        <div class="prog-card__body">Prachar Vibhag support for starting an Arya Samaj in your community, from first gatherings to affiliation with APSA.</div>
-        <a href="new-samaj.html" class="btn btn-ghost btn-sm">Start a Samaj Guide</a>
-        <div class="prog-card__accent"></div>
-      </div>
-      <div class="prog-card reveal" id="vedicvillage">
-        <a id="village" style="position:relative; top:-80px; display:block; visibility:hidden;"></a>
-        <div class="prog-card__icon">🌿</div>
-        <span class="prog-card__badge prog-card__badge--green">Initiative</span>
-        <div class="prog-card__title">Vedic Village</div>
-        <div class="prog-card__body">A proposed national centre and retreat campus in Lawrenceville, Georgia. Bhoomipujan and Groundbreaking were held on July 17, 2026.</div>
-        <a href="vedic-village.html" class="btn btn-ghost btn-sm">Explore Vedic Village</a>
-        <div class="prog-card__accent"></div>
+    <div class="prog-hero-full__content">
+      <div class="prog-hero-full__eyebrow">| सेवा एवं शिक्षा • PROGRAMS &amp; INITIATIVES</div>
+      <h1 class="prog-hero-full__title">Programs &amp; Initiatives</h1>
+      <p class="prog-hero-full__desc">From youth education to disaster relief, APSA programs serve the whole community, in every season of life.</p>
+      <div class="prog-hero-full__actions">
+        <a href="#convening" class="btn btn-primary">Explore All Programs &rarr;</a>
+        <a href="get-involved.html" class="btn btn-outline">Get Involved</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA BAND -->
-<section class="quote-band" style="padding:3.5rem 0">
-  <div class="quote-band__bg" aria-hidden="true"></div>
-  <div class="container" style="text-align:center">
-    <p class="section-label section-label--light">Get Involved</p>
-    <h2 class="section-title section-title--light" style="margin:0 auto 1rem; max-width:22ch">Want to Participate in an APSA Program?</h2>
-    <p style="color:rgba(255,255,255,0.65); max-width:44ch; margin:0 auto 2rem">Reach out to us and we will connect you with the right program for your family, community, or organisation.</p>
-    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap">
-      <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
-      <a href="donate.html"  class="btn btn-white  btn-lg">Support a Program</a>
+<!-- IDENTITY & CATEGORY JUMP BAR -->
+<div class="prog-hero-bar">
+  <div class="container">
+    <div class="prog-hero-bar__inner">
+      <div class="prog-hero-bar__left">
+        <div class="prog-hero-bar__tag">14 INITIATIVES</div>
+        <div class="prog-hero-bar__divider"></div>
+        <div class="prog-hero-bar__text">Serving Arya Samaj families across North America &amp; beyond.</div>
+      </div>
+      <div class="prog-jump-links">
+        <a href="#convening" class="prog-jump-pill">Community</a>
+        <a href="#education" class="prog-jump-pill">Education</a>
+        <a href="#youth" class="prog-jump-pill">Youth &amp; Network</a>
+        <a href="#service" class="prog-jump-pill">Seva &amp; Outreach</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 1. COMMUNITY & CONVENING -->
+<section class="prog-section prog-section--waves" id="convening">
+  <div class="container">
+    <div class="prog-sec-header reveal">
+      <img src="images/lotus.png" alt="" class="prog-sec-lotus" aria-hidden="true" />
+      <div class="prog-sec-eyebrow">
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        FLAGSHIP
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+      </div>
+      <h2 class="prog-sec-title">Community &amp; Convening</h2>
+      <p class="prog-sec-desc">Flagship gatherings, periodicals, and family initiatives uniting the North American Arya Samaj community.</p>
+    </div>
+
+    <div class="apsa-grid apsa-grid--3 reveal">
+      <a href="events.html" class="apsa-card apsa-card--navy" id="sammelan">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">01</div>
+          <span class="apsa-card__badge">Annual · Flagship</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><line x1="2" y1="20" x2="22" y2="20"/><line x1="6" y1="20" x2="6" y2="9"/><line x1="10" y1="20" x2="10" y2="9"/><line x1="14" y1="20" x2="14" y2="9"/><line x1="18" y1="20" x2="18" y2="9"/><polygon points="12 2 2 7 22 7 12 2"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Arya Mahasammelan</h3>
+        <p class="apsa-card__desc">The annual gathering of Aryas from North America and across the world, with Havan, Vedic lectures, cultural programs, and community networking.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Learn More</span>
+        </div>
+      </a>
+
+      <a href="news.html" class="apsa-card apsa-card--cream apsa-card--vision-bg" id="apsapub">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">02</div>
+          <span class="apsa-card__badge">Publications</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">APSA Publications</h3>
+        <p class="apsa-card__desc">Vedic literature, the Navrang Times periodical, and digital resources for the North American community.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Read Publications</span>
+        </div>
+      </a>
+
+      <a href="amf.html" class="apsa-card apsa-card--terracotta apsa-card--mission-bg" id="amf">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">03</div>
+          <span class="apsa-card__badge">Community · Matrimony</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Arya Matrimony Forum</h3>
+        <p class="apsa-card__desc">Helping young adults and families connect around shared cultural roots, values, and Vedic Dharma.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Matrimony Forum</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. EDUCATION -->
+<section class="prog-section prog-section--white" id="education">
+  <div class="container">
+    <div class="prog-sec-header reveal">
+      <div class="prog-sec-eyebrow">
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        EDUCATION
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+      </div>
+      <h2 class="prog-sec-title">Vedic Learning &amp; Development</h2>
+      <p class="prog-sec-desc">Structured Sunday schools, self-paced testing, priest certification, and early-childhood support.</p>
+    </div>
+
+    <div class="apsa-grid apsa-grid--4 reveal">
+      <a href="vss.html" class="apsa-card apsa-card--terracotta apsa-card--mission-bg" id="vss">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">04</div>
+          <span class="apsa-card__badge">Education · Core</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Vedic Sanskriti Schools</h3>
+        <p class="apsa-card__desc">Sunday school education in Vedic values for children ages 4 to 18, at participating Arya Samaj chapters and online through VSS Global.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore VSS &amp; Enroll</span>
+        </div>
+      </a>
+
+      <a href="vdat.html" class="apsa-card apsa-card--cream apsa-card--vision-bg" id="vdat">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">05</div>
+          <span class="apsa-card__badge">Academic</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Vedic Dharma Aptitude Test</h3>
+        <p class="apsa-card__desc">An online, self-paced aptitude test of Vedic Dharma concepts, with study material, online examinations, and e-certificates.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore VDAT &amp; Register</span>
+        </div>
+      </a>
+
+      <a href="vpt.html" class="apsa-card apsa-card--lightblue apsa-card--flourish" id="vpt">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">06</div>
+          <span class="apsa-card__badge">Scholarly · Academy</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Vedic Purohit Training</h3>
+        <p class="apsa-card__desc">The APSA Purohit Academy certifies purohits in North America with a Sanskaar Shaastri diploma and ordination certificate.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Purohit Academy</span>
+        </div>
+      </a>
+
+      <a href="balwadi.html" class="apsa-card apsa-card--offwhite apsa-card--flourish" id="onlineprograms">
+        <span id="balwadi" style="position:relative; top:-90px; display:block; height:0;"></span>
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">07</div>
+          <span class="apsa-card__badge">Digital &amp; Balwadi</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Online Programs &amp; Balwadi</h3>
+        <p class="apsa-card__desc">The Balwaadi Project brings early-childhood education to underserved communities in India, alongside APSA online satsangs and study programs.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Online &amp; Balwadi</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. YOUTH & COMMUNITY -->
+<section class="prog-section prog-section--pattern" id="youth">
+  <div class="container">
+    <div class="prog-sec-header reveal">
+      <div class="prog-sec-eyebrow">
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        YOUTH &amp; COMMUNITY
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+      </div>
+      <h2 class="prog-sec-title">Empowering the Next Generation</h2>
+      <p class="prog-sec-desc">Youth engagement, culturally grounded mental health awareness, and professional mentorship networks.</p>
+    </div>
+
+    <div class="apsa-grid apsa-grid--3 reveal">
+      <a href="vayu.html" class="apsa-card apsa-card--beige apsa-card--flourish" id="vayu">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">08</div>
+          <span class="apsa-card__badge">Youth · Active</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+        </div>
+        <h3 class="apsa-card__title">VAYU — Vedic Association for Youth Unity</h3>
+        <p class="apsa-card__desc">APSA's youth initiative empowering youth rooted in Dharma, sustainability, strong morals, and Vedic values.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore VAYU &amp; Join</span>
+        </div>
+      </a>
+
+      <a href="aham.html" class="apsa-card apsa-card--navy" id="mentalhealth">
+        <span id="aham" style="position:relative; top:-90px; display:block; height:0;"></span>
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">09</div>
+          <span class="apsa-card__badge">Wellness</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Mental Health Awareness (AHAM)</h3>
+        <p class="apsa-card__desc">Arya Hindus for Awareness of Mental Health, an APSA collaboration with Michigan State University Department of Psychiatry.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Project AHAM</span>
+        </div>
+      </a>
+
+      <a href="apn.html" class="apsa-card apsa-card--white apsa-card--flourish" id="apn">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">10</div>
+          <span class="apsa-card__badge">Professional · Network</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Arya Professional Network</h3>
+        <p class="apsa-card__desc">Bringing together Hindu American professionals, entrepreneurs, and industry leaders who share the values of Arya Samaj.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore APN Network</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. SERVICE & OUTREACH -->
+<section class="prog-section prog-section--white" id="service">
+  <div class="container">
+    <div class="prog-sec-header reveal">
+      <div class="prog-sec-eyebrow">
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+        SERVICE &amp; OUTREACH
+        <svg viewBox="0 0 24 24"><rect x="12" y="2" width="14.14" height="14.14" transform="rotate(45 12 2)"/></svg>
+      </div>
+      <h2 class="prog-sec-title">Seva in Action</h2>
+      <p class="prog-sec-desc">Philanthropy, disaster relief, establishing local chapters, and building our national Vedic campus.</p>
+    </div>
+
+    <div class="apsa-grid apsa-grid--4 reveal">
+      <a href="paropkaar.html" class="apsa-card apsa-card--terracotta apsa-card--mission-bg" id="paropkaar">
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">11</div>
+          <span class="apsa-card__badge">Foundation</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Paropkaar Foundation</h3>
+        <p class="apsa-card__desc">APSA's philanthropic arm for education, mental wellness, humanitarian service, and community development.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Paropkaar Foundation</span>
+        </div>
+      </a>
+
+      <a href="seva.html" class="apsa-card apsa-card--cream apsa-card--vision-bg" id="seva">
+        <span id="relief" style="position:relative; top:-90px; display:block; height:0;"></span>
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">12</div>
+          <span class="apsa-card__badge">Relief</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Natural Disaster Relief</h3>
+        <p class="apsa-card__desc">Relief and seva when communities are in need, including the Jeevan Prabhat child-care homes in Gandhidham and Pondicherry.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Seva &amp; Aid</span>
+        </div>
+      </a>
+
+      <a href="new-samaj.html" class="apsa-card apsa-card--navy" id="newaryasamaj">
+        <span id="new-samaj" style="position:relative; top:-90px; display:block; height:0;"></span>
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">13</div>
+          <span class="apsa-card__badge">Prachar · Outreach</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Establishing a New Samaj</h3>
+        <p class="apsa-card__desc">Prachar Vibhag support for starting an Arya Samaj in your community, from first gatherings to affiliation with APSA.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Start a Samaj Guide</span>
+        </div>
+      </a>
+
+      <a href="vedic-village.html" class="apsa-card apsa-card--lightblue apsa-card--flourish" id="vedicvillage">
+        <span id="village" style="position:relative; top:-90px; display:block; height:0;"></span>
+        <div class="apsa-card__top">
+          <div class="apsa-card__num">14</div>
+          <span class="apsa-card__badge">Initiative</span>
+        </div>
+        <div class="apsa-card__rule"></div>
+        <div class="apsa-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3 class="apsa-card__title">Vedic Village</h3>
+        <p class="apsa-card__desc">A proposed national centre and retreat campus in Lawrenceville, Georgia. Bhoomipujan and Groundbreaking were held on July 17, 2026.</p>
+        <div class="apsa-card__footer">
+          <span class="apsa-card__arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          <span class="apsa-card__arrow-label">Explore Vedic Village</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND (Home Lattice + Lotus Pattern Style) -->
+<section class="vedic-banner">
+  <div class="vedic-banner__lattice" aria-hidden="true"></div>
+  <div class="container">
+    <div class="vedic-banner__split reveal">
+      <div>
+        <div class="vedic-banner__eyebrow">Get Involved</div>
+        <h2 class="vedic-banner__title">Want to Participate in an APSA Program?</h2>
+        <p class="vedic-banner__text">Reach out to us and we will connect you with the right program for your family, community, or organisation.</p>
+      </div>
+      <div class="vedic-banner__gold-block">
+        <p style="font-family:var(--ff-heading); font-size:1.25rem; color:#ffffff; line-height:1.5; margin-bottom:1.5rem;">
+          “The prime object of the Arya Samaj is to do good to the world — physically, spiritually, and socially.”
+        </p>
+        <div class="vedic-banner__actions">
+          <a href="contact.html" class="btn btn-white btn-lg">Contact Us</a>
+          <a href="donate.html" class="btn btn-primary btn-lg">Support a Program</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
